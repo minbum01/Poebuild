@@ -110,6 +110,8 @@ ops.trim = function(o)  -- 예산 초과 시: 보호 대상 외 '끝 노드' 중
     for x in t:gmatch("%+(%d+) to maximum Mana") do v = v + tonumber(x) / 20 end
     for x in t:gmatch("(%d+)%% increased maximum Life") do v = v + tonumber(x) * 2 end  -- Healthy Mind 전환
     for x in t:gmatch("(%d+)%% increased") do v = v + tonumber(x) / 20 end
+    if t:find("Maximum Power Charges") then v = v + 100 end   -- MoM(Aylardex) 직결
+    if t:find("from Mana before Life") then v = v + 100 end
     if n.type == "Notable" then v = v + 1 end
     return v end
   local guard = 0
@@ -126,6 +128,50 @@ ops.trim = function(o)  -- 예산 초과 시: 보호 대상 외 '끝 노드' 중
     ps:DeallocNode(worst)
   end
   return ps:CountAllocNodes() <= budget
+end
+-- 클러스터: {op="cluster", large=raw, smalls={raw,...}}  바깥 대형 확장 홈(경로 최소)에 장착 → 하위 홈에 소형 장착 → 전 노드 할당
+local function setSocketItem(nodeId, raw)
+  local it, ps = build.itemsTab, build.spec
+  it:PopulateSlots()
+  it:CreateDisplayItemFromRaw(raw, true); local item = it.displayItem; if not item then return false end
+  it:AddDisplayItem(true); it.sockets[nodeId]:SetSelItemId(item.id)
+  ps:BuildClusterJewelGraphs(); it:PopulateSlots(); return true
+end
+ops.cluster = function(o)
+  local ps = build.spec
+  local best
+  for id, n in pairs(ps.nodes) do
+    if n.type == "Socket" and n.expansionJewel and n.expansionJewel.size == 2 and n.path and not (ps.jewels[id] and ps.jewels[id] > 0)
+       and (not best or #n.path < #ps.nodes[best].path) then best = id end
+  end
+  if not best then return false end
+  ps:AllocNode(ps.nodes[best])
+  if not setSocketItem(best, o.large) then return false end
+  local sg
+  for _, g in pairs(ps.subGraphs) do if g.parentSocket and g.parentSocket.id == best then sg = g end end
+  if not sg then return false end
+  local subSockets = {}
+  for _, n in ipairs(sg.nodes) do
+    if n.type == "Socket" then subSockets[#subSockets + 1] = n.id end
+  end
+  table.sort(subSockets)
+  for i, sid in ipairs(subSockets) do
+    local raw = o.smalls and o.smalls[i]
+    if raw then
+      local n = ps.nodes[sid]; if n and n.path then ps:AllocNode(n) end
+      setSocketItem(sid, raw)
+    end
+  end
+  -- 모든 하위 그래프 노드 할당
+  for pass = 1, 3 do
+    for _, g in pairs(ps.subGraphs) do
+      for _, n in ipairs(g.nodes) do
+        local sn = ps.nodes[n.id]
+        if sn and not sn.alloc and sn.path and sn.type ~= "Socket" then ps:AllocNode(sn) end
+      end
+    end
+  end
+  return true
 end
 ops.config = function(o) build.configTab.input[o.key] = o.value; return true end
 
