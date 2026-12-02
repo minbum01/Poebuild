@@ -1,3 +1,22 @@
 supports done 145
 anoints done 170
 corrupted done 171
+pass0 slot2 -> Power Charge On Critical: DPS 1,291,048
+pass0 slot4 -> Damage on Full Life: DPS 1,324,609
+supports: {2: 'Power Charge On Critical', 4: 'Damage on Full Life'}
+pass0 slot2 -> Power Charge On Critical: DPS 1,291,048
+pass0 slot4 -> Damage on Full Life: DPS 1,324,609
+anoint 도유 Soul Siphon: DPS 1,385,183 EHP 147,028
+FINAL {'Charges': 11, 'Crit': 22.8536, 'DPS': 1385183.443135, 'EHP': 147027.51703668, 'EHPmin': 147027.51703668, 'Leech': 0, 'Mana': 9366, 'ManaUnreserved': 8901, 'Manual': 982.235835, 'MoMraw': 71, 'Net': 391.864165, 'Phys': 12562, 'Regen': 1374.1, 'Shock': 9, 'Speed': 6.9915, 'leak': 0, 'leakMin': 0, 'minHit': 12562}
+@@AUDIT@@OK
+Amulet: (현재 유지) -> DPS 1,385,183 EHP 147,028 Net +392
+Belt: (현재 유지) -> DPS 1,385,183 EHP 147,028 Net +392
+Body Armour: +1 to Level of Socketed Gems + 50% increased Damage -> DPS 1,474,620 EHP 144,311 Net +392
+Boots: (현재 유지) -> DPS 1,474,620 EHP 144,311 Net +392
+Gloves: (현재 유지) -> DPS 1,474,620 EHP 144,311 Net +392
+Helmet: (현재 유지) -> DPS 1,474,620 EHP 144,311 Net +392
+Ring 1: (현재 유지) -> DPS 1,474,620 EHP 144,311 Net +392
+Ring 2: (현재 유지) -> DPS 1,474,620 EHP 144,311 Net +392
+Weapon 1: (현재 유지) -> DPS 1,474,620 EHP 144,311 Net +392
+Weapon 2: (현재 유지) -> DPS 1,474,620 EHP 144,311 Net +392
+@@AUDIT@@OK

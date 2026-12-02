@@ -1,0 +1,50 @@
+{
+ "ops": [
+  {
+   "op": "gem",
+   "group": "Main",
+   "index": 2,
+   "name": "Power Charge On Critical"
+  },
+  {
+   "op": "gem",
+   "group": "Main",
+   "index": 4,
+   "name": "Damage on Full Life"
+  },
+  {
+   "op": "anoint",
+   "line": "Allocates Soul Siphon"
+  }
+ ],
+ "log": [
+  "pass0 slot2 -> Power Charge On Critical: DPS 1,291,048",
+  "pass0 slot4 -> Damage on Full Life: DPS 1,324,609",
+  "anoint 도유 Soul Siphon: DPS 1,385,183 EHP 147,028"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 11,
+   "Crit": 22.8536,
+   "DPS": 1385183.443135,
+   "EHP": 147027.51703668,
+   "EHPmin": 147027.51703668,
+   "Leech": 0,
+   "Mana": 9366,
+   "ManaUnreserved": 8901,
+   "Manual": 982.235835,
+   "MoMraw": 71,
+   "Net": 391.864165,
+   "Phys": 12562,
+   "Regen": 1374.1,
+   "Shock": 9,
+   "Speed": 6.9915,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 12562
+  },
+  "name": "FINAL",
+  "ok": true
+ }
+}
