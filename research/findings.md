@@ -63,3 +63,9 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - 우리 빌드(번개 평균타격 ≈ 6.7만): 감전 ≈ 8%, 타격당 감전 확률 52%.
 - Elemental Focus "Supported Skills cannot inflict Elemental Ailments" → 감전 0. 실측: EF 969,149 vs Damage on Full Life + 감전 8% 986,621.
 - 수정: opt.lua 모든 평가에서 감전 효과 자동 계산(autoShock).
+
+## 금단(Forbidden Flame/Flesh) 시험 (2026-12-02, 기준 _fix0s_k)
+- [확인] PoB 적용 조건: 두 주얼 모두 "Requires Class Templar" 필요 (`Classes/Item.lua:681`, `Modules/CalcSetup.lua:1442-1450`). 문구: "Allocates <노드> if you have the matching modifier on Forbidden Flesh/Flame".
+- 새 홈 2개: 전 후보 손해(경로비용으로 DPS -18%). Bastion of Hope EHP 168k, Augury of Penitence DPS 1.39M.
+- GS(원소피해·격분) 자리 대체: 최소 권능 8 → 충전 최소 시 누수 2% → 탈락. Bastion of Hope 는 EHP 179k(+24%).
+- 결론: 주얼 홈이 MoM 유지/마나에 묶여 현재 자리 없음. 최소 권능 +2 를 다른 곳에서 확보하면 재검토.
