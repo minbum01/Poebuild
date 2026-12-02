@@ -1,3 +1,28 @@
-Lightning [('Scintillating Idea', 1292272, 133178), ('Overshock', 1272581, 128022), ('Storm Drinker', 1271313, 128022), ('Prismatic Heart', 1228868, 128022)]
-Shield [('Prodigious Defence', 1232215, 137577), ('Strike Leader', 1232244, 132621), ('Riot Queller', 1196036, 135087), ('Advance Guard', 1232244, 128022)]
-Wand [('Martial Prowess', 1271791, 128022), ('Calamitous', 1243356, 128022), ('Heavy Hitter', 1232303, 128022), ('Fuel the Fight', 1230253, 128022)]
+Lightning [('Scintillating Idea', 871068, 133710), ('Overshock', 859387, 128323), ('Storm Drinker', 851101, 128323), ('Prismatic Heart', 837016, 128323)]
+Shield [('Prodigious Defence', 839175, 138561), ('Strike Leader', 839197, 133255), ('Riot Queller', 811079, 135886), ('Veteran Defender', 823814, 130872)]
+Wand [('Martial Prowess', 875988, 128323), ('Calamitous', 846847, 128323), ('Heavy Hitter', 839239, 128323), ('Fuel the Fight', 835557, 128323)]
+Shield ['Prodigious Defence', 'Strike Leader', 'Riot Queller'] + 금단 Ba ok=True DPS    814,028 EHP  198,744 누수 0.0/0.0 Net +378 점수 11.209
+기준                                                                     ok=True DPS    970,692 EHP  163,630 누수 0.0/0.0 Net +586 점수 11.201
+Shield ['Prodigious Defence', 'Strike Leader'] + 금단 Bastion of Hope    ok=True DPS    824,896 EHP  187,587 누수 0.0/0.0 Net +378 점수 11.190
+Lightning ['Scintillating Idea', 'Overshock', 'Storm Drinker'] + 금단 Ba ok=True DPS    912,767 EHP  167,242 누수 0.0/0.0 Net +388 점수 11.184
+Lightning ['Scintillating Idea', 'Overshock'] + 금단 Bastion of Hope     ok=True DPS    880,567 EHP  167,242 누수 0.0/0.0 Net +388 점수 11.168
+Wand ['Martial Prowess', 'Calamitous', 'Heavy Hitter'] + 금단 Bastion of ok=True DPS    886,404 EHP  160,407 누수 0.0/0.0 Net +363 점수 11.153
+Shield ['Prodigious Defence', 'Strike Leader', 'Riot Queller'] + 금단 Au ok=True DPS    934,080 EHP  151,603 누수 0.0/0.0 Net +378 점수 11.151
+Wand ['Martial Prowess', 'Calamitous'] + 금단 Bastion of Hope            ok=True DPS    869,016 EHP  160,407 누수 0.0/0.0 Net +363 점수 11.144
+Lightning ['Scintillating Idea', 'Overshock', 'Storm Drinker'] + 금단 Au ok=True DPS  1,052,088 EHP  131,877 누수 0.0/0.0 Net +388 점수 11.142
+Shield ['Prodigious Defence', 'Strike Leader'] + 금단 Augury of Penitenc ok=True DPS    946,547 EHP  142,240 누수 0.0/0.0 Net +378 점수 11.129
+Lightning ['Scintillating Idea', 'Overshock'] + 금단 Augury of Penitence ok=True DPS  1,014,956 EHP  131,877 누수 0.0/0.0 Net +388 점수 11.127
+Shield ['Prodigious Defence', 'Strike Leader', 'Riot Queller'] 홈비움     ok=True DPS    844,819 EHP  153,834 누수 0.0/0.0 Net +388 점수 11.114
+Wand ['Martial Prowess', 'Calamitous', 'Heavy Hitter'] + 금단 Augury of  ok=True DPS  1,024,083 EHP  126,467 누수 0.0/0.0 Net +363 점수 11.112
+Lightning ['Scintillating Idea', 'Overshock', 'Storm Drinker'] 홈비움     ok=True DPS    955,152 EHP  133,710 누수 0.0/0.0 Net +398 점수 11.106
+Wand ['Martial Prowess', 'Calamitous'] + 금단 Augury of Penitence        ok=True DPS  1,003,999 EHP  126,467 누수 0.0/0.0 Net +363 점수 11.104
+Shield ['Prodigious Defence', 'Strike Leader'] 홈비움                     ok=True DPS    856,066 EHP  144,328 누수 0.0/0.0 Net +388 점수 11.092
+Shield ['Prodigious Defence', 'Strike Leader', 'Riot Queller'] + 금단 Un ok=True DPS    814,028 EHP  151,283 누수 0.0/0.0 Net +378 점수 11.090
+Lightning ['Scintillating Idea', 'Overshock'] 홈비움                      ok=True DPS    913,162 EHP  133,710 누수 0.0/0.0 Net +398 점수 11.087
+Lightning ['Scintillating Idea', 'Overshock', 'Storm Drinker'] + 금단 Un ok=True DPS    912,767 EHP  131,475 누수 0.0/0.0 Net +388 점수 11.079
+Wand ['Martial Prowess', 'Calamitous', 'Heavy Hitter'] 홈비움             ok=True DPS    919,871 EHP  128,323 누수 0.0/0.0 Net +372 점수 11.072
+Shield ['Prodigious Defence', 'Strike Leader'] + 금단 Unwavering Faith   ok=True DPS    824,896 EHP  141,937 누수 0.0/0.0 Net +378 점수 11.068
+Lightning ['Scintillating Idea', 'Overshock'] + 금단 Unwavering Faith    ok=True DPS    880,567 EHP  131,475 누수 0.0/0.0 Net +388 점수 11.064
+Wand ['Martial Prowess', 'Calamitous'] 홈비움                             ok=True DPS    901,880 EHP  128,323 누수 0.0/0.0 Net +372 점수 11.063
+Wand ['Martial Prowess', 'Calamitous', 'Heavy Hitter'] + 금단 Unwavering ok=True DPS    886,404 EHP  126,198 누수 0.0/0.0 Net +363 점수 11.049
+Wand ['Martial Prowess', 'Calamitous'] + 금단 Unwavering Faith           ok=True DPS    869,016 EHP  126,198 누수 0.0/0.0 Net +363 점수 11.040

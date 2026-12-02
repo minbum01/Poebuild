@@ -83,3 +83,8 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - 조합 단계 anoint op 가 기존 도유를 교체하지 않고 추가 → 목걸이에 "{crafted}Allocates ..." 5개 (Fusillade, Aspect of Stone, Elder Power, Arcing Blows, Soul Siphon). PoB 는 도유를 enchantModLines 로 저장 → audit 가 못 잡음.
 - mom_fix1 (DPS 1.41M / EHP 164k) 무효. 도유 1개로 정리: Aspect of Stone → DPS 970k / EHP 156k (mom_fix2). pso 시리즈 등 이전 최선 수치 전부 과대.
 - 수정: anoint op 가 enchantModLines 의 기존 Allocates 제거 후 1개 추가. audit 에 도유 개수 검사.
+
+## 클러스터 + 금단 (2026-12-02, 기준 mom_fix3 DPS 970,692 / EHP 163,630 / 점수 11.201)
+- 대형 클러스터(주얼홈 2) 실제 장착 + 홈에 Forbidden Flame/Flesh. 유형: 번개/완드/방패, notable 선별 후 상위 조합.
+- 최선: 방패 대형 클러스터 ["Prodigious Defence","Strike Leader","Riot Queller"] + 금단 Bastion of Hope → DPS 814,028 / EHP 198,744 / 점수 11.209 (점검 통과, 부여 노드 확인: Bastion of Hope, Aspect of Stone 1개).
+- DPS 우선이면: 번개 클러스터 [Scintillating Idea, Overshock, Storm Drinker] + Augury of Penitence → DPS 1,052,088 / EHP 131,877.
