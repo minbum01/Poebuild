@@ -1,0 +1,35 @@
+{
+ "ops": [
+  {
+   "op": "anoint",
+   "line": "Allocates Arcing Blows"
+  }
+ ],
+ "log": [
+  "anoint 도유 Arcing Blows: DPS 1,630,135 EHP 109,227"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 10,
+   "Crit": 22.45,
+   "DPS": 1630135.4792025,
+   "EHP": 109227.25677726,
+   "EHPmin": 109227.25677726,
+   "Leech": 0,
+   "Mana": 8482,
+   "ManaUnreserved": 8017,
+   "Manual": 931.5716985,
+   "MoMraw": 70,
+   "Net": 289.9283015,
+   "Phys": 11438,
+   "Regen": 1221.5,
+   "Speed": 7.32195,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 11438
+  },
+  "name": "FINAL",
+  "ok": true
+ }
+}

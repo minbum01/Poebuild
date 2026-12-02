@@ -1,0 +1,2352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding>
+	<Build ascendClassName="Hierophant" bandit="None" characterLevelAutoMode="false" className="Templar" level="95" mainSocketGroup="1" pantheonMajorGod="None" pantheonMinorGod="None" targetVersion="3_0" viewMode="CALCS">
+		<PlayerStat stat="AverageDamage" value="115329.615"/>
+		<PlayerStat stat="AverageBurstDamage" value="115329.615"/>
+		<PlayerStat stat="Speed" value="7.32195"/>
+		<PlayerStat stat="PreEffectiveCritChance" value="22.45"/>
+		<PlayerStat stat="CritChance" value="22.45"/>
+		<PlayerStat stat="CritMultiplier" value="1"/>
+		<PlayerStat stat="HitChance" value="100"/>
+		<PlayerStat stat="TotalDPS" value="844437.67454925"/>
+		<PlayerStat stat="TotalDot" value="0"/>
+		<PlayerStat stat="WithBleedDPS" value="844437.67454925"/>
+		<PlayerStat stat="WithIgniteDPS" value="844437.67454925"/>
+		<PlayerStat stat="WithPoisonDPS" value="844437.67454925"/>
+		<PlayerStat stat="TotalDotDPS" value="0"/>
+		<PlayerStat stat="MirageDPS" value="622684.256733"/>
+		<PlayerStat stat="CullingDPS" value="163013.54792025"/>
+		<PlayerStat stat="ReservationDPS" value="0"/>
+		<PlayerStat stat="CombinedDPS" value="1630135.4792025"/>
+		<PlayerStat stat="ManaCost" value="30"/>
+		<PlayerStat stat="ManaPercentCost" value="0"/>
+		<PlayerStat stat="ManaPerSecondCost" value="0"/>
+		<PlayerStat stat="ManaPercentPerSecondCost" value="0"/>
+		<PlayerStat stat="LifeCost" value="0"/>
+		<PlayerStat stat="LifePercentCost" value="0"/>
+		<PlayerStat stat="LifePerSecondCost" value="0"/>
+		<PlayerStat stat="LifePercentPerSecondCost" value="0"/>
+		<PlayerStat stat="ESCost" value="0"/>
+		<PlayerStat stat="ESPerSecondCost" value="219.6585"/>
+		<PlayerStat stat="ESPercentPerSecondCost" value="0"/>
+		<PlayerStat stat="RageCost" value="0"/>
+		<PlayerStat stat="SoulCost" value="0"/>
+		<PlayerStat stat="Str" value="87"/>
+		<PlayerStat stat="ReqStr" value="98"/>
+		<PlayerStat stat="Dex" value="120"/>
+		<PlayerStat stat="ReqDex" value="156"/>
+		<PlayerStat stat="Int" value="455"/>
+		<PlayerStat stat="ReqInt" value="245"/>
+		<PlayerStat stat="Devotion" value="0"/>
+		<PlayerStat stat="TotalEHP" value="109227.25677726"/>
+		<PlayerStat stat="PhysicalMaximumHitTaken" value="11438"/>
+		<PlayerStat stat="LightningMaximumHitTaken" value="131115"/>
+		<PlayerStat stat="FireMaximumHitTaken" value="131115"/>
+		<PlayerStat stat="ColdMaximumHitTaken" value="131115"/>
+		<PlayerStat stat="ChaosMaximumHitTaken" value="inf"/>
+		<PlayerStat stat="MainHandAccuracy" value="3885"/>
+		<PlayerStat stat="Life" value="1"/>
+		<PlayerStat stat="Spec:LifeInc" value="22"/>
+		<PlayerStat stat="LifeUnreserved" value="1"/>
+		<PlayerStat stat="LifeRecoverable" value="1"/>
+		<PlayerStat stat="LifeUnreservedPercent" value="100"/>
+		<PlayerStat stat="LifeRegenRecovery" value="0"/>
+		<PlayerStat stat="LifeLeechGainRate" value="0"/>
+		<PlayerStat stat="Mana" value="8482"/>
+		<PlayerStat stat="Spec:ManaInc" value="484"/>
+		<PlayerStat stat="ManaUnreserved" value="8017"/>
+		<PlayerStat stat="ManaUnreservedPercent" value="94.517802405093"/>
+		<PlayerStat stat="ManaRegenRecovery" value="1221.5"/>
+		<PlayerStat stat="ManaLeechGainRate" value="0"/>
+		<PlayerStat stat="EnergyShield" value="3623"/>
+		<PlayerStat stat="EnergyShieldRecoveryCap" value="3623"/>
+		<PlayerStat stat="Spec:EnergyShieldInc" value="30"/>
+		<PlayerStat stat="EnergyShieldRegenRecovery" value="0"/>
+		<PlayerStat stat="EnergyShieldLeechGainRate" value="0"/>
+		<PlayerStat stat="Ward" value="0"/>
+		<PlayerStat stat="RageRegenRecovery" value="0"/>
+		<PlayerStat stat="Evasion" value="10734"/>
+		<PlayerStat stat="Spec:EvasionInc" value="78"/>
+		<PlayerStat stat="MeleeEvadeChance" value="59"/>
+		<PlayerStat stat="ProjectileEvadeChance" value="59"/>
+		<PlayerStat stat="Armour" value="3900"/>
+		<PlayerStat stat="Spec:ArmourInc" value="24"/>
+		<PlayerStat stat="PhysicalDamageReduction" value="43"/>
+		<PlayerStat stat="EffectiveBlockChance" value="33"/>
+		<PlayerStat stat="EffectiveSpellBlockChance" value="10"/>
+		<PlayerStat stat="AttackDodgeChance" value="0"/>
+		<PlayerStat stat="SpellDodgeChance" value="0"/>
+		<PlayerStat stat="EffectiveSpellSuppressionChance" value="18"/>
+		<PlayerStat stat="FireResist" value="18"/>
+		<PlayerStat stat="FireResistOverCap" value="0"/>
+		<PlayerStat stat="ColdResist" value="38"/>
+		<PlayerStat stat="ColdResistOverCap" value="0"/>
+		<PlayerStat stat="LightningResist" value="83"/>
+		<PlayerStat stat="LightningResistOverCap" value="75"/>
+		<PlayerStat stat="ChaosResist" value="-40"/>
+		<PlayerStat stat="ChaosResistOverCap" value="0"/>
+		<PlayerStat stat="EffectiveMovementSpeedMod" value="1.5264"/>
+		<PlayerStat stat="FullDPS" value="0"/>
+		<PlayerStat stat="FullDotDPS" value="0"/>
+		<PlayerStat stat="PowerCharges" value="10"/>
+		<PlayerStat stat="PowerChargesMax" value="10"/>
+		<PlayerStat stat="FrenzyCharges" value="2"/>
+		<PlayerStat stat="FrenzyChargesMax" value="3"/>
+		<PlayerStat stat="EnduranceCharges" value="4"/>
+		<PlayerStat stat="EnduranceChargesMax" value="4"/>
+		<TimelessData devotionVariant1="1" devotionVariant2="1" searchList="" searchListFallback="" socketFilterDistance="0"/>
+	</Build>
+	<Calcs>
+		<Input name="misc_buffMode" string="EFFECTIVE"/>
+		<Input name="skill_number" number="1"/>
+		<Section collapsed="false" id="SkillSelect" subsection="ViewSkillDetails"/>
+		<Section collapsed="false" id="HitDamage" subsection="SkillHitDamage"/>
+		<Section collapsed="false" id="Warcries" subsection="ExertingWarcries"/>
+		<Section collapsed="false" id="Pacts" subsection="EmpoweredSpells"/>
+		<Section collapsed="false" id="Dot" subsection="SkillDamageoverTime"/>
+		<Section collapsed="false" id="Speed" subsection="AttackCastRate"/>
+		<Section collapsed="false" id="Crit" subsection="Crits"/>
+		<Section collapsed="false" id="Impale" subsection="Impale"/>
+		<Section collapsed="false" id="SkillTypeStats" subsection="SkilltypespecificStats"/>
+		<Section collapsed="false" id="HitChance" subsection="Accuracy"/>
+		<Section collapsed="false" id="Bleed" subsection="Bleed"/>
+		<Section collapsed="false" id="Poison" subsection="Poison"/>
+		<Section collapsed="false" id="Ignite" subsection="Ignite"/>
+		<Section collapsed="false" id="Decay" subsection="Decay"/>
+		<Section collapsed="false" id="LeechGain" subsection="LeechGainonHit"/>
+		<Section collapsed="false" id="EleAilments" subsection="NonDamagingAilments"/>
+		<Section collapsed="false" id="MiscEffects" subsection="OtherEffects"/>
+		<Section collapsed="false" id="Attributes" subsection="Attributes"/>
+		<Section collapsed="false" id="Life" subsection="Life"/>
+		<Section collapsed="false" id="Mana" subsection="Mana"/>
+		<Section collapsed="false" id="EnergyShield" subsection="EnergyShield"/>
+		<Section collapsed="false" id="Ward" subsection="Ward"/>
+		<Section collapsed="false" id="Resist" subsection="Resists"/>
+		<Section collapsed="false" id="Armour" subsection="Armour"/>
+		<Section collapsed="false" id="Evasion" subsection="Evasion"/>
+		<Section collapsed="false" id="DamageAvoidance" subsection="DamageAvoidance"/>
+		<Section collapsed="false" id="DamageAvoidance" subsection="Block"/>
+		<Section collapsed="false" id="DamageAvoidance" subsection="Dodge"/>
+		<Section collapsed="false" id="DamageAvoidance" subsection="SpellSuppression"/>
+		<Section collapsed="false" id="Flasks" subsection="Flasks"/>
+		<Section collapsed="true" id="Flasks" subsection="UtilityFlasks"/>
+		<Section collapsed="true" id="Flasks" subsection="LifeFlasks"/>
+		<Section collapsed="true" id="Flasks" subsection="ManaFlasks"/>
+		<Section collapsed="true" id="Flasks" subsection="Tinctures"/>
+		<Section collapsed="true" id="Rage" subsection="Rage"/>
+		<Section collapsed="true" id="Charges" subsection="Charges"/>
+		<Section collapsed="true" id="Charges" subsection="Endurance"/>
+		<Section collapsed="true" id="Charges" subsection="Frenzy"/>
+		<Section collapsed="true" id="Charges" subsection="Power"/>
+		<Section collapsed="false" id="MiscDefences" subsection="OtherDefences"/>
+		<Section collapsed="false" id="MiscDefences" subsection="Fortification"/>
+		<Section collapsed="false" id="MiscDefences" subsection="StunDuration"/>
+		<Section collapsed="true" id="MiscDefences" subsection="OtherAvoidance"/>
+		<Section collapsed="true" id="MiscDefences" subsection="OtherAilmentDefences"/>
+		<Section collapsed="false" id="DamageTaken" subsection="DamageTaken"/>
+		<Section collapsed="false" id="DamageTaken" subsection="DamagingHits"/>
+		<Section collapsed="false" id="DamageTaken" subsection="EffectiveHealthPool"/>
+		<Section collapsed="false" id="DamageTaken" subsection="MaximumHitTaken"/>
+		<Section collapsed="true" id="DamageTaken" subsection="RecoupandHitTakenOverTime"/>
+		<Section collapsed="false" id="DamageTaken" subsection="DotsandBuildDegens"/>
+		<Section collapsed="true" id="DamageTaken" subsection="EnemyDegens"/>
+	</Calcs>
+	<Config activeConfigSet="1">
+		<ConfigSet id="1" title="Default">
+			<Input boolean="true" name="conditionEnemyChilled"/>
+			<Input boolean="true" name="conditionEnemyShocked"/>
+			<Input boolean="false" name="conditionStationary"/>
+			<Input name="skillForkCount" number="2"/>
+			<Input boolean="true" name="usePowerCharges"/>
+			<Placeholder name="ScorchStacks" number="1"/>
+			<Placeholder name="ShockStacks" number="1"/>
+			<Placeholder name="aspectOfLunarisLunarProtection" number="8"/>
+			<Placeholder name="aspectOfLunarisLunarResistance" number="8"/>
+			<Placeholder name="aspectOfSolarisSunscaldStacks" number="5"/>
+			<Placeholder name="configSpectralTigerCount" number="5"/>
+			<Placeholder name="enemyArmour" number="61989"/>
+			<Placeholder name="enemyChaosDamage" number="896"/>
+			<Placeholder name="enemyChaosResist" number="30"/>
+			<Placeholder name="enemyColdDamage" number="2241"/>
+			<Placeholder name="enemyColdPen" number="3"/>
+			<Placeholder name="enemyColdResist" number="50"/>
+			<Placeholder name="enemyCritChance" number="5"/>
+			<Placeholder name="enemyCritDamage" number="30"/>
+			<Placeholder name="enemyDamageRollRange" number="70"/>
+			<Placeholder name="enemyEvasion" number="10143"/>
+			<Placeholder name="enemyFireDamage" number="2241"/>
+			<Placeholder name="enemyFirePen" number="3"/>
+			<Placeholder name="enemyFireResist" number="50"/>
+			<Placeholder name="enemyLevel" number="84"/>
+			<Placeholder name="enemyLightningDamage" number="2241"/>
+			<Placeholder name="enemyLightningPen" number="3"/>
+			<Placeholder name="enemyLightningResist" number="50"/>
+			<Placeholder name="enemyPhysicalDamage" number="2241"/>
+			<Placeholder name="enemySpeed" number="700"/>
+			<Placeholder name="meleeDistance" number="15"/>
+			<Placeholder name="multiplierEnemyHallowingFlame" number="1"/>
+			<Placeholder name="multiplierHallowingFlameStacksRemovedByAlly" number="1"/>
+			<Placeholder name="multiplierWitheredStackCountSelf" number="15"/>
+			<Placeholder name="projectileDistance" number="40"/>
+			<Placeholder name="sigilOfPowerStages" number="1"/>
+			<CustomModifierBlock enabled="true" title="Default">
+				
+			</CustomModifierBlock>
+		</ConfigSet>
+	</Config>
+	<Import exportParty="false"/>
+	<Items activeItemSet="1" showStatDifferences="true" useSecondWeaponSet="false">
+		<Item id="1">
+			Rarity: UNIQUE
+Healthy Mind
+Cobalt Jewel
+Radius: Large
+Limited to: 1
+Implicits: 0
+20% increased maximum Mana
+Increases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+		</Item>
+		<Item id="2" variant="2">
+			Rarity: UNIQUE
+Foulborn Mind of the Council
+Harlequin Mask
+Evasion: 638
+EvasionBasePercentile: 1
+Energy Shield: 193
+EnergyShieldBasePercentile: 1
+Variant: Pre 3.10.0
+Variant: Current
+Selected Variant: 2
+Quality: 0
+Sockets: G-G-G-G
+LevelReq: 57
+Implicits: 1
++1 to Maximum Power Charges
+{range:0.5}(230-260)% increased Evasion and Energy Shield
+{range:0.5}+(15-20) to maximum Energy Shield
+{mutated}30% of Physical Damage is taken from Mana before Life
+10% chance to Shock
++20% chance to be Shocked
+30% of Lightning Damage is taken from Mana before Life
+Attack Skills have Added Lightning Damage equal to 6% of maximum Mana
+Lose 3% of Mana when you use an Attack Skill
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="3" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 1
+{range:0.5}+(16-24) to Strength and Intelligence
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="4" variant="2">
+			Rarity: UNIQUE
+Grace of the Goddess
+Prophecy Wand
+Variant: Pre 3.26.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: B-B-B
+LevelReq: 68
+Implicits: 1
+{range:0.5}(36-40)% increased Spell Damage
+{range:0.5}(300-350)% increased Physical Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Fire Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Cold Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Lightning Damage
++1 to maximum number of Sacred Wisps
++1 to number of Sacred Wisps Summoned
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="5" variant="2">
+			Rarity: UNIQUE
+Font of Thunder
+Mirrored Spiked Shield
+Evasion: 1148
+EvasionBasePercentile: 1
+Energy Shield: 231
+EnergyShieldBasePercentile: 1
+Variant: 3.16.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: G-G-G
+LevelReq: 66
+Implicits: 1
++5% chance to Suppress Spell Damage
+{range:0.5}(400-500)% increased Evasion and Energy Shield
+{range:0.5}(25-40)% increased Mana Regeneration Rate
++50% chance to be Shocked
+40% of Cold Damage taken as Lightning Damage
+40% of Fire Damage taken as Lightning Damage
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="6">
+			Rarity: UNIQUE
+Mageblood
+Heavy Belt
+LevelReq: 8
+Implicits: 1
+{range:0.5}+(25-35) to Strength
+{range:0.5}+(30-50) to Dexterity
+{range:0.5}+(15-25)% to Fire Resistance
+{range:0.5}+(15-25)% to Cold Resistance
+Magic Utility Flasks cannot be Used
+{range:0.5}Leftmost (2-4) Magic Utility Flasks constantly apply their Flask Effects to you
+Magic Utility Flask Effects cannot be removed
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="7">
+			Rarity: RARE
+T1 Ring A
+Amethyst Ring
+Hunter Item
+Crusader Item
+LevelReq: 30
+Implicits: 1
++1 to Maximum Power Charges
++78 to maximum Mana
++55 to Intelligence
++45% to Fire Resistance
++45% to Cold Resistance
++45% to Lightning Resistance
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="8">
+			Rarity: RARE
+T1 Ring B
+Amethyst Ring
+Hunter Item
+Crusader Item
+LevelReq: 30
+Implicits: 1
++1 to Maximum Power Charges
++78 to maximum Mana
++55 to Intelligence
++45% to Fire Resistance
++45% to Cold Resistance
++45% to Lightning Resistance
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="9">
+			Rarity: RARE
+T1 Gloves
+Sorcerer Gloves
+Energy Shield: 68
+EnergyShieldBasePercentile: 1
+Hunter Item
+Crusader Item
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 69
+Implicits: 0
++73 to maximum Mana
++30% to Lightning Resistance
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+		</Item>
+		<Item id="10">
+			Rarity: RARE
+T1 Boots
+Sorcerer Boots
+Energy Shield: 71
+EnergyShieldBasePercentile: 1
+Hunter Item
+Crusader Item
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 67
+Implicits: 0
++73 to maximum Mana
++30% to Lightning Resistance
+30% increased Movement Speed
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="11" variant="2">
+			Rarity: UNIQUE
+Glorious Vanity
+Timeless Jewel
+Variant: Doryani (Corrupted Soul)
+Variant: Xibaqua (Divine Flesh)
+Variant: Zerphi (Eternal Youth) (Pre 3.11.0)
+Variant: Mazcotl (Immortal Ambition)
+Selected Variant: 2
+Radius: Large
+Implicits: 0
+Bathed in the blood of 1000 sacrificed in the name of Xibaqua
+Passives in radius are Conquered by the Vaal
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="12">
+			Rarity: UNIQUE
+Watcher&apos;s Eye
+Prismatic Jewel
+Limited to: 1
+Implicits: 0
+{range:0.5}(4-6)% increased maximum Energy Shield
+{range:0.5}(4-6)% increased maximum Life
+{range:0.5}(4-6)% increased maximum Mana
+10% of Damage taken from Mana before Life while affected by Clarity
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="13">
+			Rarity: UNIQUE
+Bound by Destiny
+Prismatic Jewel
+Limited to: 1
+Implicits: 0
+Unaffected by Shock if 2 Crusader Items are Equipped
+10% of Elemental Damage taken as Chaos Damage if 4 Hunter Items are Equipped
++1 to Maximum Power Charges if 6 Crusader Items are Equipped
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="14">
+			Rarity: RARE
+MoM Shell
+Vaal Regalia
+Energy Shield: 236
+EnergyShieldBasePercentile: 1
+Shaper Item
+Searing Exarch Item
+Quality: 20
+Sockets: B-B-B-B-B-B
+LevelReq: 68
+Implicits: 1
+While a Pinnacle Atlas Boss is in your Presence, 14% of Damage is taken from Mana before Life
+15% of Damage is taken from Mana before Life
++73 to maximum Mana
++45% to Lightning Resistance
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="15" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 2
+{range:0.5}+(16-24) to Strength and Intelligence
+10% increased Attack Speed
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="16">
+			Rarity: UNIQUE
+Mageblood
+Heavy Belt
+LevelReq: 8
+Implicits: 2
+{range:0.5}+(25-35) to Strength
+6% increased Dexterity
+{range:0.5}+(30-50) to Dexterity
+{range:0.5}+(15-25)% to Fire Resistance
+{range:0.5}+(15-25)% to Cold Resistance
+Magic Utility Flasks cannot be Used
+{range:0.5}Leftmost (2-4) Magic Utility Flasks constantly apply their Flask Effects to you
+Magic Utility Flask Effects cannot be removed
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="17">
+			Rarity: UNIQUE
+Mageblood
+Heavy Belt
+LevelReq: 8
+Implicits: 3
+{range:0.5}+(25-35) to Strength
+6% increased Dexterity
+6% increased Intelligence
+{range:0.5}+(30-50) to Dexterity
+{range:0.5}+(15-25)% to Fire Resistance
+{range:0.5}+(15-25)% to Cold Resistance
+Magic Utility Flasks cannot be Used
+{range:0.5}Leftmost (2-4) Magic Utility Flasks constantly apply their Flask Effects to you
+Magic Utility Flask Effects cannot be removed
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="18">
+			Rarity: RARE
+T1 Boots
+Sorcerer Boots
+Energy Shield: 71
+EnergyShieldBasePercentile: 1
+Hunter Item
+Crusader Item
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 67
+Implicits: 1
+6% increased Action Speed
++73 to maximum Mana
++30% to Lightning Resistance
+30% increased Movement Speed
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="19">
+			Rarity: RARE
+T1 Gloves
+Sorcerer Gloves
+Energy Shield: 68
+EnergyShieldBasePercentile: 1
+Hunter Item
+Crusader Item
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 69
+Implicits: 1
+Curse Enemies with Enfeeble on Hit
++73 to maximum Mana
++30% to Lightning Resistance
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="20" variant="2">
+			Rarity: UNIQUE
+Foulborn Mind of the Council
+Harlequin Mask
+Evasion: 638
+EvasionBasePercentile: 1
+Energy Shield: 193
+EnergyShieldBasePercentile: 1
+Variant: Pre 3.10.0
+Variant: Current
+Selected Variant: 2
+Quality: 0
+Sockets: G-G-G-G
+LevelReq: 57
+Implicits: 2
++1 to Maximum Power Charges
++1 to Maximum Power Charges
+{range:0.5}(230-260)% increased Evasion and Energy Shield
+{range:0.5}+(15-20) to maximum Energy Shield
+{mutated}30% of Physical Damage is taken from Mana before Life
+10% chance to Shock
++20% chance to be Shocked
+30% of Lightning Damage is taken from Mana before Life
+Attack Skills have Added Lightning Damage equal to 6% of maximum Mana
+Lose 3% of Mana when you use an Attack Skill
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+		</Item>
+		<Item id="21">
+			Rarity: RARE
+T1 Ring A
+Amethyst Ring
+Hunter Item
+Crusader Item
+LevelReq: 30
+Implicits: 2
++1 to Maximum Power Charges
+10% increased Attack Speed
++78 to maximum Mana
++55 to Intelligence
++45% to Fire Resistance
++45% to Cold Resistance
++45% to Lightning Resistance
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="22" variant="2">
+			Rarity: UNIQUE
+Grace of the Goddess
+Prophecy Wand
+Variant: Pre 3.26.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: B-B-B
+LevelReq: 68
+Implicits: 2
+{range:0.5}(36-40)% increased Spell Damage
+Damage Penetrates 10% Elemental Resistances
+{range:0.5}(300-350)% increased Physical Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Fire Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Cold Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Lightning Damage
++1 to maximum number of Sacred Wisps
++1 to number of Sacred Wisps Summoned
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="23" variant="2">
+			Rarity: UNIQUE
+Font of Thunder
+Mirrored Spiked Shield
+Evasion: 1148
+EvasionBasePercentile: 1
+Energy Shield: 231
+EnergyShieldBasePercentile: 1
+Variant: 3.16.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: G-G-G
+LevelReq: 66
+Implicits: 2
++5% chance to Suppress Spell Damage
++1 to Minimum Frenzy Charges
+{range:0.5}(400-500)% increased Evasion and Energy Shield
+{range:0.5}(25-40)% increased Mana Regeneration Rate
++50% chance to be Shocked
+40% of Cold Damage taken as Lightning Damage
+40% of Fire Damage taken as Lightning Damage
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="24" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 3
+{crafted}Allocates Fusillade
+{range:0.5}+(16-24) to Strength and Intelligence
+10% increased Attack Speed
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+		</Item>
+		<Item id="25">
+			Rarity: RARE
+MoM Shell SH
+Vaal Regalia
+Energy Shield: 236
+EnergyShieldBasePercentile: 1
+Shaper Item
+Hunter Item
+Quality: 20
+Sockets: B-B-B-B-B-B
+LevelReq: 68
+Implicits: 0
+15% of Damage is taken from Mana before Life
++73 to maximum Mana
++45% to Lightning Resistance
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="26">
+			Rarity: UNIQUE
+Watcher&apos;s Eye
+Prismatic Jewel
+Limited to: 1
+Implicits: 0
+6% increased maximum Energy Shield
+6% increased maximum Life
+6% increased maximum Mana
+10% of Damage taken from Mana before Life while affected by Clarity
+60% increased Attack Damage while affected by Precision
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="27">
+			Rarity: RARE
+Hunter Shell
+Vaal Regalia
+Energy Shield: 236
+EnergyShieldBasePercentile: 1
+Hunter Item
+Crusader Item
+Quality: 20
+Sockets: B-B-B-B-B-B
+LevelReq: 68
+Implicits: 0
++73 to maximum Mana
++45% to Lightning Resistance
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+		</Item>
+		<Item id="28">
+			Rarity: UNIQUE
+Ralakesh&apos;s Impatience
+Riveted Boots
+Armour: 85
+ArmourBasePercentile: 1
+Energy Shield: 18
+EnergyShieldBasePercentile: 1
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 36
+Implicits: 0
++20% to Cold Resistance
++20% to Chaos Resistance
+20% increased Movement Speed
+-1 to Maximum Power Charges
+Count as having maximum number of Power Charges
+Corrupted Blood cannot be inflicted on you
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="29">
+			Rarity: MAGIC
+Abecedarian&apos;s Silver Flask
+Quality: 20
+LevelReq: 27
+Implicits: 0
+25% increased effect
+			<ModRange id="2" range="0.5"/>
+		</Item>
+		<Item id="30" variant="5">
+			Rarity: UNIQUE
+Cloak of Defiance
+Lacquered Garb
+Evasion: 1974
+EvasionBasePercentile: 1
+Energy Shield: 408
+EnergyShieldBasePercentile: 1
+Hunter Item
+Variant: Pre 1.3.0
+Variant: Pre 3.0.0
+Variant: Pre 3.5.0
+Variant: Pre 3.19.0
+Variant: Current
+Selected Variant: 5
+Quality: 20
+Sockets: G-G-G-G-G-G
+LevelReq: 52
+Implicits: 0
+{variant:1,2,3}150% increased Evasion and Energy Shield
+{variant:4,5}400% increased Evasion and Energy Shield
+{variant:1,2}+110 to maximum Mana
+{variant:3,4,5}+150 to maximum Mana
+{variant:3,4,5}Regenerate 1% of Mana per second
+{variant:1,2}50% increased Mana Regeneration Rate
+{variant:1,3,4}10% of Damage is taken from Mana before Life
+Mind Over Matter
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="31" variant="4">
+			Rarity: UNIQUE
+Auxium
+Crystal Belt
+Variant: Pre 1.0.0
+Variant: Pre 2.6.0
+Variant: Pre 3.5.0
+Variant: Current
+Selected Variant: 4
+{variant:1,2}Chain Belt
+{variant:3,4}Crystal Belt
+LevelReq: 79
+Implicits: 2
+{tags:defences}{variant:1,2}+20 to maximum Energy Shield
+{tags:defences}{variant:3,4}+100 to maximum Energy Shield
+{tags:defences}+70 to maximum Energy Shield
+{tags:resource}+55 to maximum Mana
+{variant:2,3}Chill Effect and Freeze Duration on you are based on 65% of Energy Shield
+{variant:4}Chill Effect and Freeze Duration on you are based on 100% of Energy Shield
+{tags:elemental_damage,attack}{variant:1}30% increased Elemental Damage with Attack Skills
+{tags:elemental_damage,attack}{variant:2,3}20% increased Elemental Damage with Attack Skills
+{tags:elemental_damage,attack}{variant:4}25% increased Elemental Damage with Attack Skills per Power Charge
+{tags:resource,attack}{variant:2,3,4}0.2% of Attack Damage Leeched as Mana per Power Charge
+{tags:attack,mana}{variant:1}0.2% of Physical Attack Damage Leeched as Mana per Power Charge
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+		</Item>
+		<Item id="32">
+			Rarity: RARE
+Mana Jewel
+Cobalt Jewel
+Implicits: 0
+10% increased maximum Mana
+12% increased Attack Speed with Wands
+18% increased Critical Strike Multiplier
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="33" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 4
+{crafted}Allocates Fusillade
+{range:0.5}+(16-24) to Strength and Intelligence
+10% increased Attack Speed
++1 to Minimum Frenzy Charges
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+		</Item>
+		<Item id="34" variant="4">
+			Rarity: UNIQUE
+Auxium
+Crystal Belt
+Variant: Pre 1.0.0
+Variant: Pre 2.6.0
+Variant: Pre 3.5.0
+Variant: Current
+Selected Variant: 4
+{variant:1,2}Chain Belt
+{variant:3,4}Crystal Belt
+LevelReq: 79
+Implicits: 3
+{tags:defences}{variant:1,2}+20 to maximum Energy Shield
+{tags:defences}{variant:3,4}+100 to maximum Energy Shield
++16% to all Elemental Resistances
+{tags:defences}+70 to maximum Energy Shield
+{tags:resource}+55 to maximum Mana
+{variant:2,3}Chill Effect and Freeze Duration on you are based on 65% of Energy Shield
+{variant:4}Chill Effect and Freeze Duration on you are based on 100% of Energy Shield
+{tags:elemental_damage,attack}{variant:1}30% increased Elemental Damage with Attack Skills
+{tags:elemental_damage,attack}{variant:2,3}20% increased Elemental Damage with Attack Skills
+{tags:elemental_damage,attack}{variant:4}25% increased Elemental Damage with Attack Skills per Power Charge
+{tags:resource,attack}{variant:2,3,4}0.2% of Attack Damage Leeched as Mana per Power Charge
+{tags:attack,mana}{variant:1}0.2% of Physical Attack Damage Leeched as Mana per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+			<ModRange id="12" range="0.5"/>
+		</Item>
+		<Item id="35" variant="5">
+			Rarity: UNIQUE
+Cloak of Defiance
+Lacquered Garb
+Evasion: 1974
+EvasionBasePercentile: 1
+Energy Shield: 408
+EnergyShieldBasePercentile: 1
+Hunter Item
+Variant: Pre 1.3.0
+Variant: Pre 3.0.0
+Variant: Pre 3.5.0
+Variant: Pre 3.19.0
+Variant: Current
+Selected Variant: 5
+Quality: 20
+Sockets: G-G-G-G-G-G
+LevelReq: 52
+Implicits: 1
+50% increased Damage
+{variant:1,2,3}150% increased Evasion and Energy Shield
+{variant:4,5}400% increased Evasion and Energy Shield
+{variant:1,2}+110 to maximum Mana
+{variant:3,4,5}+150 to maximum Mana
+{variant:3,4,5}Regenerate 1% of Mana per second
+{variant:1,2}50% increased Mana Regeneration Rate
+{variant:1,3,4}10% of Damage is taken from Mana before Life
+Mind Over Matter
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="36">
+			Rarity: UNIQUE
+Ralakesh&apos;s Impatience
+Riveted Boots
+Armour: 85
+ArmourBasePercentile: 1
+Energy Shield: 18
+EnergyShieldBasePercentile: 1
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 36
+Implicits: 1
+6% increased Action Speed
++20% to Cold Resistance
++20% to Chaos Resistance
+20% increased Movement Speed
+-1 to Maximum Power Charges
+Count as having maximum number of Power Charges
+Corrupted Blood cannot be inflicted on you
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="37">
+			Rarity: RARE
+T1 Gloves
+Sorcerer Gloves
+Energy Shield: 68
+EnergyShieldBasePercentile: 1
+Hunter Item
+Crusader Item
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 69
+Implicits: 2
+Curse Enemies with Enfeeble on Hit
+10% increased Attack Speed
++73 to maximum Mana
++30% to Lightning Resistance
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="38" variant="2">
+			Rarity: UNIQUE
+Foulborn Mind of the Council
+Harlequin Mask
+Evasion: 638
+EvasionBasePercentile: 1
+Energy Shield: 193
+EnergyShieldBasePercentile: 1
+Variant: Pre 3.10.0
+Variant: Current
+Selected Variant: 2
+Quality: 0
+Sockets: G-G-G-G
+LevelReq: 57
+Implicits: 3
++1 to Maximum Power Charges
++1 to Maximum Power Charges
++1 to Maximum Power Charges
+{range:0.5}(230-260)% increased Evasion and Energy Shield
+{range:0.5}+(15-20) to maximum Energy Shield
+{mutated}30% of Physical Damage is taken from Mana before Life
+10% chance to Shock
++20% chance to be Shocked
+30% of Lightning Damage is taken from Mana before Life
+Attack Skills have Added Lightning Damage equal to 6% of maximum Mana
+Lose 3% of Mana when you use an Attack Skill
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+		</Item>
+		<Item id="39">
+			Rarity: RARE
+T1 Ring A
+Amethyst Ring
+Hunter Item
+Crusader Item
+LevelReq: 30
+Implicits: 3
++1 to Maximum Power Charges
+10% increased Attack Speed
+10% increased Attack Speed
++78 to maximum Mana
++55 to Intelligence
++45% to Fire Resistance
++45% to Cold Resistance
++45% to Lightning Resistance
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="40" variant="2">
+			Rarity: UNIQUE
+Grace of the Goddess
+Prophecy Wand
+Variant: Pre 3.26.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: B-B-B
+LevelReq: 68
+Implicits: 3
+{range:0.5}(36-40)% increased Spell Damage
+Damage Penetrates 10% Elemental Resistances
+Damage Penetrates 10% Elemental Resistances
+{range:0.5}(300-350)% increased Physical Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Fire Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Cold Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Lightning Damage
++1 to maximum number of Sacred Wisps
++1 to number of Sacred Wisps Summoned
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="41" variant="2">
+			Rarity: UNIQUE
+Font of Thunder
+Mirrored Spiked Shield
+Evasion: 1148
+EvasionBasePercentile: 1
+Energy Shield: 231
+EnergyShieldBasePercentile: 1
+Variant: 3.16.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: G-G-G
+LevelReq: 66
+Implicits: 3
++5% chance to Suppress Spell Damage
++1 to Minimum Frenzy Charges
++1 to Minimum Frenzy Charges
+{range:0.5}(400-500)% increased Evasion and Energy Shield
+{range:0.5}(25-40)% increased Mana Regeneration Rate
++50% chance to be Shocked
+40% of Cold Damage taken as Lightning Damage
+40% of Fire Damage taken as Lightning Damage
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="42" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 5
+{crafted}Allocates Fusillade
+{crafted}Allocates Aspect of Stone
+{range:0.5}+(16-24) to Strength and Intelligence
+10% increased Attack Speed
++1 to Minimum Frenzy Charges
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+			<ModRange id="12" range="0.5"/>
+		</Item>
+		<Item id="43">
+			Rarity: UNIQUE
+Watcher&apos;s Eye
+Prismatic Jewel
+Limited to: 1
+Implicits: 0
+6% increased maximum Energy Shield
+6% increased maximum Life
+6% increased maximum Mana
+10% of Damage taken from Mana before Life while affected by Clarity
+15% increased Attack Speed while affected by Precision
+60% increased Attack Damage while affected by Precision
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="44">
+			Rarity: RARE
+Opt Ring 1
+Amethyst Ring
+Elder Item
+Hunter Item
+LevelReq: 30
+Implicits: 2
++1 to Maximum Power Charges
+10% increased Attack Speed
++45% to Lightning Resistance
++480 to Accuracy Rating
++78 to maximum Mana
+20% increased Global Accuracy Rating
+42% increased Elemental Damage with Attack Skills
+Adds 7 to 72 Lightning Damage to Attacks
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="45">
+			Rarity: RARE
+Opt Ring 2
+Amethyst Ring
+Elder Item
+Hunter Item
+LevelReq: 30
+Implicits: 1
++1 to Maximum Power Charges
++35% to Lightning Resistance
++480 to Accuracy Rating
++78 to maximum Mana
+20% increased Global Accuracy Rating
+30% increased Light Radius
+42% increased Elemental Damage with Attack Skills
+Adds 7 to 72 Lightning Damage to Attacks
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="46">
+			Rarity: RARE
+Opt Gloves Elder
+Sorcerer Gloves
+Energy Shield: 72
+EnergyShieldBasePercentile: 1
+Elder Item
+Hunter Item
+Quality: 0
+Sockets: B-B-B-B
+LevelReq: 69
+Implicits: 2
+Curse Enemies with Enfeeble on Hit
+10% increased Attack Speed
++35% to Lightning Resistance
++73 to maximum Mana
+16% increased Attack Speed
+14% increased Attack and Cast Speed
++15 to maximum Energy Shield
++19 to maximum Mana
+Adds 1 to 60 Lightning Damage
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="47">
+			Rarity: UNIQUE
+Mageblood
+Heavy Belt
+LevelReq: 44
+Implicits: 1
+{tags:attribute}+35 to Strength
+{tags:attribute}+50 to Dexterity
+{tags:resistance}+25% to Fire Resistance
+{tags:resistance}+25% to Cold Resistance
+Magic Utility Flasks cannot be Used
+Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you
+Magic Utility Flask Effects cannot be removed
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="48">
+			Rarity: NORMAL
+Iron Flask
+Quality: 20
+LevelReq: 27
+Implicits: 0
+		</Item>
+		<Item id="49">
+			Rarity: NORMAL
+Iron Flask
+Quality: 20
+LevelReq: 27
+Implicits: 0
+		</Item>
+		<Item id="50">
+			Rarity: NORMAL
+Iron Flask
+Quality: 20
+LevelReq: 27
+Implicits: 0
+		</Item>
+		<Item id="51">
+			Rarity: NORMAL
+Iron Flask
+Quality: 20
+LevelReq: 27
+Implicits: 0
+		</Item>
+		<Item id="52">
+			Rarity: NORMAL
+Iron Flask
+Quality: 20
+LevelReq: 27
+Implicits: 0
+		</Item>
+		<Item id="53">
+			Rarity: MAGIC
+Abecedarian&apos;s Topaz Flask
+Quality: 20
+LevelReq: 18
+Implicits: 0
+25% increased effect
+17% increased Attack Speed during Effect
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="54">
+			Rarity: MAGIC
+Abecedarian&apos;s Granite Flask
+Quality: 20
+LevelReq: 27
+Implicits: 0
+25% increased effect
+60% increased Armour during Effect
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="55">
+			Rarity: MAGIC
+Abecedarian&apos;s Bismuth Flask
+Quality: 20
+LevelReq: 8
+Implicits: 0
+25% increased effect
+60% increased Evasion Rating during Effect
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="56">
+			Rarity: MAGIC
+Abecedarian&apos;s Silver Flask
+Quality: 20
+LevelReq: 27
+Implicits: 0
+25% increased effect
+34% chance to Freeze, Shock and Ignite during Effect
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="57">
+			Rarity: UNIQUE
+Watcher&apos;s Eye
+Prismatic Jewel
+Limited to: 1
+Implicits: 0
+6% increased maximum Energy Shield
+6% increased maximum Life
+6% increased maximum Mana
+10% of Damage taken from Mana before Life while affected by Clarity
+15% increased Attack Speed while affected by Precision
+15% chance to Recover 10% of Mana when you use a Skill while affected by Clarity
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="58" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 6
+{crafted}Allocates Fusillade
+{crafted}Allocates Aspect of Stone
+{range:0.5}+(16-24) to Strength and Intelligence
+10% increased Attack Speed
++1 to Minimum Frenzy Charges
+10% increased Attack Speed
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+			<ModRange id="12" range="0.5"/>
+			<ModRange id="13" range="0.5"/>
+		</Item>
+		<Item id="59">
+			Rarity: UNIQUE
+Mageblood
+Heavy Belt
+LevelReq: 44
+Implicits: 2
+{tags:attribute}+35 to Strength
+12% increased Attack Speed during any Flask Effect
+{tags:attribute}+50 to Dexterity
+{tags:resistance}+25% to Fire Resistance
+{tags:resistance}+25% to Cold Resistance
+Magic Utility Flasks cannot be Used
+Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you
+Magic Utility Flask Effects cannot be removed
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="60" variant="5">
+			Rarity: UNIQUE
+Cloak of Defiance
+Lacquered Garb
+Evasion: 1974
+EvasionBasePercentile: 1
+Energy Shield: 408
+EnergyShieldBasePercentile: 1
+Hunter Item
+Variant: Pre 1.3.0
+Variant: Pre 3.0.0
+Variant: Pre 3.5.0
+Variant: Pre 3.19.0
+Variant: Current
+Selected Variant: 5
+Quality: 20
+Sockets: G-G-G-G-G-G
+LevelReq: 52
+Implicits: 2
+50% increased Damage
+50% increased Damage
+{variant:1,2,3}150% increased Evasion and Energy Shield
+{variant:4,5}400% increased Evasion and Energy Shield
+{variant:1,2}+110 to maximum Mana
+{variant:3,4,5}+150 to maximum Mana
+{variant:3,4,5}Regenerate 1% of Mana per second
+{variant:1,2}50% increased Mana Regeneration Rate
+{variant:1,3,4}10% of Damage is taken from Mana before Life
+Mind Over Matter
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+		</Item>
+		<Item id="61">
+			Rarity: UNIQUE
+Ralakesh&apos;s Impatience
+Riveted Boots
+Armour: 85
+ArmourBasePercentile: 1
+Energy Shield: 18
+EnergyShieldBasePercentile: 1
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 36
+Implicits: 2
+6% increased Action Speed
+6% increased Action Speed
++20% to Cold Resistance
++20% to Chaos Resistance
+20% increased Movement Speed
+-1 to Maximum Power Charges
+Count as having maximum number of Power Charges
+Corrupted Blood cannot be inflicted on you
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="62">
+			Rarity: RARE
+Opt Gloves Elder
+Sorcerer Gloves
+Energy Shield: 72
+EnergyShieldBasePercentile: 1
+Elder Item
+Hunter Item
+Quality: 0
+Sockets: B-B-B-B
+LevelReq: 69
+Implicits: 3
+Curse Enemies with Enfeeble on Hit
+10% increased Attack Speed
+10% increased Attack Speed
++35% to Lightning Resistance
++73 to maximum Mana
+16% increased Attack Speed
+14% increased Attack and Cast Speed
++15 to maximum Energy Shield
++19 to maximum Mana
+Adds 1 to 60 Lightning Damage
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+		</Item>
+		<Item id="63" variant="2">
+			Rarity: UNIQUE
+Foulborn Mind of the Council
+Harlequin Mask
+Evasion: 638
+EvasionBasePercentile: 1
+Energy Shield: 193
+EnergyShieldBasePercentile: 1
+Variant: Pre 3.10.0
+Variant: Current
+Selected Variant: 2
+Quality: 0
+Sockets: G-G-G-G
+LevelReq: 57
+Implicits: 4
++1 to Maximum Power Charges
++1 to Maximum Power Charges
++1 to Maximum Power Charges
++2% to maximum Lightning Resistance
+{range:0.5}(230-260)% increased Evasion and Energy Shield
+{range:0.5}+(15-20) to maximum Energy Shield
+{mutated}30% of Physical Damage is taken from Mana before Life
+10% chance to Shock
++20% chance to be Shocked
+30% of Lightning Damage is taken from Mana before Life
+Attack Skills have Added Lightning Damage equal to 6% of maximum Mana
+Lose 3% of Mana when you use an Attack Skill
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+			<ModRange id="12" range="0.5"/>
+		</Item>
+		<Item id="64">
+			Rarity: RARE
+Opt Ring 1
+Amethyst Ring
+Elder Item
+Hunter Item
+LevelReq: 30
+Implicits: 3
++1 to Maximum Power Charges
+10% increased Attack Speed
+25% increased Damage
++45% to Lightning Resistance
++480 to Accuracy Rating
++78 to maximum Mana
+20% increased Global Accuracy Rating
+42% increased Elemental Damage with Attack Skills
+Adds 7 to 72 Lightning Damage to Attacks
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="65" variant="2">
+			Rarity: UNIQUE
+Grace of the Goddess
+Prophecy Wand
+Variant: Pre 3.26.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: B-B-B
+LevelReq: 68
+Implicits: 4
+{range:0.5}(36-40)% increased Spell Damage
+Damage Penetrates 10% Elemental Resistances
+Damage Penetrates 10% Elemental Resistances
+Damage Penetrates 10% Elemental Resistances
+{range:0.5}(300-350)% increased Physical Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Fire Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Cold Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Lightning Damage
++1 to maximum number of Sacred Wisps
++1 to number of Sacred Wisps Summoned
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+		</Item>
+		<Item id="66" variant="2">
+			Rarity: UNIQUE
+Font of Thunder
+Mirrored Spiked Shield
+Evasion: 1148
+EvasionBasePercentile: 1
+Energy Shield: 231
+EnergyShieldBasePercentile: 1
+Variant: 3.16.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: G-G-G
+LevelReq: 66
+Implicits: 4
++5% chance to Suppress Spell Damage
++1 to Minimum Frenzy Charges
++1 to Minimum Frenzy Charges
+30% increased Chance to Block
+{range:0.5}(400-500)% increased Evasion and Energy Shield
+{range:0.5}(25-40)% increased Mana Regeneration Rate
++50% chance to be Shocked
+40% of Cold Damage taken as Lightning Damage
+40% of Fire Damage taken as Lightning Damage
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="67" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 7
+{crafted}Allocates Fusillade
+{crafted}Allocates Aspect of Stone
+{crafted}Allocates Elder Power
+{range:0.5}+(16-24) to Strength and Intelligence
+10% increased Attack Speed
++1 to Minimum Frenzy Charges
+10% increased Attack Speed
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+			<ModRange id="12" range="0.5"/>
+			<ModRange id="13" range="0.5"/>
+			<ModRange id="14" range="0.5"/>
+		</Item>
+		<Item id="68">
+			Rarity: UNIQUE
+Mageblood
+Heavy Belt
+LevelReq: 44
+Implicits: 2
+12% increased Attack Speed during any Flask Effect
+5% increased Attributes
+{tags:attribute}+50 to Dexterity
+{tags:resistance}+25% to Fire Resistance
+{tags:resistance}+25% to Cold Resistance
+Magic Utility Flasks cannot be Used
+Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you
+Magic Utility Flask Effects cannot be removed
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="69">
+			Rarity: RARE
+Opt Ring 2
+Amethyst Ring
+Elder Item
+Hunter Item
+LevelReq: 30
+Implicits: 2
++1 to Maximum Power Charges
+10% increased Attack Speed
++35% to Lightning Resistance
++480 to Accuracy Rating
++78 to maximum Mana
+20% increased Global Accuracy Rating
+30% increased Light Radius
+42% increased Elemental Damage with Attack Skills
+Adds 7 to 72 Lightning Damage to Attacks
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="70" variant="2">
+			Rarity: UNIQUE
+Foulborn Mind of the Council
+Harlequin Mask
+Evasion: 638
+EvasionBasePercentile: 1
+Energy Shield: 193
+EnergyShieldBasePercentile: 1
+Variant: Pre 3.10.0
+Variant: Current
+Selected Variant: 2
+Quality: 0
+Sockets: G-G-G-G
+LevelReq: 57
+Implicits: 2
++1 to Maximum Power Charges
++2% to maximum Lightning Resistance
+{range:0.5}(230-260)% increased Evasion and Energy Shield
+{range:0.5}+(15-20) to maximum Energy Shield
+{mutated}30% of Physical Damage is taken from Mana before Life
+10% chance to Shock
++20% chance to be Shocked
+30% of Lightning Damage is taken from Mana before Life
+Attack Skills have Added Lightning Damage equal to 6% of maximum Mana
+Lose 3% of Mana when you use an Attack Skill
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+		</Item>
+		<Item id="71" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 5
+{crafted}Allocates Fusillade
+{crafted}Allocates Aspect of Stone
+{crafted}Allocates Elder Power
+10% increased Attack Speed
++1 to Minimum Frenzy Charges
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+			<ModRange id="12" range="0.5"/>
+		</Item>
+		<Item id="72">
+			Rarity: RARE
+Opt Ring 1
+Amethyst Ring
+Elder Item
+Hunter Item
+LevelReq: 30
+Implicits: 2
++1 to Maximum Power Charges
+10% increased Attack Speed
++45% to Lightning Resistance
++480 to Accuracy Rating
++78 to maximum Mana
+20% increased Global Accuracy Rating
+42% increased Elemental Damage with Attack Skills
+Adds 7 to 72 Lightning Damage to Attacks
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="73">
+			Rarity: RARE
+Opt Ring 2
+Amethyst Ring
+Elder Item
+Hunter Item
+LevelReq: 30
+Implicits: 2
++1 to Maximum Power Charges
+10% increased Attack Speed
++35% to Lightning Resistance
++480 to Accuracy Rating
++78 to maximum Mana
+20% increased Global Accuracy Rating
+30% increased Light Radius
+42% increased Elemental Damage with Attack Skills
+Adds 7 to 72 Lightning Damage to Attacks
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="74">
+			Rarity: RARE
+Opt Gloves Elder
+Sorcerer Gloves
+Energy Shield: 72
+EnergyShieldBasePercentile: 1
+Elder Item
+Hunter Item
+Quality: 0
+Sockets: B-B-B-B
+LevelReq: 69
+Implicits: 2
+Curse Enemies with Enfeeble on Hit
+10% increased Attack Speed
++35% to Lightning Resistance
++73 to maximum Mana
+16% increased Attack Speed
+14% increased Attack and Cast Speed
++15 to maximum Energy Shield
++19 to maximum Mana
+Adds 1 to 60 Lightning Damage
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="75">
+			Rarity: UNIQUE
+Ralakesh&apos;s Impatience
+Riveted Boots
+Armour: 85
+ArmourBasePercentile: 1
+Energy Shield: 18
+EnergyShieldBasePercentile: 1
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 36
+Implicits: 1
+6% increased Action Speed
++20% to Cold Resistance
++20% to Chaos Resistance
+20% increased Movement Speed
+-1 to Maximum Power Charges
+Count as having maximum number of Power Charges
+Corrupted Blood cannot be inflicted on you
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="76">
+			Rarity: UNIQUE
+Mageblood
+Heavy Belt
+LevelReq: 44
+Implicits: 2
+12% increased Attack Speed during any Flask Effect
+5% increased Attributes
+{tags:attribute}+50 to Dexterity
+{tags:resistance}+25% to Fire Resistance
+{tags:resistance}+25% to Cold Resistance
+Magic Utility Flasks cannot be Used
+Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you
+Magic Utility Flask Effects cannot be removed
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="77" variant="5">
+			Rarity: UNIQUE
+Cloak of Defiance
+Lacquered Garb
+Evasion: 1974
+EvasionBasePercentile: 1
+Energy Shield: 408
+EnergyShieldBasePercentile: 1
+Hunter Item
+Variant: Pre 1.3.0
+Variant: Pre 3.0.0
+Variant: Pre 3.5.0
+Variant: Pre 3.19.0
+Variant: Current
+Selected Variant: 5
+Quality: 20
+Sockets: G-G-G-G-G-G
+LevelReq: 52
+Implicits: 1
+50% increased Damage
+{variant:1,2,3}150% increased Evasion and Energy Shield
+{variant:4,5}400% increased Evasion and Energy Shield
+{variant:1,2}+110 to maximum Mana
+{variant:3,4,5}+150 to maximum Mana
+{variant:3,4,5}Regenerate 1% of Mana per second
+{variant:1,2}50% increased Mana Regeneration Rate
+{variant:1,3,4}10% of Damage is taken from Mana before Life
+Mind Over Matter
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+		</Item>
+		<Item id="78" variant="2">
+			Rarity: UNIQUE
+Grace of the Goddess
+Prophecy Wand
+Variant: Pre 3.26.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: B-B-B
+LevelReq: 68
+Implicits: 1
+Damage Penetrates 10% Elemental Resistances
+{range:0.5}(300-350)% increased Physical Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Fire Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Cold Damage
+{range:0.5}Gain (10-50)% of Physical Damage as Extra Lightning Damage
++1 to maximum number of Sacred Wisps
++1 to number of Sacred Wisps Summoned
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="79" variant="2">
+			Rarity: UNIQUE
+Font of Thunder
+Mirrored Spiked Shield
+Evasion: 1148
+EvasionBasePercentile: 1
+Energy Shield: 231
+EnergyShieldBasePercentile: 1
+Variant: 3.16.0
+Variant: Current
+Selected Variant: 2
+Quality: 20
+Sockets: G-G-G
+LevelReq: 66
+Implicits: 2
++1 to Minimum Frenzy Charges
+30% increased Chance to Block
+{range:0.5}(400-500)% increased Evasion and Energy Shield
+{range:0.5}(25-40)% increased Mana Regeneration Rate
++50% chance to be Shocked
+40% of Cold Damage taken as Lightning Damage
+40% of Fire Damage taken as Lightning Damage
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="80" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 6
+{crafted}Allocates Fusillade
+{crafted}Allocates Aspect of Stone
+{crafted}Allocates Elder Power
+{crafted}Allocates Arcing Blows
+10% increased Attack Speed
++1 to Minimum Frenzy Charges
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+			<ModRange id="11" range="0.5"/>
+			<ModRange id="12" range="0.5"/>
+			<ModRange id="13" range="0.5"/>
+		</Item>
+		<ItemSet id="1" title="Default" useSecondWeaponSet="false">
+			<Slot itemId="78" itemPbURL="" name="Weapon 1"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap Abyssal Socket 6"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Abyssal Socket 6"/>
+			<Slot itemId="79" itemPbURL="" name="Weapon 2"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Swap"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Swap Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Swap Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Swap Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Swap Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Swap Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Swap Abyssal Socket 6"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Abyssal Socket 6"/>
+			<Slot itemId="70" itemPbURL="" name="Helmet"/>
+			<Slot itemId="0" itemPbURL="" name="Helmet Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Helmet Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Helmet Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Helmet Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Helmet Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Helmet Abyssal Socket 6"/>
+			<Slot itemId="77" itemPbURL="" name="Body Armour"/>
+			<Slot itemId="0" itemPbURL="" name="Body Armour Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Body Armour Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Body Armour Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Body Armour Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Body Armour Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Body Armour Abyssal Socket 6"/>
+			<Slot itemId="74" itemPbURL="" name="Gloves"/>
+			<Slot itemId="0" itemPbURL="" name="Gloves Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Gloves Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Gloves Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Gloves Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Gloves Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Gloves Abyssal Socket 6"/>
+			<Slot itemId="75" itemPbURL="" name="Boots"/>
+			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 6"/>
+			<Slot itemId="80" itemPbURL="" name="Amulet"/>
+			<Slot itemId="72" itemPbURL="" name="Ring 1"/>
+			<Slot itemId="73" itemPbURL="" name="Ring 2"/>
+			<Slot itemId="0" itemPbURL="" name="Ring 3"/>
+			<Slot itemId="76" itemPbURL="" name="Belt"/>
+			<Slot itemId="0" itemPbURL="" name="Belt Abyssal Socket 1"/>
+			<Slot itemId="0" itemPbURL="" name="Belt Abyssal Socket 2"/>
+			<Slot itemId="0" itemPbURL="" name="Belt Abyssal Socket 3"/>
+			<Slot itemId="0" itemPbURL="" name="Belt Abyssal Socket 4"/>
+			<Slot itemId="0" itemPbURL="" name="Belt Abyssal Socket 5"/>
+			<Slot itemId="0" itemPbURL="" name="Belt Abyssal Socket 6"/>
+			<Slot itemId="0" itemPbURL="" name="Graft 1"/>
+			<Slot itemId="0" itemPbURL="" name="Graft 2"/>
+			<Slot itemId="53" itemPbURL="" name="Flask 1"/>
+			<Slot itemId="54" itemPbURL="" name="Flask 2"/>
+			<Slot itemId="55" itemPbURL="" name="Flask 3"/>
+			<Slot itemId="56" itemPbURL="" name="Flask 4"/>
+			<Slot itemId="52" itemPbURL="" name="Flask 5"/>
+			<Slot itemId="0" itemPbURL="" name="Head"/>
+			<Slot itemId="0" itemPbURL="" name="Body"/>
+			<Slot itemId="0" itemPbURL="" name="Arm"/>
+			<Slot itemId="0" itemPbURL="" name="Leg"/>
+			<SocketIdURL itemPbURL="" name="Jewel 26196" nodeId="26196"/>
+			<SocketIdURL itemPbURL="" name="Jewel 31683" nodeId="31683"/>
+			<SocketIdURL itemPbURL="" name="Jewel 33631" nodeId="33631"/>
+			<SocketIdURL itemPbURL="" name="Jewel 36634" nodeId="36634"/>
+			<SocketIdURL itemPbURL="" name="Jewel 61834" nodeId="61834"/>
+		</ItemSet>
+		<TradeSearchWeights/>
+	</Items>
+	<Notes>
+		
+	</Notes>
+	<Party ShowAdvanceTools="false" append="false" destination="All"/>
+	<Skills activeSkillSet="1" defaultGemLevel="normalMaximum" defaultGemQuality="0" showLegacyGems="false" showSupportGemTypes="ALL" sortGemsByDPS="true" sortGemsByDPSField="CombinedDPS">
+		<SkillSet id="1">
+			<Skill enabled="true" includeInFullDPS="false" label="Main" mainActiveSkill="1" mainActiveSkillCalcs="1" slot="Body Armour">
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemPowerSiphon" level="20" nameSpec="Power Siphon of the Archmage" quality="20" skillId="PowerSiphonAltX" variantId="PowerSiphonAltX"/>
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemEnhancePlus" level="20" nameSpec="Awakened Enhance" quality="20" skillId="SupportAwakenedEnhance" variantId="SupportAwakenedEnhance"/>
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemInvertTheRules" level="15" nameSpec="Invert the Rules" quality="20" skillId="SupportInvertTheRules" variantId="SupportInvertTheRules"/>
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemElementalFocusPlus" level="20" nameSpec="Awakened Elemental Focus" quality="20" skillId="SupportAwakenedElementalFocus" variantId="SupportAwakenedElementalFocus"/>
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemWeaponElementalDamagePlus" level="20" nameSpec="Awakened Elemental Damage with Attacks" quality="20" skillId="SupportAwakenedElementalDamageWithAttacks" variantId="SupportAwakenedElementalDamageWithAttacks"/>
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemSacredWisps" level="20" nameSpec="Sacred Wisps" quality="20" skillId="SupportSacredWisps" variantId="SupportSacredWisps"/>
+			</Skill>
+			<Skill enabled="true" includeInFullDPS="false" label="Clarity" mainActiveSkill="1" mainActiveSkillCalcs="1" slot="Helmet">
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemClarity" level="20" nameSpec="Clarity" quality="20" skillId="Clarity" variantId="Clarity"/>
+			</Skill>
+			<Skill enabled="true" includeInFullDPS="false" label="Precision" mainActiveSkill="1" mainActiveSkillCalcs="1" slot="Gloves">
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemPrecision" level="20" nameSpec="Precision" quality="20" skillId="Precision" variantId="Precision"/>
+			</Skill>
+			<Skill enabled="true" includeInFullDPS="false" label="" mainActiveSkill="1" mainActiveSkillCalcs="1" slot="Gloves" source="Item:74:Opt Gloves Elder, Sorcerer Gloves">
+				<Gem count="1" enableGlobal1="true" enableGlobal2="false" enabled="true" level="1" nameSpec="Enfeeble" quality="0" skillId="Enfeeble"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Tree activeSpec="1">
+		<Spec ascendClassId="2" classId="5" clusterHashFormatVersion="2" masteryEffects="" nodes="922,2292,2913,4367,5289,5296,7388,8948,10115,10490,10829,11046,11420,11455,11551,12250,12913,13009,13714,14151,15064,15405,16167,17735,18033,18182,18767,19144,19287,19501,20228,20528,20812,20844,21634,21650,22061,22088,22315,22637,23122,24362,25411,25651,25714,26196,26960,27163,27203,27564,27656,27929,28330,28574,29026,29199,29781,29994,30940,31683,31931,32091,33310,33545,33631,33740,34173,34907,35556,36634,36678,36858,37999,38176,38516,38701,39841,39916,41967,42760,42804,43000,43162,44103,44184,44908,45067,45680,46092,46340,46578,46904,46910,47251,48298,48362,48514,49254,49379,49605,49651,50826,50862,51786,53456,55332,55485,56066,56158,56295,57061,58210,60398,60440,61525,61834,61875,62217,62303,62970,63228,63447,63944,63965,65034" secondaryAscendClassId="0" treeVersion="3_30">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABgUCewOaCPQLYREPFKkUsBzcIvQngyj6Kk0rJiycLL8tHy_aMnEy0TWSN0c62DwtPydFR0ZxRwZJT0rIS1dMLU8EUDBRTFFsVIJUklYtVkhXK1htWlJfKmNDZDNkcmZUaVBqG2pDa6xsCG0ZbqpvnnFicg90VXUqe8N8u31bgh6DCYNfg8yFfYhbiuSPGo9Gj_qUb5UglnSXLZuhm-yj76cIpzSn-KiarEesmK9ssAuycLQMtQS18rc4tz64k7yqvOq9gsBmwOPBxcHzxorGrspK0NDYJNi92wLbXtvn3uXjYuvu7BjxivGz8wnzX_X69vz31_nI-d3-CgAA
+			</URL>
+			<Sockets>
+				<Socket itemId="13" nodeId="26196"/>
+				<Socket itemId="1" nodeId="31683"/>
+				<Socket itemId="11" nodeId="33631"/>
+				<Socket itemId="57" nodeId="36634"/>
+				<Socket itemId="32" nodeId="61834"/>
+			</Sockets>
+			<Overrides/>
+		</Spec>
+	</Tree>
+	<TreeView searchStr="" showStatDifferences="true" zoomLevel="3" zoomX="0" zoomY="0"/>
+</PathOfBuilding>

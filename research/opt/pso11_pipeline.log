@@ -1,0 +1,23 @@
+supports done 145
+anoints done 170
+corrupted done 171
+
+supports: {}
+anoint 도유 Arcing Blows: DPS 1,630,135 EHP 109,227
+FINAL {'Charges': 10, 'Crit': 22.45, 'DPS': 1630135.4792025, 'EHP': 109227.25677726, 'EHPmin': 109227.25677726, 'Leech': 0, 'Mana': 8482, 'ManaUnreserved': 8017, 'Manual': 931.5716985, 'MoMraw': 70, 'Net': 289.9283015, 'Phys': 11438, 'Regen': 1221.5, 'Speed': 7.32195, 'leak': 0, 'leakMin': 0, 'minHit': 11438}
+@@AUDIT@@OK
+Amulet: (현재 유지) -> DPS 1,630,135 EHP 109,227 Net +290
+Belt: (현재 유지) -> DPS 1,630,135 EHP 109,227 Net +290
+Body Armour: 50% increased Damage + 6% reduced Lightning Damage taken -> DPS 1,630,135 EHP 111,289 Net +290
+Boots: 6% increased Action Speed + +9% chance to Suppress Spell Damage -> DPS 1,630,135 EHP 113,457 Net +290
+Gloves: (현재 유지) -> DPS 1,630,135 EHP 113,457 Net +290
+Helmet: (현재 유지) -> DPS 1,630,135 EHP 113,457 Net +290
+Ring 1: (현재 유지) -> DPS 1,630,135 EHP 113,457 Net +290
+Ring 2: (현재 유지) -> DPS 1,630,135 EHP 113,457 Net +290
+Weapon 1: Damage Penetrates 10% Elemental Resistances + 5% increased Attack Speed -> DPS 1,717,076 EHP 113,457 Net +240
+Weapon 2: (현재 유지) -> DPS 1,717,076 EHP 113,457 Net +240
+@@AUDIT@@OK
+R0: +Thaumaturgical Protection(1) -> DPS 1,700,236 EHP 117,802
+R1: 개선 없음 (상위 후보: ['+Mystic Bulwark(2)', '+Wandslinger(3)', '+Life(2)', '+Life(2)', '+Mana and Mana on Kill(1)'])
+done builds/mom_pso12.xml
+@@AUDIT@@OK
