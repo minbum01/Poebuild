@@ -114,6 +114,7 @@ ops.trim = function(o)  -- 예산 초과 시: 보호 대상 외 '끝 노드' 중
     if t:find("from Mana before Life") then v = v + 100 end
     if n.type == "Notable" then v = v + 1 end
     return v end
+  if o.values then local vv = o.values; val = function(n) return vv[tostring(n.id)] or 1e9 end end
   local guard = 0
   while ps:CountAllocNodes() > budget and guard < 200 do
     guard = guard + 1
