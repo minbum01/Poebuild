@@ -20,3 +20,6 @@ Ring 2: (현재 유지) -> DPS 1,882,057 EHP 134,026 Net +355
 Weapon 1: (현재 유지) -> DPS 1,882,057 EHP 134,026 Net +355
 Weapon 2: (현재 유지) -> DPS 1,882,057 EHP 134,026 Net +355
 @@AUDIT@@OK
+R0: 개선 없음 (상위 후보: ['+Shield Spell Damage and Spell Block(1)', '+Safeguard(5)', '+Heart of Thunder(5)', '+Life and Flasks(2)', '+Mana(1)'])
+done builds/mom_pso15.xml
+@@AUDIT@@OK
