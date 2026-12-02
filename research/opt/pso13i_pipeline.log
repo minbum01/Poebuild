@@ -1,0 +1,13 @@
+supports done 145
+anoints done 170
+corrupted done 171
+
+supports: {}
+anoint 도유 Soul Siphon: DPS 1,951,827 EHP 147,028
+FINAL {'Charges': 11, 'Crit': 22.8536, 'DPS': 1951826.6241831, 'EHP': 147027.51703668, 'EHPmin': 147027.51703668, 'Leech': 0, 'Mana': 9366, 'ManaUnreserved': 8901, 'Manual': 982.235835, 'MoMraw': 71, 'Net': 391.864165, 'Phys': 12562, 'Regen': 1374.1, 'Speed': 6.9915, 'leak': 0, 'leakMin': 0, 'minHit': 12562}
+@@AUDIT@@OK
+Amulet: (현재 유지) -> DPS 1,951,827 EHP 147,028 Net +392
+Belt: (현재 유지) -> DPS 1,951,827 EHP 147,028 Net +392
+Body Armour: (현재 유지) -> DPS 1,951,827 EHP 147,028 Net +392
+Boots: (현재 유지) -> DPS 1,951,827 EHP 147,028 Net +392
+Gloves: (현재 유지) -> DPS 1,951,827 EHP 147,028 Net +392
