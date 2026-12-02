@@ -32,3 +32,9 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - [확인] Glorious Vanity 홈: 홈 36634 반경엔 MoM이 있어 MoM이 Divine Flesh로 **덮어써짐 → 금지**. 홈 33631(반경 내 키스톤 Eternal Youth뿐, 경로 8)이 최적.
 
 ## 시뮬레이션 결과 요약 → research/results.md
+
+## 추가 확인 (2026-12-02, max3~4 단계)
+- [PoB] 노출(Exposure) 장갑: Invert the Rules 링크에서는 손해. PoB 순서 = 저주·노출 적용 저항 → 반전 → 관통 (`Modules/CalcOffence.lua:3613-3640`). 노출로 저항을 낮추면 반전 값이 줄어듦. 실측: Eater "Inflict Lightning Exposure on Hit, applying -16%" 장갑 → DPS -7%, EHP -11%.
+- [PoB] Watcher's Eye 3줄(Clarity MoM + Precision 공속 15% + Precision 공격피해 60%) → DPS +7.8%.
+- [확인] Hunter 4개 구성(max4): 반지 2 + 장갑 + 몸통 Cloak(H). Ralakesh 는 비영향.
+- 클러스터(SebK식) 손해: research/opt/cluster_test.md

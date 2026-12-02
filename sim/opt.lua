@@ -173,6 +173,11 @@ ops.cluster = function(o)
   end
   return true
 end
+ops.influence = function(o)  -- {op="influence", slot, name="Hunter"}: 현재 아이템에 영향력 추가
+  local raw = slotRaw(o.slot); if not raw then return false end
+  local a, b, c, rest = raw:match("^([^\n]*)\n([^\n]*)\n([^\n]*)\n(.*)$")
+  return setItem(o.slot, a .. "\n" .. b .. "\n" .. c .. "\n" .. o.name .. " Item\n" .. rest)
+end
 ops.config = function(o) build.configTab.input[o.key] = o.value; return true end
 
 local types = { "Physical", "Lightning", "Cold", "Fire", "Chaos" }

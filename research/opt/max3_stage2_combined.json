@@ -1,0 +1,31 @@
+{
+ "ops": [
+  {
+   "op": "jewel",
+   "match": "Watcher's Eye",
+   "raw": "Rarity: UNIQUE\nWatcher's Eye\nPrismatic Jewel\nLimited to: 1\n6% increased maximum Energy Shield\n6% increased maximum Life\n6% increased maximum Mana\n10% of Damage taken from Mana before Life while affected by Clarity\n15% increased Attack Speed while affected by Precision"
+  }
+ ],
+ "log": [
+  "+ WE+[15% increased Attack Speed while affected by Precision]: DPS 689,093 EHP 77,551"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 12,
+   "Crit": 17.6587,
+   "DPS": 689092.9261389,
+   "EHP": 77551.333751609,
+   "EHPmin": 77551.333751609,
+   "Mana": 10087,
+   "ManaUnreserved": 9622,
+   "MoMraw": 72,
+   "Phys": 12615,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 12615
+  },
+  "name": "FINAL",
+  "ok": true
+ }
+}
