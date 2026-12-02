@@ -34,10 +34,12 @@ def load_xml(src: str) -> str:
     return decode_code(src)
 
 
-def calc(xml: str) -> dict:
+def calc(xml: str, tree: str = "3_30", save: str | None = None) -> dict:
     with tempfile.NamedTemporaryFile("w", suffix=".xml", delete=False, encoding="utf-8") as t:
         t.write(xml)
-    env = dict(os.environ, LUA_PATH="../runtime/lua/?.lua;../runtime/lua/?/init.lua;;")
+    env = dict(os.environ, LUA_PATH="../runtime/lua/?.lua;../runtime/lua/?/init.lua;;", POB_TREE=tree)
+    if save:
+        env["POB_SAVE"] = str(pathlib.Path(save).resolve())
     r = subprocess.run(["luajit", str(ROOT / "sim" / "pob_calc.lua"), t.name],
                        cwd=POB_SRC, env=env, capture_output=True, text=True, errors="replace")
     os.unlink(t.name)
@@ -55,6 +57,8 @@ def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("calc"); c.add_argument("src"); c.add_argument("--json", action="store_true")
+    c.add_argument("--tree", default="3_30", help="기준 패시브트리 버전 (기본 3_30, keep=변환 안 함)")
+    c.add_argument("--save", help="(트리 변환된) 빌드를 이 경로에 XML로 저장")
     d = sub.add_parser("decode"); d.add_argument("src"); d.add_argument("-o")
     e = sub.add_parser("encode"); e.add_argument("xml")
     a = ap.parse_args()
@@ -64,11 +68,15 @@ def main():
     elif a.cmd == "encode":
         print(encode_xml(pathlib.Path(a.xml).read_text(encoding="utf-8")))
     else:
-        res = calc(load_xml(a.src))
+        res = calc(load_xml(a.src), a.tree, a.save)
         if a.json:
             print(json.dumps(res, ensure_ascii=False, indent=2)); return
         print(f"{res.get('className')} / {res.get('ascendancy')}  Lv{res.get('level')}  "
               f"tree {res.get('treeVersion')}  main skill: {res.get('mainSkill')}")
+        tc = res.get("treeConverted")
+        if tc:
+            print(f"  * 트리 {tc['from']} -> {tc['to']} 변환: 찍은 노드 {tc['nodesBefore']} -> {tc['nodesAfter']}"
+                  + ("  (사라진 노드 있음! 트리 재확인 필요)" if tc['nodesAfter'] < tc['nodesBefore'] else ""))
         for k, v in res["stats"].items():
             print(f"  {k:28s} {fmt(v)}")
         for w in res.get("warnings", []):

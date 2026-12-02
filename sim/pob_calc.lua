@@ -7,6 +7,20 @@ local xmlText = f:read("*a"); f:close()
 dofile("HeadlessWrapper.lua")
 loadBuildFromXML(xmlText, "sim")
 
+-- 기준 트리 버전 강제 (기본 3_30). POB_TREE=keep 이면 변환 안 함.
+local target = os.getenv("POB_TREE") or "3_30"
+local conv
+if target ~= "keep" and build.spec.treeVersion ~= target then
+  local function count() local n = 0; for _ in pairs(build.spec.allocNodes) do n = n + 1 end; return n end
+  conv = { from = build.spec.treeVersion, to = target, nodesBefore = count() }
+  build.treeTab:ConvertToVersion(target, true, false)
+  runCallback("OnFrame")
+  conv.nodesAfter = count()
+end
+if os.getenv("POB_SAVE") then
+  local sf = assert(io.open(os.getenv("POB_SAVE"), "wb")); sf:write(build:SaveDB("code")); sf:close()
+end
+
 local out = build.calcsTab.mainOutput
 local keys = {
   -- 공격력
@@ -36,10 +50,10 @@ res.className = build.spec and build.spec.curClassName
 res.ascendancy = build.spec and build.spec.curAscendClassName
 res.level = build.characterLevel
 res.treeVersion = build.spec and build.spec.treeVersion
+res.treeConverted = conv
 
 -- 경고 (마나 부족, 속성 요구치 미달 등)
 res.warnings = {}
-for _, k in ipairs({"LifeReservedPercent"}) do end
 if build.controls and build.controls.warnings then
   for _, w in ipairs(build.controls.warnings.lines or {}) do table.insert(res.warnings, w) end
 end

@@ -18,6 +18,11 @@ python3 sim/pob.py calc builds/foo.xml --json
 python3 sim/pob.py decode <코드|URL> -o builds/foo.xml   # 공유코드 -> XML
 python3 sim/pob.py encode builds/foo.xml                # XML -> 공유코드 (PoB에 붙여넣기용)
 ```
+### 기준 버전: 3.30
+- 젬·아이템·몬스터 데이터는 PoB 최신판(=3.30) 것이 항상 쓰인다.
+- 패시브 트리는 빌드에 저장된 버전을 따르므로, `calc`는 기본으로 **3_30 트리로 변환 후 계산**한다.
+  변환 시 사라진 노드가 있으면 경고를 띄운다. `--tree keep`으로 끌 수 있고, `--save out.xml`로 변환 결과 저장.
+
 헤드리스 PoB에는 압축(zlib) 함수가 비어 있어서, 공유코드 변환은 Python에서 한다.
 
 ## 검증 상태 (PoB c93b63b, 2026-11-29 기준)
