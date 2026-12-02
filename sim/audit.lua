@@ -11,6 +11,13 @@ for name, s in pairs(build.itemsTab.slots) do
     if n > 2 and not (it.rarity == "UNIQUE" and n <= 2) then bad[#bad + 1] = name .. " 고정옵션 " .. n .. "줄" end
   end
 end
+-- 도유(Allocates) 는 목걸이에 1개만
+do local s = build.itemsTab.slots["Amulet"]; local it = s and build.itemsTab.items[s.selItemId]
+  if it then local c = 0
+    for _, m in ipairs(it.implicitModLines) do if m.line:find("^Allocates ") then c = c + 1 end end
+    for _, m in ipairs(it.enchantModLines or {}) do if m.line:find("Allocates ") then c = c + 1 end end
+    for _, m in ipairs(it.explicitModLines) do if m.line:find("^Allocates ") and m.crafted then c = c + 1 end end
+    if c > 1 then bad[#bad + 1] = "도유 " .. c .. "개" end end end
 local used = build.spec:CountAllocNodes(); local budget = build.characterLevel - 1 + 23
 if used > budget then bad[#bad + 1] = ("포인트 %d/%d"):format(used, budget) end
 print(#bad == 0 and "@@AUDIT@@OK" or ("@@AUDIT@@FAIL " .. table.concat(bad, " | ")))

@@ -78,3 +78,8 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - 트리 전체 GV 검색(gv_global_search.lua): 어느 홈이든 좋은 시드면 Ritual of Memory(~22% 최대마나) 5개 안팎. 하지만 홈 이동/경로 비용으로 손해(gv_move).
 - Thread of Hope 기하 검색(toh_search.lua): 고리(띠)가 좁아 목표 7개 중 최대 3개만 덮음. 시드 4428+ToH(26725, Massive) → 점수 11.153 < 기준 11.364. 시드 변경 시 현재 정복 노드(Thaumaturgical Protection 등) 손실이 큼.
 - 시드 재최적화 비교: 1000(현재) 11.364 / 483 11.365(DPS 1.45M, EHP 159k, 마나 9,090) / 4428 11.354 / 7376 11.342 → 사실상 동점.
+
+## 정정 (2026-12-02): 도유 누적 버그
+- 조합 단계 anoint op 가 기존 도유를 교체하지 않고 추가 → 목걸이에 "{crafted}Allocates ..." 5개 (Fusillade, Aspect of Stone, Elder Power, Arcing Blows, Soul Siphon). PoB 는 도유를 enchantModLines 로 저장 → audit 가 못 잡음.
+- mom_fix1 (DPS 1.41M / EHP 164k) 무효. 도유 1개로 정리: Aspect of Stone → DPS 970k / EHP 156k (mom_fix2). pso 시리즈 등 이전 최선 수치 전부 과대.
+- 수정: anoint op 가 enchantModLines 의 기존 Allocates 제거 후 1개 추가. audit 에 도유 개수 검사.

@@ -46,7 +46,16 @@ ops.implicits = function(o)
   item:BuildAndParseRaw()
   return setItem(o.slot, item:BuildRaw())
 end
-ops.anoint = function(o) return addLine("Amulet", o.line, { crafted = true }) end
+ops.anoint = function(o)  -- 도유는 1개: 기존 "Allocates" 줄 제거 후 추가
+  local raw = slotRaw("Amulet"); if not raw then return false end
+  local item = new("Item"):Item(raw)
+  for i = #item.implicitModLines, 1, -1 do if item.implicitModLines[i].line:find("^Allocates ") then table.remove(item.implicitModLines, i) end end
+  for i = #item.explicitModLines, 1, -1 do if item.explicitModLines[i].line:find("^Allocates ") then table.remove(item.explicitModLines, i) end end
+  for i = #item.enchantModLines, 1, -1 do if item.enchantModLines[i].line:find("Allocates ") then table.remove(item.enchantModLines, i) end end
+  table.insert(item.enchantModLines, { line = o.line, crafted = true })
+  item:BuildAndParseRaw()
+  return setItem("Amulet", item:BuildRaw())
+end
 ops.item = function(o) return setItem(o.slot, o.raw) end
 ops.toggle = function(o) local g = group(o.group); if g then g.enabled = o.enabled end return g ~= nil end
 ops.gem = function(o)
