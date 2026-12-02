@@ -1,12 +1,4 @@
 [
- "Amulet: (현재 유지) -> DPS 1,630,135 EHP 109,227 Net +290",
- "Belt: (현재 유지) -> DPS 1,630,135 EHP 109,227 Net +290",
- "Body Armour: 50% increased Damage + 6% reduced Lightning Damage taken -> DPS 1,630,135 EHP 111,289 Net +290",
- "Boots: 6% increased Action Speed + +9% chance to Suppress Spell Damage -> DPS 1,630,135 EHP 113,457 Net +290",
- "Gloves: (현재 유지) -> DPS 1,630,135 EHP 113,457 Net +290",
- "Helmet: (현재 유지) -> DPS 1,630,135 EHP 113,457 Net +290",
- "Ring 1: (현재 유지) -> DPS 1,630,135 EHP 113,457 Net +290",
- "Ring 2: (현재 유지) -> DPS 1,630,135 EHP 113,457 Net +290",
- "Weapon 1: Damage Penetrates 10% Elemental Resistances + 5% increased Attack Speed -> DPS 1,717,076 EHP 113,457 Net +240",
- "Weapon 2: (현재 유지) -> DPS 1,717,076 EHP 113,457 Net +240"
+ "Amulet: 5% Chance to Block Attack Damage + 5% Chance to Block Spell Damage -> DPS 1,863,447 EHP 135,341 Net +381",
+ "Weapon 2: 30% increased Chance to Block + 5% Chance to Block Spell Damage -> DPS 1,863,447 EHP 140,568 Net +381"
 ]
