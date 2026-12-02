@@ -1,0 +1,35 @@
+{
+ "ops": [
+  {
+   "op": "anoint",
+   "line": "Allocates Soul Siphon"
+  }
+ ],
+ "log": [
+  "anoint 도유 Soul Siphon: DPS 1,944,085 EHP 129,276"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 10,
+   "Crit": 22.45,
+   "DPS": 1944084.5733993,
+   "EHP": 129275.75192569,
+   "EHPmin": 129275.75192569,
+   "Leech": 0,
+   "Mana": 8737,
+   "ManaUnreserved": 8272,
+   "Manual": 1030.50984123,
+   "MoMraw": 70,
+   "Net": 322.49015877,
+   "Phys": 11774,
+   "Regen": 1353,
+   "Speed": 7.863186,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 11774
+  },
+  "name": "FINAL",
+  "ok": true
+ }
+}

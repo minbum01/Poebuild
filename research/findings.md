@@ -49,3 +49,4 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - [확인] Ralakesh 흔적 "+3 to Minimum Power Charges" (`ModItemExclusive.lua:8608`, DivergentMinimumPowerChargesUnique__1). 흔적은 일반 드롭 고유에만.
 - 결과: Rainbowstride(Hunter)+흔적 + GS×2(희귀 마나주얼 자리 + 새 홈) → 최소 15 ≥ 최대 11, Ralakesh(-1) 불필요 → 충전 11, 물리 MoM 101%. DPS 1.85M→1.73M, EHP 123k→136k, 점수 11.360→11.372.
 - Grand Spectrum 색 조합 비교(pso13g 기준): Cobalt×2 유지가 최선(점수 11.372). 3.30 현재 판엔 마나/ES 없음(마나는 Pre 3.10). 3번째 GS는 홈 비용으로 EHP 136k→121k. Cobalt+Viridian(2개)은 최소 9 → 충전 최소 시 누수 1%.
+- GS 1 Cobalt(최소권능) + 2 Viridian(원소피해 15%/GS) + 반지·장갑 재최적화 → DPS 1.92M EHP 126k 점수 11.383 (pso13h). 최소 충전 10=최대 미만이지만 10에서 물리 100%라 누수 0.
