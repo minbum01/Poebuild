@@ -23,6 +23,8 @@ for t in ["Physical", "Lightning", "Fire", "Cold", "Chaos"]:
 row("마나 재생/초", lambda r: f"{r['recovery']['ManaRegen']:.0f}")
 row("피해 회수(Recoup) 마나", lambda r: f"{r['recovery']['ManaRecoupPct']:.0f}%")
 row("공격 시 마나 손실/초 (3%×공속, PoB 미반영 → 직접계산)", lambda r: f"{0.03 * r['pool']['Mana'] * r['offence']['Speed']:.0f}")
+row("마나 흡수/초 (PoB)", lambda r: f"{r['recovery']['ManaLeech']:.0f}")
+row("**마나 순수지/초** = 재생+흡수 - 공격손실", lambda r: f"{r['recovery']['ManaRegen'] + r['recovery']['ManaLeech'] - 0.03 * r['pool']['Mana'] * r['offence']['Speed']:+.0f}")
 row("스킬 비용(ES로 지불, EB)", lambda r: f"{r['recovery']['ManaCost']:.0f}")
 row("Combined DPS", lambda r: f"{r['offence']['CombinedDPS']:,.0f}")
 row("치명타 확률 / 공속", lambda r: f"{r['offence']['CritChance']:.1f}% / {r['offence']['Speed']:.2f}")
