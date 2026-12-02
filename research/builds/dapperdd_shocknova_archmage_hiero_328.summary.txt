@@ -1,0 +1,39 @@
+# dapperdd_shocknova_archmage_hiero_328  (https://pobb.in/rl89qktsF_uk)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 95
+  tree spec title: None ; treeVersion 3_28
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Weapon 1 : Conductivity, Flame Dash, Portal
+  SKILL Gloves : Arcane Cloak, More Duration, Cooldown Recovery, Automation
+  SKILL Boots : Frostblink of Wintry Blast, Annihilation, Faster Casting, Archmage
+  SKILL Helmet : Wrath, Eternal Blessing
+  SKILL Helmet : Clarity, Arrogance
+  SKILL Weapon 2 : Sigil of Power, More Duration, Frost Shield
+  SKILL Body Armour : Shock Nova of Procession, Lightning Penetration, Arcane Surge, Greater Spell Echo, Archmage, Increased Critical Damage, Controlled Destruction
+  SKILL On Kill Monster Explosion : 
+  STATS {"CombinedDPS": 39278484.255264, "CritChance": 100, "EnergyShield": 7329, "FullDPS": 39278484.255264, "Life": 2638, "Mana": 7682, "ManaUnreserved": 7682, "Speed": 17.44, "TotalDPS": 35350484.115139, "TotalEHP": 477075.06352392}
+
+## Equipped items (active item set)
+[Flask 1] Seething Eternal Life Flask of Sealing | 66% reduced Amount Recovered | Instant Recovery | Grants Immunity to Bleeding for 7 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 7 seconds if used while affected by Corrupted Blood
+[Flask 2] Seething Eternal Life Flask of Alleviation | 66% reduced Amount Recovered | Instant Recovery | Grants Immunity to Bleeding for 9 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 9 seconds if used while affected by Corrupted Blood
+[Flask 3] Seething Eternal Life Flask of Sealing | 66% reduced Amount Recovered | Instant Recovery | Grants Immunity to Bleeding for 7 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 7 seconds if used while affected by Corrupted Blood
+[Flask 4] Seething Eternal Life Flask of Alleviation | 66% reduced Amount Recovered | Instant Recovery | Grants Immunity to Bleeding for 9 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 9 seconds if used while affected by Corrupted Blood
+[Flask 5] Seething Eternal Life Flask of Alleviation | 66% reduced Amount Recovered | Instant Recovery | Grants Immunity to Bleeding for 9 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 9 seconds if used while affected by Corrupted Blood
+[Weapon 1] Agony Charm | Profane Wand | 14% increased Cast Speed | 34% increased Spell Damage | +39 to maximum Mana | 20% increased Cold Damage | 32% increased Cast Speed | +133 to maximum Mana | 65% increased Spell Damage | Fractured Item
+[Amulet] Marylene's Fallacy | Lapis Amulet | Allocates As The Mountain | +25 to Intelligence | +119 to Accuracy Rating | +277% to Global Critical Strike Multiplier | +87 to Evasion Rating | 15% increased Light Radius | 48% less Critical Strike Chance | Critical Strikes have Culling Strike
+[Helmet] Mindspiral | Aventail Helmet | (25-30)% increased Effect of Shock | +119 to maximum Mana | Gain 15% of Maximum Mana as Extra Maximum Energy Shield | Enemies Cannot Leech Mana From you | 20% of Damage taken Recouped as Mana | Cannot Leech Mana | Corrupted
+[Weapon 2] Storm Tower | Champion Kite Shield | Shaper Item | 65% increased Chance to Block | 14% Chance to Block Spell Damage | +73 to maximum Mana | Recover 5% of Energy Shield when you Block | +22 to Strength and Dexterity
+[Body Armour] Torment Jack | Twilight Regalia | Searing Exarch Item | Eater of Worlds Item | 6% Chance to Block Attack Damage | +21% to Critical Strike Multiplier for Attack Damage | 93% increased Energy Shield | +96 to maximum Energy Shield | 32% faster start of Energy Shield Recharge | +73 to maximum Mana | +38% to Cold Resistance | +23 to Strength and Dexterity | Fractured Item
+[Gloves] Sorrow Palm | Warlock Gloves | Searing Exarch Item | Eater of Worlds Item | Inflict Lightning Exposure on Hit, applying -12% to Lightning Resistance | Shocks you inflict spread to other Enemies within 1.3 metres | +68 to maximum Mana | +35% to Fire Resistance | +47% to Cold Resistance | +35% to Chaos Resistance | 12% increased Area of Effect | 14% increased Area Damage
+[Boots] Armageddon Stride | Warlock Boots | Searing Exarch Item | Eater of Worlds Item | 23% increased Stun Threshold | 41% chance to Avoid being Shocked | +70 to maximum Mana | +47 to Intelligence | 81% increased Energy Shield | +48% to Lightning Resistance | 59% chance to Avoid being Shocked | 24% increased Movement Speed | Fractured Item
+[Ring 1] Foulborn Berek's Respite | Two-Stone Ring | +16% to Fire and Lightning Resistances | Adds 21 to 35 Fire Damage to Spells and Attacks | 28% increased Lightning Damage | +46 to maximum Mana | When you Kill an Ignited Enemy, inflict an equivalent Ignite on each nearby Enemy | Shocked Enemies you Kill Explode, dealing 5% of | their Life as Lightning Damage which cannot Shock
+[Ring 2] Brood Hold | Amethyst Ring | +23% to Chaos Resistance | +54 to Strength | 15% increased Cast Speed | +161 to Evasion Rating | +14 to maximum Energy Shield | +61 to maximum Mana | +15% to all Elemental Resistances | 7% reduced Mana Cost of Skills | Fractured Item
+[Ring 3] Agony Knot | Amethyst Ring | +19% to Chaos Resistance | 16% increased Cast Speed | +61 to maximum Mana | +16% to all Elemental Resistances | +34% to Chaos Resistance | 8% reduced Mana Cost of Skills | +64 to maximum Life | Fractured Item
+[Belt] Screams of the Desiccated | Leather Belt | +28 to maximum Life | You have Diamond Shrine Buff while affected by no Flasks | +26 to Intelligence | +28% to Chaos Resistance
+[Tree jewel socket 9408] Viper Curio | Crimson Jewel | +3% Chance to Block Spell Damage while holding a Shield | 10% increased Melee Damage | +11% to Global Critical Strike Multiplier | 9% increased maximum Mana
+[Tree jewel socket 36634] Watcher's Eye | Prismatic Jewel | 5% increased maximum Energy Shield | 6% increased maximum Life | 5% increased maximum Mana | Gain 9% of Maximum Mana as Extra Maximum Energy Shield while affected by Clarity | Damage Penetrates 15% Lightning Resistance while affected by Wrath
+[Tree jewel socket 29712] Blight Eye | Viridian Jewel | +12% to Global Critical Strike Multiplier | 7% increased maximum Life | 9% increased maximum Mana | 11% increased Area Damage
+[Tree jewel socket 31683] Unnatural Instinct | Viridian Jewel | Allocated Small Passive Skills in Radius grant nothing | Grants all bonuses of Unallocated Small Passive Skills in Radius
+[Tree jewel socket 28475] Stormshroud | Viridian Jewel | +14% to Lightning Resistance | Modifiers to Chance to Avoid being Shocked apply to all Elemental Ailments
+[Tree jewel socket 7960] Maelstrom Wound | Large Cluster Jewel | Adds 8 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 12% increased Lightning Damage | Added Small Passive Skills also grant: +3 to Intelligence | 1 Added Passive Skill is Doryani's Lesson | 1 Added Passive Skill is Scintillating Idea | 1 Added Passive Skill is Storm Drinker
+[Tree jewel socket 61419] Thread of Hope | Crimson Jewel | Only affects Passives in Medium Ring | Passive Skills in Radius can be Allocated without being connected to your tree | -13% to all Elemental Resistances | Passage
+[Tree jewel socket 6230] Militant Faith | Timeless Jewel | Carved to glorify 8456 new faithful converted by High Templar Avarius | Passives in radius are Conquered by the Templars | 4% increased Elemental Damage per 10 Devotion | 1% reduced Mana Cost of Skills per 10 Devotion | Historic

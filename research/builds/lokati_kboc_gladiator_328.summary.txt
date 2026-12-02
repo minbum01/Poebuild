@@ -1,0 +1,40 @@
+# lokati_kboc_gladiator_328  (https://pobb.in/DT2RYBVL0DqD)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Duelist Gladiator 95
+  tree spec title: None ; treeVersion 3_28
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Body Armour : Kinetic Blast of Clustering, Sacred Wisps, Increased Critical Damage, Damage on Full Life, Greater Fork, Returning Projectiles, Cruelty, Faster Attacks(off), Volatility(off)
+  SKILL Helmet : Purity of Elements, Discipline, Enlighten, Tempest Shield
+  SKILL Boots : Precision, Blood Rage, Assassin's Mark, Mark On Hit, Flame Dash
+  SKILL Weapon 1 : Spellslinger, Despair, Tornado
+  SKILL Weapon 2 : Frenzy
+  SKILL Weapon 2 : Automation, Convocation
+  SKILL Gloves : Raise Spectre, Meat Shield, Minion Life, Elemental Army
+  SKILL Spectre Auras : Wrath, Determination
+  SKILL On Kill Monster Explosion : 
+  STATS {"CombinedDPS": 2906834.3964344, "CritChance": 99, "EnergyShield": 5179, "FullDPS": 8720503.1893033, "Life": 1, "Mana": 4432, "ManaUnreserved": -75, "Speed": 4.6783932, "TotalDPS": 1948003.9488889, "TotalEHP": null}
+
+## Equipped items (active item set)
+[Flask 2] Specialist's Diamond Flask of Penetrating | 29% chance to gain a Flask Charge when you deal a Critical Strike | 48% increased Critical Strike Chance during Effect
+[Flask 3] Atziri's Promise | Amethyst Flask | Gain (5-8)% of Elemental Damage as Extra Chaos Damage during effect | 2% of Chaos Damage Leeched as Life during Effect | Gain (5-8)% of Physical Damage as Extra Chaos Damage during effect
+[Flask 4] Surgeon's Granite Flask of the Armadillo | 32% chance to gain a Flask Charge when you deal a Critical Strike | 58% increased Armour during Effect
+[Flask 5] Oriath's End | Bismuth Flask | (20-40)% increased Charge Recovery | Enemies you Kill during Effect have a (20-30)% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element
+[Belt] Headhunter | Leather Belt | +(25-40) to maximum Life | +(40-55) to Strength | +(40-55) to Dexterity | +(50-60) to maximum Life | (20-30)% increased Damage with Hits against Rare monsters | When you Kill a Rare monster, you gain its Modifiers for 60 seconds
+[Ring 1] New Item | Cerulean Ring | Crusader Item | (8-10)% increased maximum Mana | 23% increased Spell Damage | +33 to maximum Energy Shield | +41% to Fire Resistance | +41% to Cold Resistance | +(45-54) to maximum Mana | +(51-58) to Intelligence
+[Amulet] Whispers of Infinity | Seaglass Amulet | Allocates Sovereignty | (10-15)% faster start of Energy Shield Recharge | (5-10) to (20-25) Added Attack Chaos Damage per 100 Maximum Mana | +(50-100) to maximum Energy Shield | (40-60)% reduced maximum Mana | Skills Cost Energy Shield instead of Mana or Life
+[Boots] New Item | Warlock Boots | Searing Exarch Item | Eater of Worlds Item | 4% increased Action Speed | Gain 5% of Physical Damage as Extra Cold Damage | 96% increased Energy Shield | +44% to Cold Resistance | +44% to Lightning Resistance | (25-30)% increased Movement Speed | (13-16)% chance to gain Onslaught for 4 seconds on Kill | +(45-54) to maximum Mana | +(51-58) to Intelligence
+[Flask 1] Rumi's Concoction | Granite Flask | (8-12)% Chance to Block Attack Damage during Effect | (4-6)% Chance to Block Spell Damage during Effect
+[Ring 2] Shavronne's Revelation | Moonstone Ring | +(15-25) to maximum Energy Shield | +(60-75) to Intelligence | Right ring slot: You cannot Regenerate Mana | Right ring slot: Regenerate 6% of Energy Shield per second | Right ring slot: +250 to maximum Mana | Left ring slot: You cannot Recharge or Regenerate Energy Shield | Left ring slot: Regenerate 40 Mana per Second | Left ring slot: +250 to maximum Energy Shield
+[Gloves] Shadows and Dust | Clasped Mitts | (20-30)% increased Global Critical Strike Chance | +(20-30)% to Global Critical Strike Multiplier | (100-130)% increased Evasion and Energy Shield | 0.2% of Physical Attack Damage Leeched as Mana | Creates a Smoke Cloud on Rampage | Gain Unholy Might for 3 seconds on Rampage | Rampage
+[Body Armour] New Item | Twilight Regalia | Searing Exarch Item | Eater of Worlds Item | +(24-25)% to Critical Strike Multiplier for Attack Damage | 10% of Physical Damage from Hits taken as Chaos Damage | +93 to maximum Energy Shield | 139% increased Energy Shield | +46% to Fire Resistance | +46% to Lightning Resistance | 14% increased Stun and Block Recovery | +(51-58) to Intelligence
+[Weapon 2] Foulborn The Surrender | Ezomyte Tower Shield | +35 to maximum Life | 182% increased Armour | +77 to maximum Life | +6% Chance to Block | Gain 645 Energy Shield when you Block
+[Helmet] New Item | Lich's Circlet | Searing Exarch Item | Eater of Worlds Item | 9% increased Mana Reservation Efficiency of Skills | 12% increased Despair Curse Effect | +53 to Intelligence | +54 to maximum Energy Shield | 94% increased Energy Shield | (9-10)% increased Mana Reservation Efficiency of Skills | +(45-54) to maximum Mana
+[Weapon 1] New Item | Prophecy Wand | Quality does not increase Physical Damage | 1% increased Critical Strike Chance per 4% Quality | (36-40)% increased Spell Damage | 32% increased Critical Strike Chance | +32% to Global Critical Strike Multiplier | +159 to maximum Mana | (17-18)% increased Attack Speed | Attacks with this Weapon Penetrate (14-16)% Chaos Resistance | (55-66)% increased Spell Damage
+[Tree jewel socket 34483] Impossible Escape | Viridian Jewel | Passive Skills in radius of Acrobatics can be allocated without being connected to your tree | Corrupted
+[Tree jewel socket 21984] New Item | Medium Cluster Jewel | Adds 4 Passive Skills | 1 Added Passive Skill is a Jewel Socket | Added Small Passive Skills grant: 15% increased Critical Strike Chance | 1 Added Passive Skill is Overwhelming Malice | 1 Added Passive Skill is Pressure Points
+[Tree jewel socket 6230] Lethal Pride | Timeless Jewel | Commanded leadership over 16036 warriors under Kaom | Passives in radius are Conquered by the Karui | Historic
+[Tree jewel socket 33989] Rational Doctrine | Cobalt Jewel | You have Consecrated Ground around you while | stationary if Strength is your highest Attribute | 25% chance to create Profane Ground on Critical | Strike if Intelligence is your highest Attribute | Effects of Consecrated Ground you create Linger for 4 seconds | Effects of Profane Ground you create Linger for 4 seconds
+[Tree jewel socket 61419] Healthy Mind | Cobalt Jewel | (15-20)% increased maximum Mana | Increases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value | Corrupted
+[Tree jewel socket 41263] Watcher's Eye | Prismatic Jewel | (4-6)% increased maximum Energy Shield | (4-6)% increased maximum Life | (4-6)% increased maximum Mana | Gain (20-30) Energy Shield per Enemy Hit while affected by Discipline | (30-50)% chance to Blind Enemies which Hit you while affected by Grace
+[Tree jewel socket 31683] Unnatural Instinct | Viridian Jewel | Allocated Small Passive Skills in Radius grant nothing | Grants all bonuses of Unallocated Small Passive Skills in Radius
+[Tree jewel socket 48768] The Light of Meaning | Prismatic Jewel | Passive Skills in Radius also grant 6% increased Chaos Damage
+[Tree jewel socket 41876] New Item | Small Cluster Jewel | Adds 2 Passive Skills | Added Small Passive Skills grant: 15% increased Armour | 1 Added Passive Skill is Enduring Composure
