@@ -46,9 +46,19 @@ ops.gem = function(o)
 end
 ops["node+"] = function(o) for _, n in pairs(build.spec.nodes) do if (n.dn == o.name or n.id == o.id) and n.path and not n.alloc then build.spec:AllocNode(n) return true end end return false end
 ops["node-"] = function(o) for _, n in pairs(build.spec.nodes) do if (n.dn == o.name or n.id == o.id) and n.alloc then build.spec:DeallocNode(n) return true end end return false end
-ops.jewel = function(o)  -- {op="jewel", match="Watcher's Eye"|node=id, raw}
+ops.jewel = function(o)  -- {op="jewel", match="Watcher's Eye"|node=id|auto=true, raw}
   local it, ps = build.itemsTab, build.spec
   local node = o.node
+  if o.auto then
+    local best
+    for id, n in pairs(ps.nodes) do
+      if n.type == "Socket" and not n.expansionJewel and n.path and not (ps.jewels[id] and ps.jewels[id] > 0) and (not best or #n.path < #ps.nodes[best].path or (n.alloc and not ps.nodes[best].alloc)) then
+        if n.alloc then best = id break end
+        best = id
+      end
+    end
+    node = best
+  end
   if not node then for nid, iid in pairs(ps.jewels) do local item = it.items[iid]; if item and item.title and item.title:find(o.match, 1, true) then node = nid end end end
   if not node then return false end
   if not ps.nodes[node].alloc then ps:AllocNode(ps.nodes[node]) end
@@ -89,6 +99,33 @@ ops.regroup = function(o)  -- 주스킬 묶음을 다른 슬롯으로, 앞 keep 
   g.slot = o.slot
   if o.keep then for i = #g.gemList, o.keep + 1, -1 do table.remove(g.gemList, i) end end
   build.skillsTab:ProcessSocketGroup(g); return true
+end
+ops.trim = function(o)  -- 예산 초과 시: 보호 대상 외 '끝 노드' 중 마나 가치 최저부터 해제
+  local ps = build.spec
+  local budget = (build.characterLevel or 95) - 1 + 23
+  local protect = {}
+  for _, nm in ipairs(o.protect or {}) do protect[nm] = true end
+  local function val(n) local t = table.concat(n.sd or {}, " / "); local v = 0
+    for x in t:gmatch("(%d+)%% increased maximum Mana") do v = v + tonumber(x) end
+    for x in t:gmatch("%+(%d+) to maximum Mana") do v = v + tonumber(x) / 20 end
+    for x in t:gmatch("(%d+)%% increased maximum Life") do v = v + tonumber(x) * 2 end  -- Healthy Mind 전환
+    for x in t:gmatch("(%d+)%% increased") do v = v + tonumber(x) / 20 end
+    if n.type == "Notable" then v = v + 1 end
+    return v end
+  local guard = 0
+  while ps:CountAllocNodes() > budget and guard < 200 do
+    guard = guard + 1
+    local worst, wv
+    for id, n in pairs(ps.allocNodes) do
+      if (n.type == "Normal" or n.type == "Notable") and not n.ascendancyName and not protect[n.dn] and n.depends and #n.depends <= 1 then
+        local v = val(n)
+        if not wv or v < wv then worst, wv = n, v end
+      end
+    end
+    if not worst then break end
+    ps:DeallocNode(worst)
+  end
+  return ps:CountAllocNodes() <= budget
 end
 ops.config = function(o) build.configTab.input[o.key] = o.value; return true end
 

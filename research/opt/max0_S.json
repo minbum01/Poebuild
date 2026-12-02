@@ -1,0 +1,74 @@
+{
+ "ops": [
+  {
+   "op": "item",
+   "slot": "Body Armour",
+   "raw": "Rarity: UNIQUE\nCloak of Defiance\nLacquered Garb\nVariant: Pre 1.3.0\nVariant: Pre 3.0.0\nVariant: Pre 3.5.0\nVariant: Pre 3.19.0\nVariant: Current\nSelected Variant: 5\nHunter Item\nImplicits: 0\n{variant:1,2,3}150% increased Evasion and Energy Shield\n{variant:4,5}400% increased Evasion and Energy Shield\n{variant:1,2}+110 to maximum Mana\n{variant:3,4,5}+150 to maximum Mana\n{variant:3,4,5}Regenerate 1% of Mana per second\n{variant:1,2}50% increased Mana Regeneration Rate\n{variant:1,3,4}10% of Damage is taken from Mana before Life\nMind Over Matter"
+  },
+  {
+   "op": "node-",
+   "name": "Mind Over Matter"
+  },
+  {
+   "op": "fill"
+  },
+  {
+   "op": "trim",
+   "protect": [
+    "Chaos Inoculation",
+    "Mind Over Matter",
+    "Eternal Youth"
+   ]
+  },
+  {
+   "op": "item",
+   "slot": "Belt",
+   "raw": "Rarity: UNIQUE\nAuxium\n{variant:1,2}Chain Belt\n{variant:3,4}Crystal Belt\nVariant: Pre 1.0.0\nVariant: Pre 2.6.0\nVariant: Pre 3.5.0\nVariant: Current\nSelected Variant: 4\nImplicits: 2\n{variant:1,2}{tags:defences}+20 to maximum Energy Shield\n{variant:3,4}{tags:defences}+100 to maximum Energy Shield\n{tags:defences}+70 to maximum Energy Shield\n{tags:resource}+55 to maximum Mana\n{variant:2,3}Chill Effect and Freeze Duration on you are based on 65% of Energy Shield\n{variant:4}Chill Effect and Freeze Duration on you are based on 100% of Energy Shield\n{variant:1}{tags:elemental_damage,attack}30% increased Elemental Damage with Attack Skills\n{variant:2,3}{tags:elemental_damage,attack}20% increased Elemental Damage with Attack Skills\n{variant:4}{tags:elemental_damage,attack}25% increased Elemental Damage with Attack Skills per Power Charge\n{variant:2,3,4}{tags:resource,attack}0.2% of Attack Damage Leeched as Mana per Power Charge\n{variant:1}{tags:attack,mana}0.2% of Physical Attack Damage Leeched as Mana per Power Charge"
+  },
+  {
+   "op": "trim",
+   "protect": [
+    "Chaos Inoculation",
+    "Mind Over Matter",
+    "Eternal Youth"
+   ]
+  },
+  {
+   "op": "jewel",
+   "auto": true,
+   "raw": "Rarity: RARE\nMana Jewel\nCobalt Jewel\n10% increased maximum Mana\n12% increased Attack Speed with Wands\n18% increased Critical Strike Multiplier"
+  },
+  {
+   "op": "trim",
+   "protect": [
+    "Chaos Inoculation",
+    "Mind Over Matter",
+    "Eternal Youth"
+   ]
+  }
+ ],
+ "log": [
+  "+ 몸통 Cloak(H)+MoM반납+재배분: DPS 316,156 EHP 61,239",
+  "+ 허리띠 Auxium(Mageblood 대신): DPS 383,018 EHP 62,174",
+  "+ 희귀 주얼(10% 마나) x1: DPS 395,759 EHP 63,126"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 10,
+   "Crit": 16.3885,
+   "DPS": 395759.45103833,
+   "EHP": 63125.956949152,
+   "EHPmin": 63125.956949152,
+   "Mana": 10087,
+   "ManaUnreserved": 9622,
+   "MoMraw": 70,
+   "Phys": 12615,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 12615
+  },
+  "name": "FINAL",
+  "ok": true
+ }
+}
