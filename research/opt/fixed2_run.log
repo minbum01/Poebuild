@@ -2,3 +2,17 @@ supports done 148
 corrupted done 162
 anoints done 170
 toggles done 2
+pass0 slot2 -> Awakened Elemental Focus: DPS 120,716
+pass0 slot5 -> Power Charge On Critical: DPS 171,595
+supports: {2: 'Awakened Elemental Focus', 5: 'Power Charge On Critical'}
+pass0 slot5 -> Power Charge On Critical: DPS 171,595
+corrupt Amulet: 10% increased Attack Speed: DPS 185,001 EHP 43,105
+corrupt Belt: 6% increased Dexterity / 6% increased Intelligence: DPS 186,972 EHP 43,908
+corrupt Boots: 6% increased Action Speed: DPS 198,190 EHP 43,908
+corrupt Gloves: Curse Enemies with Enfeeble on Hit: DPS 198,190 EHP 49,123
+corrupt Helmet: +1 to Maximum Power Charges: DPS 205,895 EHP 49,123
+corrupt Ring 1: 10% increased Attack Speed: DPS 220,815 EHP 49,123
+corrupt Weapon 1: Damage Penetrates 10% Elemental Resistances: DPS 240,289 EHP 49,123
+corrupt Weapon 2: +1 to Minimum Frenzy Charges: DPS 256,779 EHP 49,123
+anoint 도유 Fusillade: DPS 316,602 EHP 49,123
+FINAL {'Charges': 12, 'Crit': 18.1425, 'DPS': 316601.94597645, 'EHP': 49122.639795162, 'EHPmin': 49122.639795162, 'Mana': 8564, 'ManaUnreserved': 8099, 'MoMraw': 101, 'Phys': 10597, 'leak': 0, 'leakMin': 0, 'minHit': 10597}

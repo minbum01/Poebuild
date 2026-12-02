@@ -116,7 +116,7 @@ local function metrics()
 end
 local function clean(v) if v == math.huge then return 1e15 end return v end
 local best
-for i, c in ipairs(cands) do
+local function runOne(i, c)
   loadBuildFromXML(baseXml, "opt")
   local ok = true
   for _, o in ipairs(c.ops or {}) do ok = ops[o.op](o) and ok end
@@ -133,4 +133,11 @@ for i, c in ipairs(cands) do
   for k, v in pairs(m) do m[k] = clean(v) end
   io.write("@@OPT@@" .. dk.encode({ i = i, name = c.name, ok = ok, m = m }) .. "\n")
   if c.save then local sf = io.open(c.save, "wb"); sf:write(build:SaveDB("code")); sf:close() end
+end
+for i, c in ipairs(cands) do
+  local okRun, err = pcall(runOne, i, c)
+  if not okRun then
+    io.write("@@OPT@@" .. dk.encode({ i = i, name = c.name, ok = false, err = tostring(err),
+      m = { DPS = 0, EHP = 0, EHPmin = 0, leak = 100, leakMin = 100, Mana = 0, ManaUnreserved = 0, MoMraw = 0, minHit = 0, Phys = 0, Crit = 0, Charges = 0 } }) .. "\n")
+  end
 end

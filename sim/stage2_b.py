@@ -27,9 +27,9 @@ for l in we_lines:
         continue
     cs.append({"name": f"WE+[{l}]", "ops": ops + [{"op": "jewel", "match": "Watcher's Eye", "raw": WE_BASE + "\n" + l}]})
 # 고정 장비(투구/목걸이/방패/고정 주얼)는 교체 후보에서 제외. 몸통/신발/장갑 등 비고정 슬롯 후보:
-COIL = "Rarity: UNIQUE\nLightning Coil\nDesert Brigandine\nVariant: Current\nSelected Variant: 1\nImplicits: 0\nAdds 1 to 30 Lightning Damage to Attacks\n120% increased Armour and Evasion\n+80 to maximum Life\n-60% to Lightning Resistance\n50% of Physical Damage from Hits taken as Lightning Damage\nSockets: R-G-B-B-B-B"
+COIL = "Rarity: UNIQUE\nLightning Coil\nDesert Brigandine\nSockets: B-B-B-B-B-B\nImplicits: 0\nAdds 1 to 30 Lightning Damage to Attacks\n120% increased Armour and Evasion\n+80 to maximum Life\n-60% to Lightning Resistance\n50% of Physical Damage from Hits taken as Lightning Damage"
 KAOM = "Rarity: UNIQUE\nReplica Kaom's Heart\nGlorious Plate\nImplicits: 0\nHas no Sockets\n40% increased Lightning Damage\n+500 to maximum Mana"
-CLOAK = "Rarity: UNIQUE\nCloak of Defiance\nLacquered Garb\nVariant: Current\nSelected Variant: 1\nImplicits: 0\n400% increased Evasion and Energy Shield\n+150 to maximum Mana\nRegenerate 1% of Mana per second\nMind Over Matter\nSockets: B-B-B-B-B-B"
+CLOAK = "Rarity: UNIQUE\nCloak of Defiance\nLacquered Garb\nSockets: B-B-B-B-B-B\nImplicits: 0\n400% increased Evasion and Energy Shield\n+150 to maximum Mana\nRegenerate 1% of Mana per second\nMind Over Matter"
 FCLOAK = CLOAK.replace("400% increased Evasion and Energy Shield", "Gain 20% of Maximum Mana as Extra Maximum Energy Shield").replace("Cloak of Defiance", "Foulborn Cloak of Defiance", 1)
 LINKGLOVES = "Rarity: RARE\nLink Gloves\nSorcerer Gloves\nElder Item\nHunter Item\nSockets: B-B-B-B\nSocketed Gems are Supported by Level 20 Faster Attacks Support\nSocketed Gems are Supported by Level 20 Faster Projectiles Support\n+30% to Lightning Resistance"
 RALA = "Rarity: UNIQUE\nRalakesh's Impatience\nRiveted Boots\n+20% to Cold Resistance\n+20% to Chaos Resistance\n20% increased Movement Speed\n-1 to Maximum Power Charges\nCount as having maximum number of Power Charges\nCorrupted Blood cannot be inflicted on you"
@@ -50,3 +50,17 @@ OUT = ROOT / "research/opt"
 json.dump(res, open(OUT / f"{TAG}_stage2.json", "w"), ensure_ascii=False)
 (OUT / f"{TAG}_stage2.md").write_text(f"# {TAG} 2차 (후보 {len(cs)-1})\n\n" + table(res, base, top=60) + "\n\n## 실패(적용 안 됨)\n" + "\n".join(r["name"] for r in res if not r["ok"]) + "\n", encoding="utf-8")
 print(len(cs) - 1, "done")
+
+# 탐욕 조합: 기준보다 점수가 오른 후보를 점수 순으로 하나씩 더해 보고, 오르면 유지
+from opt import score
+good = sorted([r for r in res if r["name"] != "BASE" and r["ok"] and score(r["m"]) > score(base) + 1e-4], key=lambda r: score(r["m"]), reverse=True)
+byname = {c["name"]: c for c in cs}
+ops, cur = [], next(r for r in res if r["name"] == "BASE")
+log = []
+for g in good:
+    trial = evaluate(BASE, [{"name": g["name"], "ops": ops + byname[g["name"]]["ops"]}])[0]
+    if score(trial["m"]) > score(cur["m"]) + 1e-4:
+        ops += byname[g["name"]]["ops"]; cur = trial; log.append(f"+ {g['name']}: DPS {trial['m']['DPS']:,.0f} EHP {trial['m']['EHP']:,.0f}")
+final = evaluate(BASE, [{"name": "FINAL", "ops": ops, "save": str(pathlib.Path(sys.argv[3]).resolve())}])[0] if len(sys.argv) > 3 else cur
+print("\n".join(log)); print("FINAL", final["m"])
+json.dump({"ops": ops, "log": log, "final": final}, open(OUT / f"{TAG}_stage2_combined.json", "w"), ensure_ascii=False, indent=1)
