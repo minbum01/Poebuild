@@ -1,1 +1,15 @@
 supports done 145
+anoints done 170
+corrupted done 171
+pass0 slot4 -> Invert the Rules: DPS 425,607
+supports: {4: 'Invert the Rules'}
+pass0 slot4 -> Invert the Rules: DPS 425,607
+FINAL {'Charges': 10, 'Crit': 20.8785, 'DPS': 425606.79425489, 'EHP': 198743.54496565, 'EHPmin': 198743.54496565, 'Leech': 0, 'Mana': 7200, 'ManaUnreserved': 6735, 'Manual': 678.294, 'MoMraw': 70, 'Net': 378.306, 'Phys': 9712, 'Regen': 1056.6, 'Shock': 6, 'Speed': 6.2805, 'leak': 0, 'leakMin': 0, 'minHit': 9712}
+@@AUDIT@@OK
+Amulet: (현재 유지) -> DPS 425,607 EHP 198,744 Net +378
+Belt: (현재 유지) -> DPS 425,607 EHP 198,744 Net +378
+Body Armour: (현재 유지) -> DPS 425,607 EHP 198,744 Net +378
+Boots: (현재 유지) -> DPS 425,607 EHP 198,744 Net +378
+Gloves: (현재 유지) -> DPS 425,607 EHP 198,744 Net +378
+Helmet: (현재 유지) -> DPS 425,607 EHP 198,744 Net +378
+Ring 1: (현재 유지) -> DPS 425,607 EHP 198,744 Net +378

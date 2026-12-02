@@ -1,0 +1,38 @@
+{
+ "ops": [
+  {
+   "op": "gem",
+   "group": "Main",
+   "index": 4,
+   "name": "Invert the Rules"
+  }
+ ],
+ "log": [
+  "pass0 slot4 -> Invert the Rules: DPS 425,607"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 10,
+   "Crit": 20.8785,
+   "DPS": 425606.79425489,
+   "EHP": 198743.54496565,
+   "EHPmin": 198743.54496565,
+   "Leech": 0,
+   "Mana": 7200,
+   "ManaUnreserved": 6735,
+   "Manual": 678.294,
+   "MoMraw": 70,
+   "Net": 378.306,
+   "Phys": 9712,
+   "Regen": 1056.6,
+   "Shock": 6,
+   "Speed": 6.2805,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 9712
+  },
+  "name": "FINAL",
+  "ok": true
+ }
+}

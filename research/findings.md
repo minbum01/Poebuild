@@ -92,3 +92,8 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 ## 사용자 지정 고정 보조: Greater Fork + Returning Projectiles (2026-12-02)
 - 주 링크 2·3번 칸 고정(LOCK_GEMS=2,3). [PoB 한계] PoB 는 추가 타격/폭발 겹침을 계산 못 함 → PoB DPS 는 실제보다 낮음.
 - mom_cl1 에 적용 시 PoB DPS: PSotA 403,338 / KBoC 273,303 (EHP 198,744 동일).
+
+## 참고 빌드(Allie 3.28 Hierophant 마나스택) 기법 이식 시험 (2026-12-02, 기준 mom_cl1_pso_fr: PoB DPS 403,338 / EHP 198,744)
+- Allie 마나원: 지능 2,210 → 고정마나 +1,105, Eyes of the Greatwolf(목걸이 고정이라 불가), The Light of Meaning, Split Personality, Unnatural Instinct, Impossible Escape(Acrobatics), 대형 클러스터 3 + 금단(Radiant Faith), 희귀 Kinetic Wand(+139 마나).
+- 결과(홈 자동=최저비용 배치): Kinetic Wand EHP +11%(점수 10.948 최고), Unnatural Instinct/Split Personality 소폭+, Light of Meaning 손해.
+- 주얼은 배치 조건(거리/반경 내 노드)에 크게 좌우 → 주얼별 최적 홈 검색 필요(D2).
