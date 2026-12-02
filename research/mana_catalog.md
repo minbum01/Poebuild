@@ -1,0 +1,2150 @@
+# 3.30 마나 원천 전수 목록 (PoB 데이터 자동 추출)
+
+생성: sim/mana_catalog.py. 각 줄 = 파일 :: 원문. 가중치(획득 가능 여부)는 탐색 단계에서 별도 확인.
+
+## MORE/전환 (45)
+### 고유 (9)
+- Healthy Mind :: Increases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value
+- Shaper's Touch :: +1 Mana per 4 Strength
+- Shaper's Touch :: +2 Mana per 4 Strength
+- Tempered Spirit :: +15 to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius
+- The Golden Charlatan :: +1 to maximum Mana per 2 Intelligence
+- The Pariah :: +(100-200) to Maximum Mana per Green Socket
+- The Pariah :: +100 to Maximum Mana per Green Socket
+- The Untouched Soul :: Players have +40 to maximum Mana for each Empty Blue Socket on any Equipped Item
+- Transcendent Spirit :: +15 to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius
+### 옵션(희귀/주얼/클러스터/타락/인챈트/제작) (33)
+- EnchantmentBody.lua :: Quality does not increase Defences/Grants +1 to Maximum Mana per 2% Quality
+- EnchantmentHelmet.lua :: Rejuvenation Totem also grants Mana Regeneration equal to 10% of its Life Regeneration
+- EnchantmentHelmet.lua :: Rejuvenation Totem also grants Mana Regeneration equal to 15% of its Life Regeneration
+- ModFoulborn.lua :: 1% increased maximum Mana per 18 Strength when in Main Hand
+- ModFoulborn.lua :: Mana is increased by 1% per 4% Overcapped Lightning Resistance
+- ModFoulbornMap.lua :: 1% increased maximum Mana per 18 Strength when in Main Hand
+- ModFoulbornMap.lua :: Mana is increased by 1% per 4% Overcapped Lightning Resistance
+- ModItemExclusive.lua :: +(100-200) to Maximum Mana per Green Socket
+- ModItemExclusive.lua :: +1 Mana per 4 Strength
+- ModItemExclusive.lua :: +1 to maximum Mana per 2 Intelligence
+- ModItemExclusive.lua :: +15 to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius
+- ModItemExclusive.lua :: +30 to Maximum Mana per Green Socket
+- ModItemExclusive.lua :: 1% increased Maximum Mana per 2% Chance to Block Spell Damage
+- ModItemExclusive.lua :: Grants +1 to Maximum Mana per 2% Quality
+- ModItemExclusive.lua :: Increases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value
+- ModItemExclusive.lua :: Players have +40 to maximum Mana for each Empty Blue Socket on any Equipped Item
+- ModNecropolis.lua :: +1 to maximum Mana per 2 Intelligence
+- ModScalability.lua :: # Mana per 4 Strength
+- ModScalability.lua :: # to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius
+- ModScalability.lua :: # to Maximum Mana per Dexterity
+- ModScalability.lua :: # to Maximum Mana per Green Socket
+- ModScalability.lua :: # to maximum Mana per 2 Intelligence
+- ModScalability.lua :: # to maximum Mana per Allocated Journey Tattoo of the Mind
+- ModScalability.lua :: #% increased Maximum Mana per 2% Chance to Block Spell Damage
+- ModScalability.lua :: #% more maximum Mana
+- ModScalability.lua :: #% reduced Maximum Mana per 2% Chance to Block Spell Damage
+- ModScalability.lua :: Grants # to Maximum Mana per 2% Quality
+- ModScalability.lua :: Increases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value
+- ModScalability.lua :: Mana is increased by 1% per #% Overcapped Lightning Resistance
+- ModScalability.lua :: Mana is increased by 50% of Overcapped Lightning Resistance
+- ModScalability.lua :: Mana is increased by Overcapped Lightning Resistance
+- ModScalability.lua :: Players have # to maximum Mana for each Empty Blue Socket on any Equipped Item
+- ModScalability.lua :: Rejuvenation Totem also grants Mana Regeneration equal to #% of its Life Regeneration
+### 기타(판테온/정수/그래프트/타투) (3)
+- Crucible.lua :: 5% more maximum Mana
+- Crucible.lua :: 8% more maximum Mana
+- TattooPassives.lua :: +30 to maximum Mana per Allocated Journey Tattoo of the Mind
+
+## FLAT (238)
+### 트리/노드 (6)
+- tree.lua :: +10 to maximum Mana
+- tree.lua :: +14 to maximum Mana
+- tree.lua :: +16 to maximum Mana
+- tree.lua :: +20 to maximum Mana
+- tree.lua :: +25 to maximum Mana
+- tree.lua :: +30 to maximum Mana
+### 고유 (100)
+- Asenath's Gentle Touch :: +(20-30) to maximum Mana
+- Asenath's Gentle Touch :: +(60-80) to maximum Mana
+- Atziri's Foible :: +100 to maximum Mana
+- Atziri's Foible :: +50 to maximum Mana
+- Auxium :: +(45-55) to maximum Mana
+- Berek's Respite :: +(30-40) to maximum Mana
+- Blackgleam :: +(10-30) to maximum Mana
+- Bones of Ullr :: +20 to maximum Mana
+- Breathstealer :: +(30-50) to maximum Mana
+- Ceinture of Benevolence :: +(40-60) to maximum Mana
+- Chitus' Apex :: +(20-30) to maximum Mana
+- Chitus' Needle :: +30 to maximum Mana
+- Cloak of Defiance :: +(100-150) to maximum Mana
+- Cloak of Defiance :: +(90-110) to maximum Mana
+- Cybil's Paw :: +(30-40) to maximum Mana
+- Dance of the Offered :: +(50-60) to maximum Mana
+- Doedre's Damning :: +(20-30) to maximum Mana
+- Doon Cuebiyari :: +(20-30) to maximum Mana
+- Dusktoe :: +(10-20) to maximum Mana
+- Eber's Unification :: +(50-80) to maximum Mana
+- Eternal Damnation :: +(40-70) to maximum Mana
+- Fairgraves' Tricorne :: +(15-30) to maximum Mana
+- Fated End :: +(20-30) to maximum Mana
+- Heartbreaker :: +(40-50) to maximum Mana
+- Heartbreaker :: +(60-100) to maximum Mana
+- Ixchel's Temptation :: +(20-25) to maximum Mana
+- Khatal's Geyser :: +(55-70) to maximum Mana
+- Kingmaker :: +(100-150) to maximum Mana
+- Kingsguard :: +(50-70) to maximum Mana
+- Kitava's Thirst :: +(30-50) to maximum Mana
+- Lavianga's Wisdom :: +(10-20) to maximum Mana
+- Lavianga's Wisdom :: +70 to maximum Mana
+- Leer Cast :: +(20-30) to maximum Mana
+- Leer Cast :: +(60-100) to maximum Mana
+- Lifesprig :: +(15-20) to maximum Mana
+- Lioneye's Glare :: +(80-100) to maximum Mana
+- Loreweave :: +(20-50) to maximum Mana
+- Manastorm :: +(1-100) to maximum Mana
+- Manastorm :: +(50-70) to maximum Mana
+- Matua Tupuna :: +(15-25) to maximum Mana
+- Memory Vault :: +(150-200) to maximum Mana
+- Mindspiral :: +(100-120) to maximum Mana
+- Mindspiral :: +(100-150) to maximum Mana
+- Perandus Signet :: +(20-30) to maximum Mana
+- Perandus Signet :: +(25-30) to maximum Mana
+- Perepiteia :: +(1-75) to maximum Mana
+- Pragmatism :: +(60-100) to maximum Mana
+- Praxis :: +(20-30) to maximum Mana
+- Praxis :: +(30-60) to maximum Mana
+- Rainbowstride :: +(40-60) to maximum Mana
+- Rainbowstride :: +(80-100) to maximum Mana
+- Rashkaldor's Patience :: +(20-40) to maximum Mana
+- Replica Bones of Ullr :: +20 to maximum Mana
+- Replica Doedre's Damning :: +(20-30) to maximum Mana
+- Replica Kaom's Heart :: +500 to maximum Mana
+- Replica Leer Cast :: +(20-30) to maximum Mana
+- Replica Leer Cast :: +(60-100) to maximum Mana
+- Replica Loreweave :: +(120-160) to maximum Mana
+- Replica Restless Ward :: +(20-25) to maximum Mana
+- Replica Shroud of the Lightless :: +(20-25) to maximum Mana
+- Rime Gaze :: +(25-75) to maximum Mana
+- Rime Gaze :: +(40-60) to maximum Mana
+- Romira's Banquet :: +(40-60) to maximum Mana
+- Scold's Bridle :: +(30-60) to maximum Mana
+- Scornflux :: +(40-70) to maximum Mana
+- Shavronne's Revelation :: Right ring slot: +100 to maximum Mana
+- Shavronne's Revelation :: Right ring slot: +250 to maximum Mana
+- Shroud of the Lightless :: +(20-25) to maximum Mana
+- Skirmish :: +(30-50) to maximum Mana
+- Skullhead :: +(50-70) to maximum Mana
+- Skyforth :: +(60-120) to maximum Mana
+- Soulbound :: +(20-30) to maximum Mana
+- Spinehail :: +(55-60) to maximum Mana
+- Split Personality :: +5 to maximum Mana
+- Stasis Prison :: +(20-25) to maximum Mana
+- Stone of Lazhwar :: +(30-50) to maximum Mana
+- Stone of Lazhwar :: +(40-70) to maximum Mana
+- Stormseeker :: +(40-60) to maximum Mana
+- Sudden Dawn :: +(50-70) to maximum Mana
+- Tawhanuku's Timing :: +(60-80) to maximum Mana
+- The Aylardex :: +(50-70) to maximum Mana
+- The Devouring Diadem :: +(55-60) to maximum Mana
+- The Geomantic Gyre :: +(150-200) to maximum Mana
+- The Gull :: +(30-40) to maximum Mana
+- The Ivory Tower :: +(80-100) to maximum Mana
+- The Light of Meaning :: Passive Skills in Radius also grant +5 to maximum Mana
+- The Perandus Pact :: Passive Skills in Radius also grant +5 to maximum Mana
+- The Queller of Minds :: +(30-60) to maximum Mana
+- The Restless Ward :: +(20-25) to maximum Mana
+- The Scales of Justice :: +(40-70) to maximum Mana
+- The Signal Fire :: +(10-30) to maximum Mana
+- Thousand Ribbons :: +(25-50) to maximum Mana
+- Thousand Ribbons :: +6 to maximum Mana
+- Ungil's Harmony :: +(30-50) to maximum Mana
+- Valako's Sign :: +(100-150) to maximum Mana
+- Valako's Sign :: +(20-40) to maximum Mana
+- Vis Mortis :: +(20-30) to maximum Mana
+- Void Battery :: +(100-120) to maximum Mana
+- Void Battery :: +(40-50) to maximum Mana
+- Whakatutuki o Matua :: +(15-25) to maximum Mana
+### 옵션(희귀/주얼/클러스터/타락/인챈트/제작) (132)
+- ModExplicit.lua :: +(100-109) to maximum Mana
+- ModExplicit.lua :: +(100-119) to maximum Mana
+- ModExplicit.lua :: +(11-15) to maximum Mana
+- ModExplicit.lua :: +(110-119) to maximum Mana
+- ModExplicit.lua :: +(120-129) to maximum Mana
+- ModExplicit.lua :: +(120-139) to maximum Mana
+- ModExplicit.lua :: +(130-139) to maximum Mana
+- ModExplicit.lua :: +(140-159) to maximum Mana
+- ModExplicit.lua :: +(15-19) to maximum Mana
+- ModExplicit.lua :: +(16-19) to maximum Mana
+- ModExplicit.lua :: +(160-179) to maximum Mana
+- ModExplicit.lua :: +(17-20) to maximum Mana
+- ModExplicit.lua :: +(180-199) to maximum Mana
+- ModExplicit.lua :: +(20-22) to maximum Mana
+- ModExplicit.lua :: +(20-24) to maximum Mana
+- ModExplicit.lua :: +(200-229) to maximum Mana
+- ModExplicit.lua :: +(21-24) to maximum Mana
+- ModExplicit.lua :: +(23-25) to maximum Mana
+- ModExplicit.lua :: +(25-28) to maximum Mana
+- ModExplicit.lua :: +(25-29) to maximum Mana
+- ModExplicit.lua :: +(26-30) to maximum Mana
+- ModExplicit.lua :: +(29-33) to maximum Mana
+- ModExplicit.lua :: +(30-34) to maximum Mana
+- ModExplicit.lua :: +(30-39) to maximum Mana
+- ModExplicit.lua :: +(31-35) to maximum Mana
+- ModExplicit.lua :: +(34-37) to maximum Mana
+- ModExplicit.lua :: +(35-39) to maximum Mana
+- ModExplicit.lua :: +(36-41) to maximum Mana
+- ModExplicit.lua :: +(38-41) to maximum Mana
+- ModExplicit.lua :: +(40-44) to maximum Mana
+- ModExplicit.lua :: +(40-49) to maximum Mana
+- ModExplicit.lua :: +(42-45) to maximum Mana
+- ModExplicit.lua :: +(42-47) to maximum Mana
+- ModExplicit.lua :: +(45-49) to maximum Mana
+- ModExplicit.lua :: +(48-53) to maximum Mana
+- ModExplicit.lua :: +(50-54) to maximum Mana
+- ModExplicit.lua :: +(50-59) to maximum Mana
+- ModExplicit.lua :: +(54-59) to maximum Mana
+- ModExplicit.lua :: +(55-59) to maximum Mana
+- ModExplicit.lua :: +(60-64) to maximum Mana
+- ModExplicit.lua :: +(60-69) to maximum Mana
+- ModExplicit.lua :: +(65-68) to maximum Mana
+- ModExplicit.lua :: +(69-73) to maximum Mana
+- ModExplicit.lua :: +(69-77) to maximum Mana
+- ModExplicit.lua :: +(70-79) to maximum Mana
+- ModExplicit.lua :: +(74-78) to maximum Mana
+- ModExplicit.lua :: +(80-89) to maximum Mana
+- ModExplicit.lua :: +(90-99) to maximum Mana
+- ModFoulborn.lua :: +(0-60) to maximum Mana
+- ModFoulborn.lua :: +(100-200) to maximum Mana
+- ModFoulbornMap.lua :: +(0-60) to maximum Energy Shield +(0-60) to maximum Mana
+- ModFoulbornMap.lua :: +(100-200) to maximum Mana
+- ModItemExclusive.lua :: +(1-100) to maximum Mana
+- ModItemExclusive.lua :: +(1-75) to maximum Mana
+- ModItemExclusive.lua :: +(10-20) to maximum Mana
+- ModItemExclusive.lua :: +(10-30) to maximum Mana
+- ModItemExclusive.lua :: +(100-120) to maximum Mana
+- ModItemExclusive.lua :: +(100-150) to maximum Mana
+- ModItemExclusive.lua :: +(120-160) to maximum Mana
+- ModItemExclusive.lua :: +(15-20) to maximum Mana
+- ModItemExclusive.lua :: +(15-25) to maximum Mana
+- ModItemExclusive.lua :: +(15-30) to maximum Mana
+- ModItemExclusive.lua :: +(150-200) to maximum Mana
+- ModItemExclusive.lua :: +(20-25) to maximum Mana
+- ModItemExclusive.lua :: +(20-30) to maximum Mana
+- ModItemExclusive.lua :: +(20-40) to maximum Mana
+- ModItemExclusive.lua :: +(20-50) to maximum Mana
+- ModItemExclusive.lua :: +(25-30) to maximum Mana
+- ModItemExclusive.lua :: +(25-50) to maximum Mana
+- ModItemExclusive.lua :: +(25-75) to maximum Mana
+- ModItemExclusive.lua :: +(30-40) to maximum Mana
+- ModItemExclusive.lua :: +(30-50) to maximum Mana
+- ModItemExclusive.lua :: +(30-60) to maximum Mana
+- ModItemExclusive.lua :: +(30-70) to maximum Mana
+- ModItemExclusive.lua :: +(40-60) to maximum Mana
+- ModItemExclusive.lua :: +(40-70) to maximum Mana
+- ModItemExclusive.lua :: +(45-55) to maximum Mana
+- ModItemExclusive.lua :: +(50-60) to maximum Mana
+- ModItemExclusive.lua :: +(50-70) to maximum Mana
+- ModItemExclusive.lua :: +(50-80) to maximum Mana
+- ModItemExclusive.lua :: +(55-70) to maximum Mana
+- ModItemExclusive.lua :: +(60-100) to maximum Mana
+- ModItemExclusive.lua :: +(60-120) to maximum Mana
+- ModItemExclusive.lua :: +(60-80) to maximum Mana
+- ModItemExclusive.lua :: +(80-100) to maximum Mana
+- ModItemExclusive.lua :: +(80-120) to maximum Mana
+- ModItemExclusive.lua :: +100 to maximum Mana
+- ModItemExclusive.lua :: +150 to maximum Mana
+- ModItemExclusive.lua :: +20 to maximum Mana
+- ModItemExclusive.lua :: +30 to maximum Mana
+- ModItemExclusive.lua :: +5 to maximum Mana
+- ModItemExclusive.lua :: +500 to maximum Mana
+- ModItemExclusive.lua :: +70 to maximum Mana
+- ModItemExclusive.lua :: Passive Skills in Radius also grant +5 to maximum Mana
+- ModItemExclusive.lua :: Right ring slot: +250 to maximum Mana
+- ModJewel.lua :: +(4-6) to maximum Mana
+- ModJewel.lua :: +(8-12) to maximum Mana
+- ModJewelAbyss.lua :: +(20-23) to maximum Mana
+- ModJewelAbyss.lua :: +(24-27) to maximum Mana
+- ModJewelAbyss.lua :: +(28-31) to maximum Mana
+- ModJewelAbyss.lua :: +(32-34) to maximum Mana
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(11-13) to Maximum Mana
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(14-16) to Maximum Mana
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(2-5) to Maximum Mana
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(6-8) to Maximum Mana
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(9-10) to Maximum Mana
+- ModMaster.lua :: +(25-34) to maximum Mana
+- ModMaster.lua :: +(26-30) to maximum Mana
+- ModMaster.lua :: +(28-33) to maximum Mana
+- ModMaster.lua :: +(31-35) to maximum Mana
+- ModMaster.lua :: +(34-40) to maximum Mana
+- ModMaster.lua :: +(35-44) to maximum Mana
+- ModMaster.lua :: +(36-40) to maximum Mana
+- ModMaster.lua :: +(41-45) to maximum Mana
+- ModMaster.lua :: +(45-54) to maximum Mana
+- ModMaster.lua :: +(55-64) to maximum Mana
+- ModMaster.lua :: +(65-74) to maximum Mana
+- ModMaster.lua :: +(75-84) to maximum Mana
+- ModMaster.lua :: +(85-94) to maximum Mana
+- ModScourge.lua :: +(23-25) to maximum Mana
+- ModScourge.lua :: +(28-30) to maximum Mana
+- ModScourge.lua :: +(33-35) to maximum Mana
+- ModScourge.lua :: +(38-40) to maximum Mana
+- ModSynthesis.lua :: +(11-14) to maximum Mana
+- ModSynthesis.lua :: +(15-19) to maximum Mana
+- ModSynthesis.lua :: +(2-3) to maximum Mana
+- ModSynthesis.lua :: +(20-24) to maximum Mana
+- ModSynthesis.lua :: +(25-30) to maximum Mana
+- ModSynthesis.lua :: +(4-5) to maximum Mana
+- ModSynthesis.lua :: +(8-10) to maximum Mana
+- ModVeiled.lua :: +(51-55) to maximum Mana
+- ModVeiled.lua :: +(55-60) to maximum Mana
+
+## INC (118)
+### 트리/노드 (13)
+- tree.lua :: 10% increased maximum Mana
+- tree.lua :: 12% increased maximum Mana
+- tree.lua :: 15% increased maximum Mana
+- tree.lua :: 16% increased maximum Mana
+- tree.lua :: 18% increased maximum Mana
+- tree.lua :: 20% increased maximum Mana
+- tree.lua :: 22% increased maximum Mana
+- tree.lua :: 25% increased maximum Mana
+- tree.lua :: 30% increased maximum Mana
+- tree.lua :: 4% increased maximum Mana
+- tree.lua :: 5% increased maximum Mana
+- tree.lua :: 6% increased maximum Mana
+- tree.lua :: 8% increased maximum Mana
+### 고유 (32)
+- Atziri's Foible :: (16-24)% increased maximum Mana
+- Atziri's Foible :: (8-12)% increased maximum Mana
+- Chaber Cairn :: 25% increased maximum Mana
+- Chober Chaber :: 25% increased maximum Mana
+- Choir of the Storm :: (10-20)% increased maximum Mana
+- Dream Fragments :: 20% increased maximum Mana
+- Dying Breath :: 18% increased maximum Mana
+- Eyes of the Greatwolf :: (20-30)% increased maximum Mana
+- Eyes of the Greatwolf :: 30% increased maximum Mana
+- Fencoil :: (10-20)% increased maximum Mana
+- Glimpse of Chaos :: (30-40)% increased maximum Mana and reduced Cold Resistance
+- Graven's Secret :: (16-20)% increased maximum Mana
+- Healthy Mind :: (15-20)% increased maximum Mana
+- Indigon :: (6-10)% increased maximum Mana
+- Limited to: 1 :: (4-6)% increased maximum Mana
+- Lochtonial Caress :: (10-15)% reduced maximum Mana
+- Mind of the Council :: (20-30)% increased maximum Mana
+- Mirebough :: (10-20)% increased maximum Mana
+- Omeyocan :: (15-20)% increased maximum Mana
+- Pledge of Hands :: (50-100)% increased maximum Mana
+- Pledge of Hands :: 100% increased maximum Mana
+- Pledge of Hands :: 50% increased maximum Mana
+- Replica Fencoil :: (10-20)% increased maximum Mana
+- Shroud of the Lightless :: (9-15)% increased maximum Mana
+- Shroud of the Lightless :: 1% increased Maximum Mana per Abyss Jewel affecting you
+- Shroud of the Lightless :: 3% increased Maximum Mana per Abyss Jewel affecting you
+- Spirited Response :: (5-10)% increased maximum Mana
+- Spirited Response :: (7-10)% increased maximum Mana
+- Voice of the Storm :: (10-20)% increased maximum Mana
+- Voll's Protector :: 50% reduced maximum Mana
+- Whispers of Infinity :: (40-60)% reduced maximum Mana
+- Zana's Ingenuity :: 20% increased maximum Mana
+### 옵션(희귀/주얼/클러스터/타락/인챈트/제작) (67)
+- ModDelve.lua :: (10-15)% increased maximum Mana
+- ModDelve.lua :: (20-30)% increased maximum Mana
+- ModExplicit.lua :: (12-15)% increased maximum Mana
+- ModExplicit.lua :: (16-18)% increased maximum Mana
+- ModExplicit.lua :: (7-10)% increased maximum Mana
+- ModExplicit.lua :: (9-11)% increased maximum Mana
+- ModFoulborn.lua :: (12-14)% increased maximum Mana
+- ModFoulborn.lua :: 20% reduced maximum Mana
+- ModFoulborn.lua :: also grant increased Maximum Mana at 75% of its value
+- ModFoulbornMap.lua :: (12-14)% increased maximum Mana
+- ModFoulbornMap.lua :: 20% reduced maximum Mana
+- ModFoulbornMap.lua :: Passives granting Cold Resistance or all Elemental Resistances in Radius also grant increased Maximum Mana at 75% of its value
+- ModGraft.lua :: (11-14)% increased maximum Mana
+- ModGraft.lua :: (3-6)% increased maximum Mana
+- ModGraft.lua :: (7-10)% increased maximum Mana
+- ModItemExclusive.lua :: (10-15)% increased maximum Mana if 2 Shaper Items are Equipped
+- ModItemExclusive.lua :: (10-15)% reduced maximum Mana
+- ModItemExclusive.lua :: (10-20)% increased maximum Mana
+- ModItemExclusive.lua :: (15-20)% increased maximum Mana
+- ModItemExclusive.lua :: (16-20)% increased maximum Mana
+- ModItemExclusive.lua :: (16-24)% increased maximum Mana
+- ModItemExclusive.lua :: (20-30)% increased maximum Mana
+- ModItemExclusive.lua :: (20-40)% increased maximum Mana
+- ModItemExclusive.lua :: (30-40)% increased maximum Mana and reduced Cold Resistance
+- ModItemExclusive.lua :: (4-6)% increased maximum Mana
+- ModItemExclusive.lua :: (40-60)% reduced maximum Mana
+- ModItemExclusive.lua :: (50-100)% increased maximum Mana
+- ModItemExclusive.lua :: (6-10)% increased maximum Mana
+- ModItemExclusive.lua :: (7-10)% increased maximum Mana
+- ModItemExclusive.lua :: (8-10)% increased maximum Mana
+- ModItemExclusive.lua :: (9-15)% increased maximum Mana
+- ModItemExclusive.lua :: 1% increased Maximum Mana per Abyss Jewel affecting you
+- ModItemExclusive.lua :: 18% increased maximum Mana
+- ModItemExclusive.lua :: 20% increased maximum Mana
+- ModItemExclusive.lua :: 25% increased maximum Mana
+- ModItemExclusive.lua :: 3% increased Maximum Mana per Abyss Jewel affecting you
+- ModItemExclusive.lua :: 30% increased maximum Mana
+- ModItemExclusive.lua :: 30% reduced maximum Mana
+- ModItemExclusive.lua :: 50% reduced maximum Mana
+- ModJewel.lua :: (20-30)% increased maximum Mana
+- ModJewel.lua :: (4-6)% increased maximum Mana
+- ModJewel.lua :: (8-10)% increased maximum Mana
+- ModJewelAbyss.lua :: (20-30)% increased maximum Mana
+- ModMaster.lua :: (5-8)% increased maximum Mana
+- ModScalability.lua :: #% increased Maximum Mana per Abyss Jewel affecting you
+- ModScalability.lua :: #% increased maximum Mana
+- ModScalability.lua :: #% increased maximum Mana and reduced Cold Resistance
+- ModScalability.lua :: #% increased maximum Mana if 2 Shaper Items are Equipped
+- ModScalability.lua :: #% increased maximum Mana per Blue Socket on equipped Staff
+- ModScalability.lua :: #% reduced Maximum Mana per Abyss Jewel affecting you
+- ModScalability.lua :: #% reduced maximum Mana
+- ModScalability.lua :: #% reduced maximum Mana and increased Cold Resistance
+- ModScalability.lua :: #% reduced maximum Mana if 2 Shaper Items are Equipped
+- ModScalability.lua :: #% reduced maximum Mana per Blue Socket on equipped Staff
+- ModScalability.lua :: 1% increased maximum Mana per # Strength when in Main Hand
+- ModScalability.lua :: Golems have #% increased Maximum Mana
+- ModScalability.lua :: Golems have #% reduced Maximum Mana
+- ModScalability.lua :: Minions have #% increased maximum Mana
+- ModScalability.lua :: Minions have #% reduced maximum Mana
+- ModScalability.lua :: Passives granting Cold Resistance or all Elemental Resistances in Radius\nalso grant increased Maximum Mana at #% of its value
+- ModScourge.lua :: (15-18)% reduced maximum Mana
+- ModScourge.lua :: (5-6)% increased maximum Mana
+- ModScourge.lua :: (7-8)% increased maximum Mana
+- ModSynthesis.lua :: (7-8)% increased maximum Mana
+- ModSynthesis.lua :: (9-10)% increased maximum Mana
+- ModSynthesis.lua :: 6% increased maximum Mana
+- ModVeiled.lua :: (9-10)% increased maximum Mana
+### 기타(판테온/정수/그래프트/타투) (6)
+- Crucible.lua :: 10% increased maximum Mana
+- Crucible.lua :: 20% increased maximum Mana
+- Crucible.lua :: 8% increased maximum Mana
+- ModGraft.lua :: (11-14)% increased maximum Mana
+- ModGraft.lua :: (3-6)% increased maximum Mana
+- ModGraft.lua :: (7-10)% increased maximum Mana
+
+## INT (484)
+### 트리/노드 (20)
+- tree.lua :: +10 to Dexterity and Intelligence
+- tree.lua :: +10 to Intelligence
+- tree.lua :: +10 to Strength and Intelligence
+- tree.lua :: +15 to Dexterity and Intelligence
+- tree.lua :: +15 to Intelligence
+- tree.lua :: +15 to all Attributes
+- tree.lua :: +20 to Dexterity and Intelligence
+- tree.lua :: +20 to Intelligence
+- tree.lua :: +20 to Strength and Intelligence
+- tree.lua :: +30 to Intelligence
+- tree.lua :: +40 to Intelligence
+- tree.lua :: +5 to Intelligence
+- tree.lua :: +5 to Intelligence per Allocated Mastery Passive Skill
+- tree.lua :: +50 to Strength and Intelligence
+- tree.lua :: 3% increased Intelligence
+- tree.lua :: 5% increased Attributes
+- tree.lua :: 5% increased Intelligence
+- tree.lua :: 8% increased Intelligence
+- tree.lua :: Dexterity and Intelligence
+- tree.lua :: Strength and Intelligence
+### 고유 (233)
+- Abyssus :: +(20-25) to all Attributes
+- Agnerod East :: +(80-120) to Intelligence
+- Agnerod North :: +(80-120) to Intelligence
+- Agnerod South :: +(80-120) to Intelligence
+- Agnerod West :: +(80-120) to Intelligence
+- Ahn's Contempt :: +(15-20) to all Attributes
+- Amanamu's Gaze :: +(5-10) to all Attributes
+- Amplification Rod :: +(10-30) to Intelligence
+- Anathema :: +(30-40) to Intelligence
+- Asenath's Gentle Touch :: +(20-30) to Intelligence
+- Ashes of the Stars :: +(10-16) to all Attributes
+- Astral Projector :: +(30-50) to Intelligence
+- Astramentis :: +(10-16) to all Attributes
+- Astramentis :: +(80-100) to all Attributes
+- Atziri's Acuity :: +(60-80) to Intelligence
+- Atziri's Mirror :: +(40-60) to Intelligence
+- Atziri's Reflection :: +(40-60) to Intelligence
+- Aul's Uprising :: +(10-16) to all Attributes
+- Aul's Uprising :: +(15-20) to all Attributes
+- Aul's Uprising :: +(20-30) to Intelligence
+- Badge of the Brotherhood :: +(16-24) to Dexterity and Intelligence
+- Bated Breath :: +(15-25) to Intelligence
+- Bisco's Leash :: +(10-15) to all Attributes
+- Black Sun Crest :: (5-15)% increased Intelligence
+- Bonemeld :: +(10-20) to all Attributes
+- Bound Fate :: +(20-30) to Intelligence
+- Brute Force Solution :: +(16-24) to Intelligence
+- Brute Force Solution :: Strength from Passives in Radius is Transformed to Intelligence
+- Call of the Brotherhood :: +(15-25) to Intelligence
+- Carnage Heart :: +(10-16) to all Attributes
+- Carnage Heart :: +(20-40) to all Attributes
+- Choir of the Storm :: +(20-30) to Intelligence
+- Circle of Ambition :: +(10-20) to all Attributes
+- Circle of Guilt :: +(10-20) to all Attributes
+- Circle of Nostalgia :: +(10-20) to all Attributes
+- Circle of Regret :: +(20-30) to Intelligence
+- Combat Focus :: With 40 total Strength and Intelligence in Radius, Prismatic Skills cannot choose Cold
+- Combat Focus :: With 40 total Strength and Intelligence in Radius, Prismatic Skills deal 50% less Cold Damage
+- Coward's Chains :: +(10-15) to all Attributes
+- Coward's Chains :: +(15-20) to all Attributes
+- Coward's Legacy :: +(15-20) to all Attributes
+- Cowl of the Ceraunophile :: +(20-30) to all Attributes
+- Cowl of the Cryophile :: +(20-30) to all Attributes
+- Cowl of the Thermophile :: +(20-30) to all Attributes
+- Crystal Vault :: +(30-40) to Intelligence
+- Crystallised Omniscience :: +(10-16) to all Attributes
+- Cyclopean Coil :: (5-15)% increased Attributes
+- Death's Oath :: +(40-50) to all Attributes
+- Doedre's Damning :: +(5-10) to Intelligence
+- Doedre's Damning :: +(5-20) to Intelligence
+- Doedre's Malevolence :: +20 to Intelligence
+- Doedre's Scorn :: +(20-30) to Intelligence
+- Doedre's Skin :: +(30-40) to Intelligence
+- Doedre's Tenure :: +(20-50) to Intelligence
+- Doedre's Tenure :: +10 to Intelligence
+- Doedre's Tenure :: +20 to Intelligence
+- Doedre's Tongue :: +(20-30) to Intelligence
+- Earendel's Embrace :: +(20-30) to all Attributes
+- Emperor's Mastery :: (5-7)% increased Attributes
+- Emperor's Wit :: (4-6)% increased Intelligence
+- Ephemeral Edge :: +10 to Intelligence
+- Esh's Mirror :: +(20-30) to Intelligence
+- Eternal Damnation :: +(16-24) to Strength and Intelligence
+- Extractor Mentis :: +(16-24) to Strength and Intelligence
+- Eye of Chayula :: +(10-16) to all Attributes
+- Eyes of the Greatwolf :: (12-16)% increased Attributes
+- Eyes of the Greatwolf :: 15% increased Attributes
+- Faithguard :: +(20-30) to Intelligence
+- Fated End :: +(20-40) to Intelligence
+- Fenumus' Shroud :: +(30-40) to Intelligence
+- Fertile Mind :: +(16-24) to Intelligence
+- Fertile Mind :: Dexterity from Passives in Radius is Transformed to Intelligence
+- Fevered Mind :: +(5-10) to Intelligence
+- Fury Valve :: +(16-24) to Dexterity and Intelligence
+- Garb of the Ephemeral :: +600 Strength and Intelligence Requirement
+- Greedtrap :: +(5-10) to Intelligence
+- Hand of Thought and Motion :: (8-12)% increased Intelligence
+- Hand of Wisdom and Action :: (8-12)% increased Intelligence
+- Haunting Memories :: +(16-24) to Dexterity and Intelligence
+- Haunting Memories :: +(20-30) to Dexterity and Intelligence
+- Hinekora's Sight :: +(10-16) to all Attributes
+- Honoured Alliance :: +(10-20) to all Attributes
+- Hyperboreus :: +(31-35) to Dexterity and Intelligence
+- Hyperboreus :: +(31-35) to Strength and Intelligence
+- Hyperboreus :: +(6-17) to Dexterity and Intelligence
+- Hyperboreus :: +(6-17) to Strength and Intelligence
+- Hyperboreus :: Variant: Dexterity and Intelligence (Current)
+- Hyperboreus :: Variant: Pre 3.11.0 (Dexterity and Intelligence)
+- Hyperboreus :: Variant: Pre 3.11.0 (Strength and Intelligence)
+- Hyperboreus :: Variant: Strength and Intelligence (Current)
+- Hyrri's Bite :: +(15-25) to Intelligence
+- Hyrri's Demise :: +(15-30) to all Attributes
+- Icetomb :: +(30-40) to Intelligence
+- Icetomb :: +15 to Intelligence
+- Implicits: 1 :: +(10-16) to all Attributes
+- Impresence :: +(10-16) to all Attributes
+- Inya's Epiphany :: (5-8)% increased Intelligence
+- Ixchel's Temptation :: +(10-15) to all Attributes
+- Jiquani's Potential :: (1-7)% increased Intelligence
+- Kalisa's Grace :: +(20-30) to Intelligence
+- Khatal's Geyser :: +(20-30) to Intelligence
+- Khatal's Weeping :: +(20-30) to Intelligence
+- Kikazaru :: +(10-15) to all Attributes
+- Kongming's Stratagem :: +(20-30) to Intelligence
+- Kurgal's Gaze :: +(10-20) to Intelligence
+- Le Heup of All :: +(10-20) to all Attributes
+- Le Heup of All :: +(10-30) to all Attributes
+- Leadership's Price :: +(10-16) to all Attributes
+- Leash of Oblation :: +(15-20) to all Attributes
+- Loreweave :: +(8-24) to all Attributes
+- Maata's Teaching :: +(30-40) to Intelligence
+- Maligaro's Cruelty :: +(16-24) to Dexterity and Intelligence
+- Marylene's Fallacy :: +(20-30) to Intelligence
+- Mask of the Stitched Demon :: +(40-50) to Intelligence
+- Mask of the Tribunal :: +(25-30) to all Attributes
+- Midnight Bargain :: +(10-20) to Intelligence
+- Might in All Forms :: Dexterity and Intelligence from passives in Radius count towards Strength Melee Damage bonus
+- Moonsorrow :: +10 to Intelligence
+- Offering to the Serpent :: +(15-25) to all Attributes
+- Panquetzaliztli :: +(25-50) to all Attributes
+- Perandus Blazon :: +(20-30) to all Attributes
+- Perandus Signet :: 2% increased Intelligence for each Unique Item Equipped
+- Perandus Signet :: 3% increased Intelligence for each Unique Item Equipped
+- Presence of Chayula :: +(10-16) to all Attributes
+- Pure Talent :: Scion: +25 to All Attributes
+- Putembo's Meadow :: +20 to Intelligence
+- Putembo's Mountain :: +20 to Intelligence
+- Putembo's Valley :: +20 to Intelligence
+- Quecholli :: +(25-50) to all Attributes
+- Replica Abyssus :: +(20-25) to all Attributes
+- Replica Atziri's Acuity :: +(60-80) to Intelligence
+- Replica Badge of the Brotherhood :: +(16-24) to Dexterity and Intelligence
+- Replica Bated Breath :: -(25-15) to Intelligence
+- Replica Covenant :: +(20-30) to Intelligence
+- Replica Doedre's Damning :: +(5-10) to Intelligence
+- Replica Doedre's Damning :: +(5-20) to Intelligence
+- Replica Earendel's Embrace :: +(20-30) to all Attributes
+- Replica Hinekora's Sight :: +(10-16) to all Attributes
+- Replica Hyrri's Ire :: +(40-50) to Intelligence
+- Replica Inya's Epiphany :: (5-8)% increased Intelligence
+- Replica Kalisa's Grace :: +(20-30) to Intelligence
+- Replica Karui Ward :: +(20-30) to Intelligence
+- Replica Loreweave :: +(8-24) to all Attributes
+- Replica Maata's Teaching :: +(30-40) to Intelligence
+- Replica Midnight Bargain :: +(10-20) to Intelligence
+- Reverberation Rod :: +(10-30) to Intelligence
+- Rotblood Promise :: +(20-30) to Intelligence
+- Saqawal's Nest :: +(25-75) to all Attributes
+- Scornflux :: +(5-15) to Intelligence
+- Screams of the Desiccated :: +(23-32) to Intelligence
+- Selected Variant: 1 :: +20 to Dexterity and Intelligence
+- Selected Variant: 1 :: +20 to Intelligence
+- Selected Variant: 1 :: +20 to Strength and Intelligence
+- Selected Variant: 1 :: +20 to all Attributes
+- Sentari's Answer :: +(20-30) to Intelligence
+- Severed in Sleep :: +(10-20) to all Attributes
+- Shadowstitch :: +(1-50) to all Attributes
+- Shadowstitch :: +(20-30) to all Attributes
+- Shaper's Seed :: +(16-24) to Strength and Intelligence
+- Shavronne's Gambit :: +(20-30) to Intelligence
+- Shavronne's Pace :: +(20-30) to Intelligence
+- Shavronne's Pace :: +10 to Intelligence
+- Shavronne's Revelation :: +(60-75) to Intelligence
+- Sign of the Sin Eater :: +(10-30) to Strength and Intelligence
+- Sin Trek :: +(20-30) to Intelligence
+- Sire of Shards :: +(15-20) to all Attributes
+- Skirmish :: +(15-25) to Intelligence
+- Solstice Vigil :: +(10-16) to all Attributes
+- Soul Tether :: +(20-40) to Intelligence
+- Soulbound :: +(10-20) to all Attributes
+- Spinehail :: +(10-20) to Dexterity and Intelligence
+- Split Personality :: +5 to Intelligence
+- Starcaller :: +(10-20) to all Attributes
+- Stone of Lazhwar :: +(20-30) to Intelligence
+- Storm Secret :: +(20-30) to Intelligence
+- Stranglegasp :: +(10-16) to all Attributes
+- String of Servitude :: (12-18)% increased Intelligence
+- Tavukai :: +(30-40) to Intelligence
+- Tear of Purity :: +(10-20) to all Attributes
+- Tear of Purity :: +(20-30) to Intelligence
+- Tear of Purity :: +(5-10) to all Attributes
+- The Admiral :: +(30-40) to Intelligence
+- The Arkhon's Tools :: +(20-30) to Dexterity and Intelligence
+- The Aylardex :: +(16-24) to Strength and Intelligence
+- The Black Cane :: +(20-30) to Intelligence
+- The Broken Crown :: +(10-15) to all Attributes
+- The Consuming Dark :: +(20-40) to Intelligence
+- The Covenant :: +(20-30) to Intelligence
+- The Devourer of Minds :: +(30-50) to Intelligence
+- The Devouring Diadem :: +(10-25) to Intelligence
+- The Devouring Diadem :: +(31-35) to Dexterity and Intelligence
+- The Devouring Diadem :: +(31-35) to Strength and Intelligence
+- The Devouring Diadem :: +(6-17) to Dexterity and Intelligence
+- The Devouring Diadem :: +(6-17) to Strength and Intelligence
+- The Devouring Diadem :: Variant: Dexterity and Intelligence Pre 3.16.0
+- The Devouring Diadem :: Variant: Dexterity and Intelligence Pre 3.26.0
+- The Devouring Diadem :: Variant: Strength and Intelligence Pre 3.16.0
+- The Devouring Diadem :: Variant: Strength and Intelligence Pre 3.26.0
+- The Druggery :: +(20-30) to all Attributes
+- The Ephemeral Bond :: +(20-30) to Intelligence
+- The Eternal Struggle :: +(20-50) to Intelligence
+- The Felbog Fang :: +(30-50) to Intelligence
+- The Ivory Tower :: +(40-70) to Intelligence
+- The Jinxed Juju :: +(30-40) to Intelligence
+- The Light of Meaning :: Passive Skills in Radius also grant +2 to all Attributes
+- The Perandus Pact :: Passive Skills in Radius also grant +2 to all Attributes
+- The Sundered Will :: +(7-13) to all Attributes
+- The Supreme Truth :: 60% increased Intelligence Requirement
+- The Tactician :: +(40-50) to Intelligence
+- The Whispering Ice :: (14-18)% increased Intelligence
+- The Will of Esh :: +(15-25) to Intelligence
+- Tidebreaker :: +40 to Intelligence
+- Ungil's Harmony :: +(16-24) to Dexterity and Intelligence
+- Victario's Acuity :: +(16-24) to Dexterity and Intelligence
+- Victario's Flight :: +15 to Intelligence
+- Vivinsect :: +(15-25) to all Attributes
+- Vivinsect :: +(31-35) to Dexterity and Intelligence
+- Vivinsect :: +(31-35) to Strength and Intelligence
+- Vivinsect :: +(6-17) to Dexterity and Intelligence
+- Vivinsect :: +(6-17) to Strength and Intelligence
+- Vivinsect :: Variant: Dexterity and Intelligence
+- Vivinsect :: Variant: Dexterity and Intelligence Pre 3.16.0
+- Vivinsect :: Variant: Strength and Intelligence
+- Vivinsect :: Variant: Strength and Intelligence Pre 3.16.0
+- Voice of the Storm :: +(10-15) to all Attributes
+- Voice of the Storm :: +(20-30) to Intelligence
+- Voll's Devotion :: +(16-24) to Strength and Intelligence
+- Warped Timepiece :: +(16-24) to Dexterity and Intelligence
+- Witchbane :: +(5-15) to Intelligence
+- Wondertrap :: +(5-10) to Intelligence
+- Wondertrap :: +(5-30) to Intelligence
+- Wurm's Molt :: +(20-30) to Intelligence
+- Yoke of Suffering :: +(10-16) to all Attributes
+### 옵션(희귀/주얼/클러스터/타락/인챈트/제작) (220)
+- EnchantmentBody.lua :: Quality does not increase Defences/Grants +1 to Intelligence per 2% Quality
+- ModCorrupted.lua :: (3-5)% increased Attributes
+- ModCorrupted.lua :: (4-6)% increased Intelligence
+- ModExplicit.lua :: (10-12)% increased Attributes
+- ModExplicit.lua :: (11-12)% increased Intelligence
+- ModExplicit.lua :: (5-8)% increased Intelligence
+- ModExplicit.lua :: (6-8)% increased Intelligence
+- ModExplicit.lua :: (6-9)% increased Attributes
+- ModExplicit.lua :: (9-10)% increased Intelligence
+- ModExplicit.lua :: (9-12)% increased Intelligence
+- ModExplicit.lua :: +(1-4) to all Attributes
+- ModExplicit.lua :: +(13-16) to all Attributes
+- ModExplicit.lua :: +(13-17) to Intelligence
+- ModExplicit.lua :: +(17-20) to all Attributes
+- ModExplicit.lua :: +(18-22) to Intelligence
+- ModExplicit.lua :: +(21-24) to all Attributes
+- ModExplicit.lua :: +(23-27) to Intelligence
+- ModExplicit.lua :: +(25-28) to all Attributes
+- ModExplicit.lua :: +(28-32) to Intelligence
+- ModExplicit.lua :: +(29-32) to all Attributes
+- ModExplicit.lua :: +(33-35) to all Attributes
+- ModExplicit.lua :: +(33-37) to Intelligence
+- ModExplicit.lua :: +(38-42) to Intelligence
+- ModExplicit.lua :: +(43-50) to Intelligence
+- ModExplicit.lua :: +(5-8) to all Attributes
+- ModExplicit.lua :: +(51-55) to Intelligence
+- ModExplicit.lua :: +(51-58) to Intelligence
+- ModExplicit.lua :: +(56-60) to Intelligence
+- ModExplicit.lua :: +(8-12) to Intelligence
+- ModExplicit.lua :: +(9-12) to all Attributes
+- ModFoulborn.lua :: (12-16)% increased Intelligence
+- ModFoulborn.lua :: (15-18)% increased Intelligence
+- ModFoulbornMap.lua :: (12-16)% increased Intelligence
+- ModFoulbornMap.lua :: (15-18)% increased Intelligence
+- ModGraft.lua :: (2-4)% increased Intelligence
+- ModGraft.lua :: +(12-14) to Intelligence
+- ModGraft.lua :: +(15-17) to Intelligence
+- ModGraft.lua :: +(3-5) to Intelligence
+- ModGraft.lua :: +(6-8) to Intelligence
+- ModGraft.lua :: +(9-11) to Intelligence
+- ModItemExclusive.lua :: (1-7)% increased Intelligence
+- ModItemExclusive.lua :: (10-15)% increased Attributes if 6 Elder Items are Equipped
+- ModItemExclusive.lua :: (10-15)% increased Intelligence if 2 Crusader Items are Equipped
+- ModItemExclusive.lua :: (12-16)% increased Attributes
+- ModItemExclusive.lua :: (14-18)% increased Intelligence
+- ModItemExclusive.lua :: (4-6)% increased Intelligence
+- ModItemExclusive.lua :: (5-15)% increased Attributes
+- ModItemExclusive.lua :: (5-15)% increased Intelligence
+- ModItemExclusive.lua :: (5-7)% increased Attributes
+- ModItemExclusive.lua :: (5-8)% increased Intelligence
+- ModItemExclusive.lua :: (8-12)% increased Intelligence
+- ModItemExclusive.lua :: (8-14)% increased Intelligence
+- ModItemExclusive.lua :: +(1-50) to all Attributes
+- ModItemExclusive.lua :: +(10-15) to all Attributes
+- ModItemExclusive.lua :: +(10-16) to all Attributes
+- ModItemExclusive.lua :: +(10-20) to Dexterity and Intelligence
+- ModItemExclusive.lua :: +(10-20) to Intelligence
+- ModItemExclusive.lua :: +(10-20) to all Attributes
+- ModItemExclusive.lua :: +(10-30) to Intelligence
+- ModItemExclusive.lua :: +(10-30) to Strength and Intelligence
+- ModItemExclusive.lua :: +(10-30) to all Attributes
+- ModItemExclusive.lua :: +(15-20) to all Attributes
+- ModItemExclusive.lua :: +(15-25) to Intelligence
+- ModItemExclusive.lua :: +(15-25) to all Attributes
+- ModItemExclusive.lua :: +(15-30) to all Attributes
+- ModItemExclusive.lua :: +(16-24) to Dexterity and Intelligence
+- ModItemExclusive.lua :: +(16-24) to Intelligence
+- ModItemExclusive.lua :: +(16-24) to Strength and Intelligence
+- ModItemExclusive.lua :: +(16-24) to all Attributes
+- ModItemExclusive.lua :: +(20-25) to all Attributes
+- ModItemExclusive.lua :: +(20-30) to Dexterity and Intelligence
+- ModItemExclusive.lua :: +(20-30) to Intelligence
+- ModItemExclusive.lua :: +(20-30) to all Attributes
+- ModItemExclusive.lua :: +(20-40) to Intelligence
+- ModItemExclusive.lua :: +(20-40) to all Attributes
+- ModItemExclusive.lua :: +(20-50) to Intelligence
+- ModItemExclusive.lua :: +(23-32) to Intelligence
+- ModItemExclusive.lua :: +(25-30) to all Attributes
+- ModItemExclusive.lua :: +(25-50) to all Attributes
+- ModItemExclusive.lua :: +(25-75) to all Attributes
+- ModItemExclusive.lua :: +(30-40) to Intelligence
+- ModItemExclusive.lua :: +(30-50) to Intelligence
+- ModItemExclusive.lua :: +(30-50) to all Attributes
+- ModItemExclusive.lua :: +(40-50) to Intelligence
+- ModItemExclusive.lua :: +(40-50) to all Attributes
+- ModItemExclusive.lua :: +(40-60) to Intelligence
+- ModItemExclusive.lua :: +(40-70) to Intelligence
+- ModItemExclusive.lua :: +(5-10) to Intelligence
+- ModItemExclusive.lua :: +(5-10) to all Attributes
+- ModItemExclusive.lua :: +(5-15) to Intelligence
+- ModItemExclusive.lua :: +(5-20) to Intelligence
+- ModItemExclusive.lua :: +(5-30) to Intelligence
+- ModItemExclusive.lua :: +(60-75) to Intelligence
+- ModItemExclusive.lua :: +(60-80) to Intelligence
+- ModItemExclusive.lua :: +(7-13) to all Attributes
+- ModItemExclusive.lua :: +(8-12) to all Attributes
+- ModItemExclusive.lua :: +(8-24) to all Attributes
+- ModItemExclusive.lua :: +(80-100) to all Attributes
+- ModItemExclusive.lua :: +(80-120) to Intelligence
+- ModItemExclusive.lua :: +10 to Intelligence
+- ModItemExclusive.lua :: +15 to Intelligence
+- ModItemExclusive.lua :: +20 to Dexterity and Intelligence
+- ModItemExclusive.lua :: +20 to Intelligence
+- ModItemExclusive.lua :: +20 to Strength and Intelligence
+- ModItemExclusive.lua :: +20 to all Attributes
+- ModItemExclusive.lua :: +25 to All Attributes
+- ModItemExclusive.lua :: +30 to all Attributes
+- ModItemExclusive.lua :: +40 to Intelligence
+- ModItemExclusive.lua :: +40 to all Attributes
+- ModItemExclusive.lua :: +5 to Intelligence
+- ModItemExclusive.lua :: +500 to all Attributes
+- ModItemExclusive.lua :: +600 Strength and Intelligence Requirement
+- ModItemExclusive.lua :: -(25-15) to Intelligence
+- ModItemExclusive.lua :: 10% increased Intelligence
+- ModItemExclusive.lua :: 15% increased Attributes
+- ModItemExclusive.lua :: 2% increased Intelligence for each Unique Item Equipped
+- ModItemExclusive.lua :: 4% increased Attributes per allocated Keystone
+- ModItemExclusive.lua :: 500% increased Intelligence Requirement
+- ModItemExclusive.lua :: 60% increased Intelligence Requirement
+- ModItemExclusive.lua :: Dexterity and Intelligence from passives in Radius count towards Strength Melee Damage bonus
+- ModItemExclusive.lua :: Dexterity from Passives in Radius is Transformed to Intelligence
+- ModItemExclusive.lua :: Grants +1 to Intelligence per 2% Quality
+- ModItemExclusive.lua :: Passive Skills in Radius also grant +2 to all Attributes
+- ModItemExclusive.lua :: Strength from Passives in Radius is Transformed to Intelligence
+- ModItemExclusive.lua :: With 40 total Strength and Intelligence in Radius, Prismatic Skills cannot choose Cold
+- ModItemExclusive.lua :: With 40 total Strength and Intelligence in Radius, Prismatic Skills deal 50% less Cold Damage
+- ModJewel.lua :: +(12-16) to Intelligence
+- ModJewel.lua :: +(6-8) to all Attributes
+- ModJewel.lua :: +(8-10) to Dexterity and Intelligence
+- ModJewel.lua :: +(8-10) to Strength and Intelligence
+- ModJewelAbyss.lua :: +(12-16) to Intelligence
+- ModJewelAbyss.lua :: +(6-8) to all Attributes
+- ModJewelAbyss.lua :: +(8-10) to Dexterity and Intelligence
+- ModJewelAbyss.lua :: +(8-10) to Strength and Intelligence
+- ModJewelCharm.lua :: +(20-30) to Strength and Intelligence
+- ModJewelCharm.lua :: +(31-40) to Strength and Intelligence
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(12-14) to Intelligence
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(2-3) to Intelligence
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(4-5) to Intelligence
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(6-8) to Intelligence
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +(9-11) to Intelligence
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +2 to All Attributes
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +3 to All Attributes
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +4 to All Attributes
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +5 to All Attributes
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: +6 to All Attributes
+- ModMaster.lua :: +(10-13) to all Attributes
+- ModMaster.lua :: +(10-15) to Dexterity and Intelligence
+- ModMaster.lua :: +(10-15) to Intelligence
+- ModMaster.lua :: +(10-15) to Strength and Intelligence
+- ModMaster.lua :: +(15-19) to Dexterity and Intelligence
+- ModMaster.lua :: +(15-19) to Strength and Intelligence
+- ModMaster.lua :: +(15-20) to Intelligence
+- ModMaster.lua :: +(16-20) to Dexterity and Intelligence
+- ModMaster.lua :: +(16-20) to Intelligence
+- ModMaster.lua :: +(16-20) to Strength and Intelligence
+- ModMaster.lua :: +(20-24) to Dexterity and Intelligence
+- ModMaster.lua :: +(20-24) to Strength and Intelligence
+- ModMaster.lua :: +(21-25) to Dexterity and Intelligence
+- ModMaster.lua :: +(21-25) to Intelligence
+- ModMaster.lua :: +(21-25) to Strength and Intelligence
+- ModMaster.lua :: +(26-30) to Intelligence
+- ModMaster.lua :: +(6-9) to all Attributes
+- ModMaster.lua :: 5% increased Attributes
+- ModMaster.lua :: 6% increased Attributes
+- ModScalability.lua :: # Strength and Intelligence Requirement
+- ModScalability.lua :: # to Dexterity and Intelligence
+- ModScalability.lua :: # to Intelligence
+- ModScalability.lua :: # to Intelligence per Allocated Mastery Passive Skill
+- ModScalability.lua :: # to Strength and Intelligence
+- ModScalability.lua :: # to all Attributes
+- ModScalability.lua :: #% increased Attributes
+- ModScalability.lua :: #% increased Attributes if 6 Elder Items are Equipped
+- ModScalability.lua :: #% increased Attributes per allocated Keystone
+- ModScalability.lua :: #% increased Intelligence
+- ModScalability.lua :: #% increased Intelligence Requirement
+- ModScalability.lua :: #% increased Intelligence for each Unique Item Equipped
+- ModScalability.lua :: #% increased Intelligence gained from Immortal Syndicate targets
+- ModScalability.lua :: #% increased Intelligence if 2 Crusader Items are Equipped
+- ModScalability.lua :: Added Small Passive Skills also grant: # to All Attributes
+- ModScalability.lua :: Added Small Passive Skills also grant: # to Intelligence
+- ModScalability.lua :: Dexterity and Intelligence from passives in Radius count towards Strength Melee Damage bonus
+- ModScalability.lua :: Dexterity from Passives in Radius is Transformed to Intelligence
+- ModScalability.lua :: Grants # to Intelligence per 2% Quality
+- ModScalability.lua :: Passive Skills in Radius also grant # to all Attributes
+- ModScalability.lua :: Strength from Passives in Radius is Transformed to Intelligence
+- ModScalability.lua :: While your Passive Skill Tree connects to the Scion's starting location, you gain:\n# to All Attributes
+- ModScalability.lua :: With 40 total Strength and Intelligence in Radius, Prismatic Skills cannot choose Cold
+- ModScalability.lua :: With 40 total Strength and Intelligence in Radius, Prismatic Skills deal 50% less Cold Damage
+- ModScourge.lua :: (4-5)% increased Intelligence
+- ModScourge.lua :: (6-7)% increased Intelligence
+- ModScourge.lua :: +(20-23) to Intelligence
+- ModScourge.lua :: +(24-27) to Intelligence
+- ModScourge.lua :: +(28-31) to Intelligence
+- ModScourge.lua :: +(32-35) to Intelligence
+- ModSynthesis.lua :: (10-12)% increased Intelligence
+- ModSynthesis.lua :: (13-15)% increased Intelligence
+- ModSynthesis.lua :: (7-9)% increased Intelligence
+- ModSynthesis.lua :: +(10-12) to all Attributes
+- ModSynthesis.lua :: +(12-14) to Intelligence
+- ModSynthesis.lua :: +(15-17) to Intelligence
+- ModSynthesis.lua :: +(18-20) to Intelligence
+- ModSynthesis.lua :: +(2-3) to Intelligence
+- ModSynthesis.lua :: +(4-5) to Intelligence
+- ModSynthesis.lua :: +(6-7) to all Attributes
+- ModSynthesis.lua :: +(6-8) to Intelligence
+- ModSynthesis.lua :: +(8-9) to all Attributes
+- ModSynthesis.lua :: +(9-11) to Intelligence
+- ModSynthesis.lua :: 2% increased Attributes
+- ModSynthesis.lua :: 3% increased Attributes
+- ModSynthesis.lua :: 4% increased Intelligence
+- ModSynthesis.lua :: 5% increased Intelligence
+- ModSynthesis.lua :: 6% increased Intelligence
+- ModVeiled.lua :: (1-2)% increased Attributes
+- ModVeiled.lua :: (7-8)% increased Attributes
+- ModVeiled.lua :: +(25-28) to Dexterity and Intelligence
+- ModVeiled.lua :: +(25-28) to Strength and Intelligence
+- ModVeiled.lua :: +(31-35) to Dexterity and Intelligence
+- ModVeiled.lua :: +(31-35) to Intelligence
+- ModVeiled.lua :: +(31-35) to Strength and Intelligence
+### 기타(판테온/정수/그래프트/타투) (11)
+- Crucible.lua :: 10% increased Intelligence
+- Crucible.lua :: 4% increased Intelligence
+- Crucible.lua :: 6% increased Intelligence
+- ModGraft.lua :: (2-4)% increased Intelligence
+- ModGraft.lua :: +(12-14) to Intelligence
+- ModGraft.lua :: +(15-17) to Intelligence
+- ModGraft.lua :: +(3-5) to Intelligence
+- ModGraft.lua :: +(6-8) to Intelligence
+- ModGraft.lua :: +(9-11) to Intelligence
+- TattooPassives.lua :: +30 to Intelligence
+- TattooPassives.lua :: +4 to all Attributes
+
+## PER(마나 비례) (64)
+### 트리/노드 (8)
+- tree.lua :: (Arcane Might causes Increases and Reductions to Spell Damage to also apply to Attack Damage at that percentage of their value)
+- tree.lua :: (Mana Burn causes you to lose 1% of your maximum Mana per stack per second)
+- tree.lua :: 2% increased Chaos Damage per 100 maximum Mana, up to a maximum of 80%
+- tree.lua :: 2% increased Spell Damage per 100 Maximum Mana, up to 40%
+- tree.lua :: Attacks have 100% Arcane Might while wielding a Wand
+- tree.lua :: Gain 20% of Maximum Mana as Extra Maximum Energy Shield
+- tree.lua :: Gain 5% of Maximum Mana as Extra Maximum Energy Shield
+- tree.lua :: Herald Skills have 2% more Buff Effect for every 1% of Maximum Mana they Reserve
+### 고유 (8)
+- Crown of Eyes :: Attacks have 150% Arcane Might
+- Mind of the Council :: Attack Skills have Added Lightning Damage equal to 6% of maximum Mana
+- Mindspiral :: Gain (10-15)% of Maximum Mana as Extra Maximum Energy Shield
+- Mindspiral :: Gain (5-10)% of Maximum Mana as Extra Maximum Energy Shield
+- Omeyocan :: 10% increased Evasion Rating per 500 Maximum Mana
+- Omeyocan :: 2% increased Evasion Rating per 500 Maximum Mana
+- Omeyocan :: 20% increased Evasion Rating per 500 Maximum Mana
+- Whispers of Infinity :: (5-10) to (20-25) Added Attack Chaos Damage per 100 Maximum Mana
+### 옵션(희귀/주얼/클러스터/타락/인챈트/제작) (47)
+- ModExplicit.lua :: Recover (3-5)% of your maximum Mana when you Block
+- ModExplicit.lua :: Recover 5% of your maximum Mana when you Block
+- ModFoulborn.lua :: Gain (15-20)% of Maximum Mana as Extra Maximum Energy Shield
+- ModFoulborn.lua :: Retaliation Skills have 200% Arcane Might
+- ModFoulbornMap.lua :: Gain (15-20)% of Maximum Mana as Extra Maximum Energy Shield
+- ModFoulbornMap.lua :: Retaliation Skills have 200% Arcane Might
+- ModItemExclusive.lua :: (5-10) to (20-25) Added Attack Chaos Damage per 100 Maximum Mana
+- ModItemExclusive.lua :: (5-10) to 0 Added Attack Chaos Damage per 100 Maximum Mana
+- ModItemExclusive.lua :: 0 to (20-25) Added Attack Chaos Damage per 100 Maximum Mana
+- ModItemExclusive.lua :: 20% increased Evasion Rating per 500 Maximum Mana
+- ModItemExclusive.lua :: Adds 5% of your Maximum Mana as Fire Damage to Attacks with this Weapon
+- ModItemExclusive.lua :: Attack Skills have Added Lightning Damage equal to 3% of maximum Mana
+- ModItemExclusive.lua :: Attack Skills have Added Lightning Damage equal to 6% of maximum Mana
+- ModItemExclusive.lua :: Attacks have 100% Arcane Might
+- ModItemExclusive.lua :: Attacks have 150% Arcane Might
+- ModItemExclusive.lua :: Gain (10-15)% of Maximum Mana as Extra Maximum Energy Shield
+- ModItemExclusive.lua :: Gain 10% of Maximum Mana as Extra Maximum Energy Shield
+- ModJewelCharm.lua :: Gain (2-3)% of Maximum Mana as Extra Maximum Energy Shield
+- ModJewelCharm.lua :: Gain (4-5)% of Maximum Mana as Extra Maximum Energy Shield
+- ModScalability.lua :: # to # Added Attack Chaos Damage per 100 Maximum Mana
+- ModScalability.lua :: #% increased Attack Damage per 500 Maximum Mana
+- ModScalability.lua :: #% increased Chaos Damage per 100 maximum Mana, up to a maximum of 80%
+- ModScalability.lua :: #% increased Evasion Rating per 500 Maximum Mana
+- ModScalability.lua :: #% increased Spell Damage per 100 Maximum Mana, up to 40%
+- ModScalability.lua :: #% increased Spell Damage per 500 Maximum Mana
+- ModScalability.lua :: #% of Maximum Mana to maximum Recovery per Mana Leech
+- ModScalability.lua :: #% redcued Spell Damage per 500 Maximum Mana
+- ModScalability.lua :: #% reduced Attack Damage per 500 Maximum Mana
+- ModScalability.lua :: #% reduced Spell Damage per 100 Maximum Mana
+- ModScalability.lua :: Adds #% of your Maximum Mana as Fire Damage to Attacks with this Weapon
+- ModScalability.lua :: Attack Skills have Added Lightning Damage equal to #% of maximum Mana
+- ModScalability.lua :: Attacks have #% Arcane Might while wielding a Wand
+- ModScalability.lua :: Attacks have 100% Arcane Might
+- ModScalability.lua :: Attacks have 150% Arcane Might
+- ModScalability.lua :: Gain #% of Maximum Mana as Extra Maximum Energy Shield
+- ModScalability.lua :: Gain #% of Maximum Mana as Extra Maximum Energy Shield while affected by Clarity
+- ModScalability.lua :: Gain #% of Maximum Mana as Extra Maximum Energy Shield while you have at least 150 Devotion
+- ModScalability.lua :: Herald Skills have #% more Buff Effect for every 1% of Maximum Mana they Reserve
+- ModScalability.lua :: Recover #% of your maximum Mana when you Block
+- ModScalability.lua :: Retaliation Skills have #% Arcane Might
+- ModScourge.lua :: Gain 5% of Maximum Mana as Extra Maximum Energy Shield
+- ModScourge.lua :: Gain 6% of Maximum Mana as Extra Maximum Energy Shield
+- ModSynthesis.lua :: (12-14)% increased Attack Damage per 500 Maximum Mana
+- ModSynthesis.lua :: (12-14)% increased Spell Damage per 500 Maximum Mana
+- ModSynthesis.lua :: (6-8)% increased Attack Damage per 500 Maximum Mana
+- ModSynthesis.lua :: (6-8)% increased Spell Damage per 500 Maximum Mana
+- ModSynthesis.lua :: Recover (3-5)% of your maximum Mana when you Block
+### 기타(판테온/정수/그래프트/타투) (1)
+- TattooPassives.lua :: Aura Skills have 1% more Aura Effect per 2% of maximum Mana they Reserve
+
+## SUSTAIN (744)
+### 트리/노드 (79)
+- tree.lua :: (Arcane Surge grants 20% increased Cast Speed and 30% increased Mana Regeneration rate)
+- tree.lua :: (Arcane Surge grants 20% increased Cast Speed and 30% increased Mana Regeneration rate, for 4 seconds)
+- tree.lua :: 0.4% of Attack Damage Leeched as Mana
+- tree.lua :: 0.5% of Attack Damage Leeched as Mana
+- tree.lua :: 0.5% of Physical Attack Damage Leeched as Mana
+- tree.lua :: 0.6% of Attack Damage Leeched as Mana
+- tree.lua :: 1% increased Mana Regeneration Rate per 1% Chance to Block Spell Damage
+- tree.lua :: 1% of Attack Damage Leeched as Mana
+- tree.lua :: 10% chance to Recover 10% of Mana when you use a Skill
+- tree.lua :: 10% increased Mana Recovery from Flasks
+- tree.lua :: 10% increased Mana Regeneration Rate
+- tree.lua :: 10% of Damage taken Recouped as Mana
+- tree.lua :: 100% increased total Recovery per second from Mana Leech
+- tree.lua :: 15% increased Mana Recovery Rate during Effect of any Mana Flask
+- tree.lua :: 15% increased Mana Recovery from Flasks
+- tree.lua :: 15% increased Mana Regeneration Rate
+- tree.lua :: 16% of Damage taken Recouped as Mana
+- tree.lua :: 20% increased Life and Mana Recovery from Flasks
+- tree.lua :: 20% increased Mana Recovery from Flasks
+- tree.lua :: 20% increased Mana Regeneration Rate
+- tree.lua :: 25% chance to gain a Power Charge when you use a Mana Flask
+- tree.lua :: 25% increased Mana Recovery from Flasks
+- tree.lua :: 25% increased Mana Regeneration Rate
+- tree.lua :: 30% increased Mana Recovery from Flasks
+- tree.lua :: 30% increased Mana Regeneration Rate
+- tree.lua :: 30% increased Mana Regeneration Rate if you have Frozen an Enemy Recently
+- tree.lua :: 30% increased Mana Regeneration Rate if you have Shocked an Enemy Recently
+- tree.lua :: 30% increased Mana Regeneration Rate while stationary
+- tree.lua :: 40% increased Mana Regeneration Rate
+- tree.lua :: 40% increased Mana Regeneration if you've used a Movement Skill Recently
+- tree.lua :: 40% increased Maximum total Mana Recovery per second from Leech
+- tree.lua :: 40% reduced Effect of Curses on you during Effect of any Mana Flask
+- tree.lua :: 50% increased Maximum total Mana Recovery per second from Leech
+- tree.lua :: 60% increased total Recovery per second from Mana Leech
+- tree.lua :: 8% increased Mana Regeneration Rate per Power Charge
+- tree.lua :: 80% increased Mana Regeneration Rate while stationary
+- tree.lua :: Arcane Surge also grants 20% of Damage taken Recouped as Mana to you
+- tree.lua :: Energy Shield and Mana Regeneration
+- tree.lua :: Gain 10 Mana per Enemy Killed
+- tree.lua :: Gain 15 Mana per Enemy Killed
+- tree.lua :: Gain 2 Mana per Enemy Hit with Attacks
+- tree.lua :: Gain 25 Mana per Enemy Hit with Off Hand Claw Attacks
+- tree.lua :: Gain 3 Mana per Enemy Hit with Attacks
+- tree.lua :: Gain 4 Mana per Enemy Hit with Attacks if you've used a Mana Flask in the past 10 seconds
+- tree.lua :: Life and Mana Leech
+- tree.lua :: Life and Mana on Hit
+- tree.lua :: Life and Mana on Kill against Cursed Enemies
+- tree.lua :: Life and Mana recovery from Flasks
+- tree.lua :: Life and Mana recovery from Flasks Mastery
+- tree.lua :: Mana Flask Charge Gain
+- tree.lua :: Mana Flasks
+- tree.lua :: Mana Flasks gain 1 Charge every 3 seconds
+- tree.lua :: Mana Flasks gain 2 Charges every 3 seconds
+- tree.lua :: Mana Leech
+- tree.lua :: Mana Leech Speed
+- tree.lua :: Mana Regeneration
+- tree.lua :: Mana Regeneration and Intelligence
+- tree.lua :: Mana Regeneration and Life
+- tree.lua :: Mana Regeneration and Mana Cost Efficiency
+- tree.lua :: Mana Regeneration per Power Charge
+- tree.lua :: Mana Regeneration, Arcane Surge Effect
+- tree.lua :: Mana Regeneration, Brand Damage
+- tree.lua :: Mana Regeneration, Mana
+- tree.lua :: Mana Regeneration, Totem Placement Speed
+- tree.lua :: Mana and Mana Regeneration
+- tree.lua :: Mana and Mana on Kill
+- tree.lua :: Mana on Hit
+- tree.lua :: Mana on Kill against Cursed Enemies
+- tree.lua :: Recover 1% of Mana on Kill for each different type of Mastery you have Allocated
+- tree.lua :: Recover 1% of Mana on Kill while you have a Tincture active
+- tree.lua :: Recover 1% of Mana when you Curse a Non-Cursed Enemy
+- tree.lua :: Recover 1% of Mana when you Kill a Cursed Enemy
+- tree.lua :: Recover 10% of Mana over 1 second when you use a Guard Skill
+- tree.lua :: Recover 10% of Mana when a Brand expires while Attached
+- tree.lua :: Recover 15% of Mana when you activate a Tincture
+- tree.lua :: Recover 2% of Mana on Kill
+- tree.lua :: Recover 2% of Mana when you Kill a Cursed Enemy
+- tree.lua :: Remove a random Elemental Ailment when you use a Mana Flask
+- tree.lua :: Tincture Mana on Kill
+### 고유 (143)
+- Asenath's Chant :: 30% increased Mana Regeneration Rate
+- Asenath's Mark :: 30% increased Mana Regeneration Rate
+- Assassin's Haste :: 10% increased Mana Regeneration Rate
+- Atziri's Foible :: (20-30)% increased Mana Regeneration Rate
+- Atziri's Foible :: (40-60)% increased Mana Regeneration Rate
+- Atziri's Foible :: (80-100)% increased Mana Regeneration Rate
+- Atziri's Splendour :: Gain 100 Mana per Enemy Killed
+- Auxium :: 0.2% of Attack Damage Leeched as Mana per Power Charge
+- Auxium :: 0.2% of Physical Attack Damage Leeched as Mana per Power Charge
+- Balefire :: Recover (1-3)% of Mana on Kill
+- Berek's Grip :: 1% of Damage Leeched as Mana against Frozen Enemies
+- Blood Sacrifice :: Recover 1% of Mana on Kill
+- Brinerot Flag :: (20-40)% increased Mana Regeneration Rate
+- Briskwrap :: (20-25)% increased Mana Recovery from Flasks
+- Briskwrap :: (60-100)% increased Mana Recovery from Flasks
+- Call of the Brotherhood :: (30-40)% increased Mana Regeneration Rate
+- Cinderswallow Urn :: Recover (1-3)% of Mana when you Kill an Enemy during Effect
+- Cinderswallow Urn :: Variant: Mana on Kill
+- Clear Mind :: (20-30)% increased Mana Regeneration Rate
+- Cloak of Defiance :: (40-50)% increased Mana Regeneration Rate
+- Crown of Eyes :: (0.2-0.4)% of Attack Damage Leeched as Mana
+- Defiance of Destiny :: (20-30)% increased Mana Regeneration Rate
+- Divinarius :: Gain (50-100) Mana per Enemy Killed
+- Divinarius :: Gain 10 Mana per Enemy Killed
+- Divinarius :: Gain 5 Mana per Enemy Killed
+- Doedre's Damning :: Gain (5-20) Mana per Enemy Killed
+- Doedre's Damning :: Gain 5 Mana per Enemy Killed
+- Doedre's Elixir :: Greater Mana Flask
+- Doomfletch :: 60% increased Mana Regeneration Rate
+- Doomfletch's Prism :: 60% increased Mana Regeneration Rate
+- Dream Fragments :: 50% increased Mana Regeneration Rate
+- Ephemeral Edge :: (0.6-1)% of Physical Attack Damage Leeched as Mana
+- Feastbind :: 50% increased Mana Regeneration Rate during any Flask Effect
+- Femurs of the Saints :: (40-60)% increased Mana Regeneration Rate per Raised Spectre
+- Femurs of the Saints :: 30% increased Mana Regeneration Rate per Raised Spectre
+- Font of Thunder :: (25-40)% increased Mana Regeneration Rate
+- Frostferno :: 60% increased Mana Regeneration Rate
+- Gloomfang :: (48-56)% increased Mana Regeneration Rate
+- Goldwyrm :: 60% increased Mana Regeneration Rate
+- Heartbound Loop :: (20-40)% increased Mana Regeneration Rate
+- Heatshiver :: 60% increased Mana Regeneration Rate
+- Honoured Alliance :: (30-50)% increased Mana Regeneration Rate
+- Ikiaho's Promise :: (20-30)% increased Mana Recovery from Flasks
+- Ikiaho's Promise :: Mana Flasks used while on Low Mana apply Recovery Instantly
+- Impresence :: (45-50)% increased Mana Regeneration Rate
+- Indigon :: Non-instant Mana Recovery from Flasks is also Recovered as Life
+- Indigon :: Recover (8-10)% of Life when you use a Mana Flask
+- Khatal's Geyser :: Mana Flask Effects are not removed when Unreserved Mana is Filled
+- Khatal's Geyser :: Mana Flask Effects do not Queue
+- Khatal's Geyser :: You have Arcane Surge during Effect of any Mana Flask
+- Khatal's Weeping :: Can't use Mana Flasks
+- Kikazaru :: (20-40)% increased Mana Regeneration Rate
+- Kitava's Feast :: 1% of Physical Attack Damage Leeched as Mana
+- Lavianga's Spirit :: Sanctified Mana Flask
+- Lioneye's Vision :: 0.4% of Physical Attack Damage Leeched as Mana
+- Manastorm :: (1-100)% increased Mana Recovery from Flasks
+- Manastorm :: (1-100)% increased Mana Regeneration Rate
+- Manastorm :: (30-50)% increased Mana Regeneration Rate
+- Manastorm :: Gain (1-100) Mana per Enemy Killed
+- Memory Vault :: (30-40)% increased Mana Regeneration Rate
+- Mind of the Council :: Recover 3% of Mana when you Shock an Enemy
+- Mindspiral :: (10-20)% of Damage taken Recouped as Mana
+- Mindspiral :: (5-10)% of Damage taken Recouped as Mana
+- Nametaker :: 2% of Physical Attack Damage Leeched as Mana
+- Null and Void :: (20-40)% increased Mana Regeneration Rate
+- Perandus Signet :: (45-65)% increased Mana Regeneration Rate
+- Praxis :: 8% of Damage taken Recouped as Mana
+- Prismatic Eclipse :: (0.6-0.8)% of Physical Attack Damage Leeched as Mana per Blue Socket
+- Prismatic Eclipse :: 0.4% of Physical Attack Damage Leeched as Mana per Blue Socket
+- Pure Talent :: Witch: 0.5% of Mana Regenerated per second
+- Quill Rain :: Grants 2 Mana per Enemy Hit
+- Replica Doedre's Damning :: Gain (5-20) Mana per Enemy Killed
+- Replica Doedre's Damning :: Gain 5 Mana per Enemy Killed
+- Replica Heatshiver :: 60% increased Mana Regeneration Rate
+- Replica Lavianga's Spirit :: Sanctified Mana Flask
+- Replica Leer Cast :: 60% reduced Mana Regeneration Rate
+- Replica Leer Cast :: You and Allies within 7.5 metres have 30% increased Mana Regeneration Rate
+- Replica Quill Rain :: Grants 2 Mana per Enemy Hit
+- Replica Stampede :: (30-40)% increased Mana Regeneration Rate while moving
+- Rigwald's Crest :: (20-30)% increased Mana Regeneration Rate
+- Romira's Banquet :: 0.4% of Physical Attack Damage Leeched as Mana
+- Sacrificial Heart :: (20-30)% increased Mana Regeneration Rate
+- Scaeva :: 0.3% of Physical Attack Damage Leeched as Mana per Blue Socket
+- Shadows and Dust :: 0.2% of Attack Damage Leeched as Mana
+- Shadows and Dust :: 0.2% of Physical Attack Damage Leeched as Mana
+- Shaper's Seed :: (30-50)% increased Mana Regeneration Rate
+- Shaper's Seed :: (60-100)% increased Mana Regeneration Rate
+- Shaper's Seed :: Allies within 5 metres gain 40% increased Mana Regeneration Rate
+- Shaper's Seed :: Allies within 5 metres gain 80% increased Mana Regeneration Rate
+- Shavronne's Revelation :: Left ring slot: 100% increased Mana Regeneration Rate
+- Shiversting :: 0.6% of Physical Attack Damage Leeched as Mana
+- Sidhebreath :: (20-30)% increased Mana Regeneration Rate
+- Sidhebreath :: 0.2% of Physical Attack Damage Leeched as Mana
+- Silverbough :: Gain 10 Mana per Enemy Killed
+- Silverbranch :: Gain 10 Mana per Enemy Killed
+- Skirmish :: (20-30)% increased Mana Regeneration Rate
+- Skirmish :: 0.2% of Physical Attack Damage Leeched as Mana
+- Slitherpinch :: 0.4% of Physical Attack Damage Leeched as Mana
+- Soulthirst :: (20-30)% increased Mana Recovery from Flasks
+- Soulwrest :: (80-100)% increased Mana Regeneration Rate
+- Spirited Response :: With at least 40 Intelligence in Radius, 10% of Damage taken Recouped as Mana if you've Warcried Recently
+- Squirming Terror :: Gain (5-10) Mana per Enemy Killed
+- Storm Prison :: (15-25)% increased Mana Regeneration Rate
+- Stormfire :: (40-45)% increased Mana Regeneration Rate
+- Sunblast :: 20% increased Mana Regeneration Rate
+- Tainted Pact :: (1-1.5)% of Physical Attack Damage Leeched as Mana
+- Taproot :: 0.5% of Attack Damage Leeched as Mana against Poisoned Enemies
+- Tempered Mind :: 2% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius
+- Terminus Est :: Gain 10 Mana per Enemy Killed
+- The Aylardex :: 10% increased Mana Regeneration Rate per Power Charge
+- The Black Cane :: (40-60)% increased Mana Regeneration Rate
+- The Brine Crown :: 60% increased Mana Regeneration Rate while stationary
+- The Broken Crown :: 20% reduced Mana Regeneration Rate
+- The Dark Seer :: Gain 1 Mana on Kill per Level
+- The Ephemeral Bond :: (25-40)% increased Mana Regeneration Rate
+- The Peregrine :: 0.2% of Physical Attack Damage Leeched as Mana
+- The Peregrine :: 0.4% of Attack Damage Leeched as Mana
+- The Sands of Time :: (60-80)% increased Mana Regeneration Rate
+- The Stampede :: (30-40)% increased Mana Regeneration Rate while moving
+- The Tides of Time :: 100% increased Mana Recovery from Flasks
+- The Tides of Time :: Mana Flasks gain (0-3) Charges every 3 seconds
+- Thief's Torment :: Gain 15 Mana per Enemy Hit with Attacks
+- Thief's Torment :: Gain 30 Mana per Enemy Hit with Attacks
+- Timeclasp :: (6-12)% of Damage taken Recouped as Mana
+- Timeclasp :: 15% increased Mana Regeneration Rate
+- Timetwist :: 15% increased Mana Regeneration Rate
+- Transcendent Mind :: 2% reduced Mana Recovery Rate per 10 Intelligence on Unallocated Passives in Radius
+- Transcendent Mind :: 3% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius
+- Varunastra :: Grants (2-3) Mana per Enemy Hit
+- Vessel of Vinktar :: 20% of Lightning Damage Leeched as Mana during Effect
+- Vessel of Vinktar :: 30% of Lightning Damage Leeched as Mana during Effect
+- Victario's Flight :: (5-10)% of Damage taken Recouped as Mana
+- Voidfletcher :: Gain (20-40) Mana per Enemy Killed
+- Voidhome :: 0.4% of Physical Attack Damage Leeched as Mana
+- Wanderlust :: (20-40)% increased Mana Regeneration Rate
+- Wellwater Phylactery :: Colossal Mana Flask
+- Wideswing :: Gain 10 Mana per Enemy Killed
+- Wildwrap :: (20-25)% increased Mana Recovery from Flasks
+- Wurm's Molt :: (500-1000)% increased total Recovery per second from Mana Leech
+- Wurm's Molt :: 0.4% of Physical Attack Damage Leeched as Mana
+- Wurm's Molt :: 2% of Physical Attack Damage Leeched as Mana
+- Zerphi's Heart :: (20-30)% increased Mana Regeneration Rate
+- Zerphi's Last Breath :: Grand Mana Flask
+### 옵션(희귀/주얼/클러스터/타락/인챈트/제작) (508)
+- EnchantmentBoots.lua :: 15% increased Mana Regeneration Rate if you've cast a Spell Recently
+- EnchantmentBoots.lua :: 25% increased Mana Regeneration Rate if you've cast a Spell Recently
+- EnchantmentBoots.lua :: 35% increased Mana Regeneration Rate if you've cast a Spell Recently
+- ModCorrupted.lua :: (3-6)% of Damage taken Recouped as Mana
+- ModCorrupted.lua :: Gain (1-2) Mana per Enemy Hit with Attacks
+- ModCorrupted.lua :: Gain (4-6) Mana per Enemy Hit with Attacks
+- ModDelve.lua :: (2-3)% of Damage taken Recouped as Mana
+- ModDelve.lua :: (30-50)% increased Mana Regeneration Rate
+- ModDelve.lua :: (5-8)% of Damage taken Recouped as Mana
+- ModDelve.lua :: (50-70)% increased Mana Regeneration Rate while moving
+- ModDelve.lua :: (8-12)% increased Mana Recovery rate
+- ModDelve.lua :: Gain (2-4) Mana per Enemy Hit with Attacks
+- ModEldritch.lua :: (19-21)% increased Mana Regeneration Rate
+- ModEldritch.lua :: (22-24)% increased Mana Regeneration Rate
+- ModEldritch.lua :: (25-27)% increased Mana Regeneration Rate
+- ModEldritch.lua :: (28-30)% increased Mana Regeneration Rate
+- ModEldritch.lua :: (31-33)% increased Mana Regeneration Rate
+- ModEldritch.lua :: (34-36)% increased Mana Regeneration Rate
+- ModEldritch.lua :: 10% increased Mana Recovery rate
+- ModEldritch.lua :: 11% increased Mana Recovery rate
+- ModEldritch.lua :: 12% increased Mana Recovery rate
+- ModEldritch.lua :: 5% increased Mana Regeneration Rate per Power Charge
+- ModEldritch.lua :: 6% increased Mana Regeneration Rate per Power Charge
+- ModEldritch.lua :: 7% increased Mana Recovery rate
+- ModEldritch.lua :: 8% increased Mana Recovery rate
+- ModEldritch.lua :: 9% increased Mana Recovery rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, (43-45)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, (46-48)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, (49-51)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, (52-54)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, (55-57)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, (58-60)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 11% increased Mana Recovery rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 12% increased Mana Recovery rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 13% increased Mana Recovery rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 14% increased Mana Recovery rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 15% increased Mana Recovery rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 16% increased Mana Recovery rate
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 7% increased Mana Regeneration Rate per Power Charge
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 8% increased Mana Regeneration Rate per Power Charge
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, (31-33)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, (34-36)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, (37-39)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, (40-42)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, (43-45)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, (46-48)% increased Mana Regeneration Rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 10% increased Mana Recovery rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 11% increased Mana Recovery rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 12% increased Mana Recovery rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 13% increased Mana Recovery rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 14% increased Mana Recovery rate
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 6% increased Mana Regeneration Rate per Power Charge
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 7% increased Mana Regeneration Rate per Power Charge
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 9% increased Mana Recovery rate
+- ModExplicit.lua :: (0.2-0.4)% of Physical Attack Damage Leeched as Mana
+- ModExplicit.lua :: (0.6-0.8)% of Physical Attack Damage Leeched as Mana
+- ModExplicit.lua :: (0.9-1)% of Physical Attack Damage Leeched as Mana
+- ModExplicit.lua :: (1-2)% of Physical Attack Damage Leeched as Mana
+- ModExplicit.lua :: (10-12)% increased Mana Recovery rate
+- ModExplicit.lua :: (10-19)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (11-15)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (11-16)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (12-15)% increased Mana Recovery rate
+- ModExplicit.lua :: (16-20)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (17-22)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (2.6-3.2)% of Physical Attack Damage Leeched as Mana
+- ModExplicit.lua :: (20-29)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (20-30)% increased Maximum total Mana Recovery per second from Leech
+- ModExplicit.lua :: (20-32)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (20-35)% increased Mana Recovery from Flasks
+- ModExplicit.lua :: (21-25)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (23-28)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (29-34)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (3-4)% of Physical Attack Damage Leeched as Mana
+- ModExplicit.lua :: (30-39)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (33-45)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (35-40)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (40-49)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (41-55)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (46-58)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (5-10)% increased Flask Mana Recovery rate
+- ModExplicit.lua :: (5-10)% increased Mana Recovery Rate if you haven't Killed Recently
+- ModExplicit.lua :: (50-59)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (56-70)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (59-72)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (60-69)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (7-9)% increased Mana Recovery rate
+- ModExplicit.lua :: (70-76)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (73-85)% increased Mana Regeneration Rate
+- ModExplicit.lua :: (8-11)% increased Mana Recovery rate
+- ModExplicit.lua :: (86-105)% increased Mana Regeneration Rate
+- ModExplicit.lua :: 10% chance to Recover 10% of Mana when you use a Skill
+- ModExplicit.lua :: 20% increased Mana Regeneration Rate while stationary
+- ModExplicit.lua :: 70% increased Mana Regeneration Rate while Shocked
+- ModExplicit.lua :: Gain (11-15) Mana per Enemy Killed
+- ModExplicit.lua :: Gain (16-25) Mana per Enemy Killed
+- ModExplicit.lua :: Gain (2-3) Mana per Enemy Hit with Attacks
+- ModExplicit.lua :: Gain (2-3) Mana per Enemy Hit with Spells
+- ModExplicit.lua :: Gain (26-37) Mana per Enemy Killed
+- ModExplicit.lua :: Gain (3-5) Mana per Enemy Hit with Attacks
+- ModExplicit.lua :: Gain (38-50) Mana per Enemy Killed
+- ModExplicit.lua :: Gain (4-6) Mana per Enemy Killed
+- ModExplicit.lua :: Gain (7-10) Mana per Enemy Killed
+- ModExplicit.lua :: Mana Flasks gain 1 Charge every 3 seconds
+- ModExplicit.lua :: Recover (3-4)% of Mana on Kill
+- ModExplicit.lua :: Recover (5-6)% of Mana on Kill
+- ModExplicit.lua :: Socketed Gems are Supported by Level 15 Mana Leech Support
+- ModExplicit.lua :: Socketed Gems are Supported by Level 20 Mana Leech Support
+- ModFlask.lua :: 0.4% of Physical Attack Damage Leeched as Mana during Effect
+- ModFlask.lua :: Mana Recovery occurs instantly at the end of Effect
+- ModFoulborn.lua :: 50% reduced Mana Recovery rate
+- ModFoulborn.lua :: Mana Flasks gain (1-3) Charge every 3 seconds
+- ModFoulbornMap.lua :: 50% reduced Mana Recovery rate
+- ModFoulbornMap.lua :: Mana Flasks gain (1-3) Charge every 3 seconds
+- ModItemExclusive.lua :: (0.2-0.3)% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: (0.2-0.4)% of Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: (0.6-0.8)% of Physical Attack Damage Leeched as Mana per Blue Socket
+- ModItemExclusive.lua :: (0.6-1)% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: (1-1.5)% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: (1-100)% increased Mana Recovery from Flasks
+- ModItemExclusive.lua :: (1-100)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (1-2)% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: (10-20)% of Damage taken Recouped as Mana
+- ModItemExclusive.lua :: (15-25)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (15-30)% increased Mana Recovery from Flasks
+- ModItemExclusive.lua :: (20-30)% increased Mana Recovery from Flasks
+- ModItemExclusive.lua :: (20-30)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (20-40)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (25-40)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (3-5)% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: (30-40)% increased Flask Mana Recovery rate
+- ModItemExclusive.lua :: (30-40)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (30-40)% increased Mana Regeneration Rate while moving
+- ModItemExclusive.lua :: (30-50)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (40-45)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (40-50)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (40-60)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (40-60)% increased Mana Regeneration Rate per Raised Spectre
+- ModItemExclusive.lua :: (45-50)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (45-65)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (48-56)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (5-10)% of Damage taken Recouped as Mana
+- ModItemExclusive.lua :: (500-1000)% increased total Recovery per second from Mana Leech
+- ModItemExclusive.lua :: (6-12)% of Damage taken Recouped as Mana
+- ModItemExclusive.lua :: (60-100)% increased Mana Recovery from Flasks
+- ModItemExclusive.lua :: (60-100)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (60-80)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: (80-100)% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: 0.2% of Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: 0.2% of Attack Damage Leeched as Mana per Power Charge
+- ModItemExclusive.lua :: 0.2% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: 0.3% of Physical Attack Damage Leeched as Mana per Blue Socket
+- ModItemExclusive.lua :: 0.4% of Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: 0.4% of Lightning Damage Leeched as Mana
+- ModItemExclusive.lua :: 0.4% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: 0.5% of Attack Damage Leeched as Mana against Poisoned Enemies
+- ModItemExclusive.lua :: 0.5% of Mana Regenerated per second
+- ModItemExclusive.lua :: 0.6% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: 1% of Attack Damage Leeched as Mana against Poisoned Enemies
+- ModItemExclusive.lua :: 1% of Damage Leeched as Mana against Frozen Enemies
+- ModItemExclusive.lua :: 1% of Damage taken Recouped as Mana
+- ModItemExclusive.lua :: 1% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: 1% of Physical Attack Damage Leeched as Mana per Power Charge
+- ModItemExclusive.lua :: 1% of Spell Damage Leeched as Mana
+- ModItemExclusive.lua :: 10% increased Mana Recovery rate
+- ModItemExclusive.lua :: 10% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: 10% increased Mana Regeneration Rate per Power Charge
+- ModItemExclusive.lua :: 100% increased Mana Recovery from Flasks
+- ModItemExclusive.lua :: 15% increased Mana Recovery from Flasks
+- ModItemExclusive.lua :: 15% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: 2% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius
+- ModItemExclusive.lua :: 2% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: 2% of Physical Attack Damage Leeched as Mana during Effect
+- ModItemExclusive.lua :: 2% of Physical Attack Damage Leeched as Mana per Blue Socket
+- ModItemExclusive.lua :: 2% reduced Mana Recovery Rate per 10 Intelligence on Unallocated Passives in Radius
+- ModItemExclusive.lua :: 20% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: 20% increased total Recovery per second from Mana Leech
+- ModItemExclusive.lua :: 20% of Lightning Damage Leeched as Mana during Effect
+- ModItemExclusive.lua :: 20% reduced Mana Regeneration Rate
+- ModItemExclusive.lua :: 200% of Lightning Damage Leeched as Mana
+- ModItemExclusive.lua :: 3% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius
+- ModItemExclusive.lua :: 3% of Physical Attack Damage Leeched as Mana
+- ModItemExclusive.lua :: 30% increased Mana Recovery from Flasks
+- ModItemExclusive.lua :: 30% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: 5% of Damage against Shocked Enemies Leeched as Mana
+- ModItemExclusive.lua :: 50% increased Flask Mana Recovery rate
+- ModItemExclusive.lua :: 50% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: 50% increased Mana Regeneration Rate during any Flask Effect
+- ModItemExclusive.lua :: 60% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: 60% increased Mana Regeneration Rate while stationary
+- ModItemExclusive.lua :: 60% reduced Mana Regeneration Rate
+- ModItemExclusive.lua :: 8% of Damage taken Recouped as Mana
+- ModItemExclusive.lua :: Allies within 5 metres gain 80% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: Can't use Mana Flasks
+- ModItemExclusive.lua :: Gain (1-100) Mana per Enemy Killed
+- ModItemExclusive.lua :: Gain (20-40) Mana per Enemy Killed
+- ModItemExclusive.lua :: Gain (5-10) Mana per Enemy Killed
+- ModItemExclusive.lua :: Gain (5-20) Mana per Enemy Killed
+- ModItemExclusive.lua :: Gain (50-100) Mana per Enemy Killed
+- ModItemExclusive.lua :: Gain 1 Mana on Kill per Level
+- ModItemExclusive.lua :: Gain 10 Mana per Enemy Killed
+- ModItemExclusive.lua :: Gain 100 Mana per Enemy Killed
+- ModItemExclusive.lua :: Gain 30 Mana per Enemy Hit with Attacks
+- ModItemExclusive.lua :: Gain 30 Mana per Enemy Killed
+- ModItemExclusive.lua :: Grants (2-3) Mana per Enemy Hit
+- ModItemExclusive.lua :: Grants 10 Life and Mana per Enemy Hit
+- ModItemExclusive.lua :: Grants 10 Mana per Enemy Hit
+- ModItemExclusive.lua :: Grants 14 Life and Mana per Enemy Hit
+- ModItemExclusive.lua :: Grants 14 Mana per Enemy Hit
+- ModItemExclusive.lua :: Grants 2 Mana per Enemy Hit
+- ModItemExclusive.lua :: Grants 30 Mana per Enemy Hit
+- ModItemExclusive.lua :: Grants 6 Life and Mana per Enemy Hit
+- ModItemExclusive.lua :: Grants 6 Mana per Enemy Hit
+- ModItemExclusive.lua :: Left ring slot: 100% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: Life and Mana Leech are instant during effect
+- ModItemExclusive.lua :: Life and Mana Leech from Critical Strikes are instant
+- ModItemExclusive.lua :: Mana Flask Effects are not removed when Unreserved Mana is Filled
+- ModItemExclusive.lua :: Mana Flask Effects do not Queue
+- ModItemExclusive.lua :: Mana Flasks gain (0-3) Charges every 3 seconds
+- ModItemExclusive.lua :: Mana Flasks used while on Low Mana apply Recovery Instantly
+- ModItemExclusive.lua :: Mana Leech from Hits with this Weapon is Instant
+- ModItemExclusive.lua :: Non-instant Mana Recovery from Flasks is also Recovered as Life
+- ModItemExclusive.lua :: Recover (1-3)% of Mana on Kill
+- ModItemExclusive.lua :: Recover (1-3)% of Mana when you Kill an Enemy during Effect
+- ModItemExclusive.lua :: Recover (8-10)% of Life when you use a Mana Flask
+- ModItemExclusive.lua :: Recover 1% of Mana on Kill
+- ModItemExclusive.lua :: Recover 3% of Mana when you Shock an Enemy
+- ModItemExclusive.lua :: Socketed Gems are Supported by Level 1 Mana Leech Support
+- ModItemExclusive.lua :: Socketed Gems are Supported by Level 20 Mana Leech Support
+- ModItemExclusive.lua :: With at least 40 Intelligence in Radius, 10% of Damage taken Recouped as Mana if you've Warcried Recently
+- ModItemExclusive.lua :: You and Allies within 7.5 metres have 30% increased Mana Regeneration Rate
+- ModItemExclusive.lua :: You have Arcane Surge during Effect of any Mana Flask
+- ModItemExclusive.lua :: You have no Mana Regeneration
+- ModJewel.lua :: (0.2-0.4)% of Physical Attack Damage Leeched as Mana
+- ModJewel.lua :: (12-15)% increased Mana Regeneration Rate
+- ModJewel.lua :: (2-3)% of Damage taken Recouped as Mana
+- ModJewel.lua :: (50-70)% increased Mana Regeneration Rate while moving
+- ModJewel.lua :: (8-12)% increased Mana Recovery rate
+- ModJewel.lua :: 0.2% of Spell Damage Leeched as Mana
+- ModJewel.lua :: 1% increased total Recovery per second from Mana Leech for each Corrupted Item Equipped
+- ModJewel.lua :: Gain (1-2) Mana per Enemy Hit with Attacks
+- ModJewel.lua :: Gain (2-4) Mana per Enemy Hit with Attacks
+- ModJewelAbyss.lua :: (2-3)% of Damage taken Recouped as Mana
+- ModJewelAbyss.lua :: (20-25)% increased Mana Regeneration Rate while moving
+- ModJewelAbyss.lua :: (4-5)% of Damage taken Recouped as Mana
+- ModJewelAbyss.lua :: (50-70)% increased Mana Regeneration Rate while moving
+- ModJewelAbyss.lua :: (8-12)% increased Mana Recovery rate
+- ModJewelAbyss.lua :: 1% increased total Recovery per second from Mana Leech for each Corrupted Item Equipped
+- ModJewelAbyss.lua :: Gain (2-4) Mana per Enemy Hit with Attacks
+- ModJewelCharm.lua :: (4-6)% chance to Recover 10% of Mana when you use a Skill
+- ModJewelCharm.lua :: (7-10)% chance to Recover 10% of Mana when you use a Skill
+- ModJewelCharm.lua :: Recover 1% of Mana on Kill
+- ModJewelCharm.lua :: Recover 2% of Mana on Kill
+- ModJewelCluster.lua :: 1% increased total Recovery per second from Mana Leech for each Corrupted Item Equipped
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: (7-8)% increased Mana Regeneration Rate
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: (9-10)% increased Mana Regeneration Rate
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: 4% increased Mana Regeneration Rate
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: 5% increased Mana Regeneration Rate
+- ModJewelCluster.lua :: Added Small Passive Skills also grant: 6% increased Mana Regeneration Rate
+- ModMaster.lua :: (10-12)% increased Mana Regeneration Rate
+- ModMaster.lua :: (13-15)% increased Mana Regeneration Rate
+- ModMaster.lua :: (16-20)% increased Mana Regeneration Rate
+- ModMaster.lua :: (2-2.4)% of Physical Attack Damage Leeched as Mana
+- ModMaster.lua :: (20-30)% increased Mana Regeneration Rate
+- ModMaster.lua :: (21-25)% increased Mana Regeneration Rate
+- ModMaster.lua :: (26-30)% increased Mana Regeneration Rate
+- ModMaster.lua :: (30-45)% increased Mana Regeneration Rate
+- ModMaster.lua :: (31-40)% increased Mana Regeneration Rate
+- ModMaster.lua :: (46-60)% increased Mana Regeneration Rate
+- ModMaster.lua :: (7-9)% increased Mana Regeneration Rate
+- ModMaster.lua :: 4% of Damage taken Recouped as Mana
+- ModMaster.lua :: 5% of Damage taken Recouped as Mana
+- ModMaster.lua :: 6% of Damage taken Recouped as Mana
+- ModMaster.lua :: Recover (23-25)% of Mana and Energy Shield when you Focus
+- ModMaster.lua :: Recover (26-28)% of Mana and Energy Shield when you Focus
+- ModMaster.lua :: Recover (29-31)% of Mana and Energy Shield when you Focus
+- ModNecropolis.lua :: (25-35)% of Damage taken Recouped as Mana
+- ModNecropolis.lua :: (40-60)% increased Mana Regeneration Rate
+- ModScalability.lua :: #% Maximum total Mana Recovery per second from Leech
+- ModScalability.lua :: #% Monster Mana Leech Resistance
+- ModScalability.lua :: #% additional Physical Damage Reduction during Effect of any Life or Mana Flask
+- ModScalability.lua :: #% chance to Recover 10% of Mana when you use a Skill
+- ModScalability.lua :: #% chance to Recover 10% of Mana when you use a Skill while affected by Clarity
+- ModScalability.lua :: #% chance to gain a Power Charge when you use a Mana Flask
+- ModScalability.lua :: #% increased Attack and Cast Speed during Effect of any Mana Flask
+- ModScalability.lua :: #% increased Effect of Curses on you during Effect of any Mana Flask
+- ModScalability.lua :: #% increased Flask Charges used from Mana Flasks
+- ModScalability.lua :: #% increased Flask Mana Recovery rate
+- ModScalability.lua :: #% increased Life and Mana Recovery from Flasks
+- ModScalability.lua :: #% increased Mana Recovery Rate during Effect of any Mana Flask
+- ModScalability.lua :: #% increased Mana Recovery Rate if you haven't Killed Recently
+- ModScalability.lua :: #% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius
+- ModScalability.lua :: #% increased Mana Recovery Rate per 10 Intelligence on Unallocated Passives in Radius
+- ModScalability.lua :: #% increased Mana Recovery Rate while affected by Clarity
+- ModScalability.lua :: #% increased Mana Recovery from Flasks
+- ModScalability.lua :: #% increased Mana Recovery rate
+- ModScalability.lua :: #% increased Mana Regeneration Rate
+- ModScalability.lua :: #% increased Mana Regeneration Rate during any Flask Effect
+- ModScalability.lua :: #% increased Mana Regeneration Rate if you have Frozen an Enemy Recently
+- ModScalability.lua :: #% increased Mana Regeneration Rate if you have Shocked an Enemy Recently
+- ModScalability.lua :: #% increased Mana Regeneration Rate if you've Hit a Cursed Enemy Recently
+- ModScalability.lua :: #% increased Mana Regeneration Rate if you've cast a Spell Recently
+- ModScalability.lua :: #% increased Mana Regeneration Rate per 1% Chance to Block Spell Damage
+- ModScalability.lua :: #% increased Mana Regeneration Rate per Power Charge
+- ModScalability.lua :: #% increased Mana Regeneration Rate per Raised Spectre
+- ModScalability.lua :: #% increased Mana Regeneration Rate while Phasing
+- ModScalability.lua :: #% increased Mana Regeneration Rate while Shocked
+- ModScalability.lua :: #% increased Mana Regeneration Rate while moving
+- ModScalability.lua :: #% increased Mana Regeneration Rate while stationary
+- ModScalability.lua :: #% increased Mana Regeneration if you've used a Movement Skill Recently
+- ModScalability.lua :: #% increased Maximum Recovery per Mana Leech
+- ModScalability.lua :: #% increased Maximum total Mana Recovery per second from Leech
+- ModScalability.lua :: #% increased total Recovery per second from Mana Leech
+- ModScalability.lua :: #% increased total Recovery per second from Mana Leech for each Corrupted Item Equipped
+- ModScalability.lua :: #% of Attack Damage Leeched as Mana
+- ModScalability.lua :: #% of Attack Damage Leeched as Mana against Poisoned Enemies
+- ModScalability.lua :: #% of Attack Damage Leeched as Mana per Power Charge
+- ModScalability.lua :: #% of Chaos Damage Leeched as Mana
+- ModScalability.lua :: #% of Cold Damage Leeched as Mana
+- ModScalability.lua :: #% of Damage Leeched as Mana
+- ModScalability.lua :: #% of Damage Leeched as Mana against Frozen Enemies
+- ModScalability.lua :: #% of Damage against Shocked Enemies Leeched as Mana
+- ModScalability.lua :: #% of Damage taken Recouped as Mana
+- ModScalability.lua :: #% of Damage taken Recouped as Mana if you've Warcried Recently
+- ModScalability.lua :: #% of Damage taken while affected by Clarity Recouped as Mana
+- ModScalability.lua :: #% of Elemental Damage Leeched as Mana
+- ModScalability.lua :: #% of Fire Damage Leeched as Mana
+- ModScalability.lua :: #% of Lightning Damage Leeched as Mana
+- ModScalability.lua :: #% of Lightning Damage Leeched as Mana during Effect
+- ModScalability.lua :: #% of Lightning Damage is Leeched as Mana while affected by Wrath
+- ModScalability.lua :: #% of Physical Attack Damage Leeched as Mana
+- ModScalability.lua :: #% of Physical Attack Damage Leeched as Mana during Effect
+- ModScalability.lua :: #% of Physical Attack Damage Leeched as Mana per Blue Socket
+- ModScalability.lua :: #% of Physical Attack Damage Leeched as Mana per Power Charge
+- ModScalability.lua :: #% of Physical Damage Dealt with Bows Leeched as Mana
+- ModScalability.lua :: #% of Physical Damage Dealt with Claws Leeched as Mana
+- ModScalability.lua :: #% of Physical Damage Leeched as Mana
+- ModScalability.lua :: #% of Spell Damage Leeched as Mana
+- ModScalability.lua :: #% reduced Attack and Cast Speed during Effect of any Mana Flask
+- ModScalability.lua :: #% reduced Effect of Curses on you during Effect of any Mana Flask
+- ModScalability.lua :: #% reduced Flask Charges used from Mana Flasks
+- ModScalability.lua :: #% reduced Flask Mana Recovery rate
+- ModScalability.lua :: #% reduced Life and Mana Recovery from Flasks
+- ModScalability.lua :: #% reduced Mana Recovery Rate during Effect of any Mana Flask
+- ModScalability.lua :: #% reduced Mana Recovery Rate if you haven't Killed Recently
+- ModScalability.lua :: #% reduced Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius
+- ModScalability.lua :: #% reduced Mana Recovery Rate per 10 Intelligence on Unallocated Passives in Radius
+- ModScalability.lua :: #% reduced Mana Recovery Rate while affected by Clarity
+- ModScalability.lua :: #% reduced Mana Recovery from Flasks
+- ModScalability.lua :: #% reduced Mana Recovery rate
+- ModScalability.lua :: #% reduced Mana Regeneration Rate
+- ModScalability.lua :: #% reduced Mana Regeneration Rate during any Flask Effect
+- ModScalability.lua :: #% reduced Mana Regeneration Rate if you have Frozen an Enemy Recently
+- ModScalability.lua :: #% reduced Mana Regeneration Rate if you have Shocked an Enemy Recently
+- ModScalability.lua :: #% reduced Mana Regeneration Rate if you've Hit a Cursed Enemy Recently
+- ModScalability.lua :: #% reduced Mana Regeneration Rate if you've cast a Spell Recently
+- ModScalability.lua :: #% reduced Mana Regeneration Rate per 1% Chance to Block Spell Damage
+- ModScalability.lua :: #% reduced Mana Regeneration Rate per Power Charge
+- ModScalability.lua :: #% reduced Mana Regeneration Rate per Raised Spectre
+- ModScalability.lua :: #% reduced Mana Regeneration Rate while Phasing
+- ModScalability.lua :: #% reduced Mana Regeneration Rate while Shocked
+- ModScalability.lua :: #% reduced Mana Regeneration Rate while moving
+- ModScalability.lua :: #% reduced Mana Regeneration Rate while stationary
+- ModScalability.lua :: #% reduced Mana Regeneration if you've used a Movement Skill Recently
+- ModScalability.lua :: #% reduced Maximum Recovery per Mana Leech
+- ModScalability.lua :: #% reduced Maximum total Mana Recovery per second from Leech
+- ModScalability.lua :: #% reduced total Recovery per second from Mana Leech
+- ModScalability.lua :: #% reduced total Recovery per second from Mana Leech for each Corrupted Item Equipped
+- ModScalability.lua :: Added Small Passive Skills also grant: #% increased Mana Regeneration Rate
+- ModScalability.lua :: Allies within 5 metres gain #% increased Mana Regeneration Rate
+- ModScalability.lua :: Arcane Surge also grants #% of Damage taken Recouped as Mana to you
+- ModScalability.lua :: Can't use Mana Flasks
+- ModScalability.lua :: Consecrated Ground you create grants #% increased Mana Regeneration\nRate to you and Allies
+- ModScalability.lua :: Every 3 seconds, Consume a Corpse within 5 metres to Recover #% of Mana
+- ModScalability.lua :: Gain # Life and Mana per Enemy Hit with Attacks
+- ModScalability.lua :: Gain # Mana on Kill per Level
+- ModScalability.lua :: Gain # Mana per Enemy Hit with Attacks
+- ModScalability.lua :: Gain # Mana per Enemy Hit with Attacks if you've used a Mana Flask in the past 10 seconds
+- ModScalability.lua :: Gain # Mana per Enemy Hit with Off Hand Claw Attacks
+- ModScalability.lua :: Gain # Mana per Enemy Hit with Spells
+- ModScalability.lua :: Gain # Mana per Enemy Killed
+- ModScalability.lua :: Grants # Life and Mana per Enemy Hit
+- ModScalability.lua :: Grants # Mana per Enemy Hit
+- ModScalability.lua :: Increases and Reductions to Mana Regeneration Rate also apply to Energy Shield Recharge Rate
+- ModScalability.lua :: Increases and Reductions to Mana Regeneration Rate also apply to Energy\nShield Recharge Rate at #% of their value
+- ModScalability.lua :: Killing Blows Consume corpses to Recover # Life and # Mana
+- ModScalability.lua :: Killing Blows Consume corpses to Recover # Mana
+- ModScalability.lua :: Killing Blows Consume corpses to Recover #% of Mana
+- ModScalability.lua :: Left ring slot: #% increased Mana Regeneration Rate
+- ModScalability.lua :: Life and Mana Leech are instant during effect
+- ModScalability.lua :: Life and Mana Leech from Critical Strikes are instant
+- ModScalability.lua :: Life and Mana Recovery from Flasks are instant
+- ModScalability.lua :: Lose # Life and Mana per Enemy Hit with Attacks
+- ModScalability.lua :: Lose # Mana per Enemy Hit with Attacks
+- ModScalability.lua :: Lose # Mana per Enemy Hit with Off Hand Claw Attacks
+- ModScalability.lua :: Lose # Mana per Enemy Hit with Spells
+- ModScalability.lua :: Lose # Mana per Enemy Killed
+- ModScalability.lua :: Lose #% of Mana on Kill
+- ModScalability.lua :: Lose #% of Mana on Kill while you have a Tincture active
+- ModScalability.lua :: Mana Flask Effects are not removed when Unreserved Mana is Filled\nMana Flask Effects do not Queue
+- ModScalability.lua :: Mana Flasks gain # Charge every 3 seconds
+- ModScalability.lua :: Mana Flasks gain # Charges every 3 seconds
+- ModScalability.lua :: Mana Flasks used while on Low Mana apply Recovery Instantly
+- ModScalability.lua :: Mana Leech from Hits with this Weapon is Instant
+- ModScalability.lua :: Mana Recovery from Regeneration is not applied
+- ModScalability.lua :: Mana Recovery occurs instantly at the end of Effect
+- ModScalability.lua :: Monsters remove #% of Mana on hit
+- ModScalability.lua :: Non-instant Mana Recovery from Flasks is also Recovered as Life
+- ModScalability.lua :: Player's Life and Mana Recovery from Flasks are instant
+- ModScalability.lua :: Players have #% less Mana Recovery Rate per 25% Alert Level
+- ModScalability.lua :: Players have #% more Mana Recovery Rate per 25% Alert Level
+- ModScalability.lua :: Players have no Life or Mana Regeneration
+- ModScalability.lua :: Recover #% of Life and Mana when you use a Warcry
+- ModScalability.lua :: Recover #% of Life when you use a Mana Flask
+- ModScalability.lua :: Recover #% of Mana and Energy Shield when you Focus
+- ModScalability.lua :: Recover #% of Mana on Kill
+- ModScalability.lua :: Recover #% of Mana on Kill for each different type of Mastery you have Allocated
+- ModScalability.lua :: Recover #% of Mana on Kill while you have a Tincture active
+- ModScalability.lua :: Recover #% of Mana over 1 second when you use a Guard Skill
+- ModScalability.lua :: Recover #% of Mana when a Brand expires while Attached
+- ModScalability.lua :: Recover #% of Mana when you Curse a Non-Cursed Enemy
+- ModScalability.lua :: Recover #% of Mana when you Freeze an Enemy
+- ModScalability.lua :: Recover #% of Mana when you Kill a Cursed Enemy
+- ModScalability.lua :: Recover #% of Mana when you Kill an Enemy during Effect
+- ModScalability.lua :: Recover #% of Mana when you Shock an Enemy
+- ModScalability.lua :: Recover #% of Mana when you activate a Tincture
+- ModScalability.lua :: Recover #% of Skill Mana Cost per unspent Chain when Projectiles end, up to 50%
+- ModScalability.lua :: Regenerate 1 Rage per second for every # Mana Recovery per second from Regeneration
+- ModScalability.lua :: Remove #% of Mana on hit
+- ModScalability.lua :: Remove a Curse when you use a Mana Flask
+- ModScalability.lua :: Remove a random Elemental Ailment when you use a Mana Flask
+- ModScalability.lua :: Removes # of your Life and Mana per Enemy Hit
+- ModScalability.lua :: Removes # of your Mana per Enemy Hit
+- ModScalability.lua :: While your Passive Skill Tree connects to the Witch's starting location, you gain:\n#% of Mana Regenerated per second
+- ModScalability.lua :: With at least 40 Intelligence in Radius, #% of Damage taken Recouped as Mana if you've Warcried Recently
+- ModScalability.lua :: You and Allies within 7.5 metres have 30% increased Mana Regeneration Rate
+- ModScalability.lua :: You and Allies within 7.5 metres have 30% reduced Mana Regeneration Rate
+- ModScalability.lua :: You have Arcane Surge during Effect of any Mana Flask
+- ModScalability.lua :: You have no Mana Regeneration
+- ModScourge.lua :: (0.2-0.3)% of Physical Attack Damage Leeched as Mana
+- ModScourge.lua :: (0.31-0.4)% of Physical Attack Damage Leeched as Mana
+- ModScourge.lua :: (0.41-0.5)% of Physical Attack Damage Leeched as Mana
+- ModScourge.lua :: (10-12)% reduced Mana Recovery rate
+- ModScourge.lua :: (12-14)% increased Flask Mana Recovery rate
+- ModScourge.lua :: (14-16)% reduced Mana Recovery rate
+- ModScourge.lua :: (15-17)% increased Flask Mana Recovery rate
+- ModScourge.lua :: (16-20)% reduced Mana Regeneration Rate
+- ModScourge.lua :: (18-20)% increased Flask Mana Recovery rate
+- ModScourge.lua :: (18-20)% increased Mana Regeneration Rate
+- ModScourge.lua :: (21-25)% reduced Mana Regeneration Rate
+- ModScourge.lua :: (23-25)% increased Mana Regeneration Rate
+- ModScourge.lua :: (24-28)% reduced Mana Recovery from Flasks
+- ModScourge.lua :: (26-30)% reduced Mana Regeneration Rate
+- ModScourge.lua :: (28-30)% increased Mana Regeneration Rate
+- ModScourge.lua :: (30-34)% reduced Mana Recovery from Flasks
+- ModScourge.lua :: (31-35)% reduced Mana Regeneration Rate
+- ModScourge.lua :: (33-35)% increased Mana Regeneration Rate
+- ModScourge.lua :: (36-40)% reduced Mana Regeneration Rate
+- ModScourge.lua :: (38-40)% increased Mana Regeneration Rate
+- ModScourge.lua :: (43-45)% increased Mana Regeneration Rate
+- ModScourge.lua :: (46-50)% reduced Mana Regeneration Rate
+- ModScourge.lua :: (5-6)% increased Mana Recovery rate
+- ModScourge.lua :: (7-8)% increased Mana Recovery rate
+- ModScourge.lua :: (9-10)% increased Mana Recovery rate
+- ModScourge.lua :: Gain 2 Mana per Enemy Hit with Attacks
+- ModScourge.lua :: Gain 3 Mana per Enemy Hit with Attacks
+- ModScourge.lua :: Gain 4 Mana per Enemy Hit with Attacks
+- ModScourge.lua :: Gain 5 Mana per Enemy Hit with Attacks
+- ModScourge.lua :: Lose 3% of Mana on Kill
+- ModScourge.lua :: Mana Flasks gain 1 Charge every 3 seconds
+- ModScourge.lua :: Recover 3% of Mana on Kill
+- ModScourge.lua :: Recover 4% of Mana on Kill
+- ModScourge.lua :: You have no Mana Regeneration
+- ModSynthesis.lua :: (10-15)% increased Mana Recovery rate
+- ModSynthesis.lua :: (10-15)% increased total Recovery per second from Mana Leech
+- ModSynthesis.lua :: (16-18)% increased Mana Regeneration Rate
+- ModSynthesis.lua :: (19-21)% increased Mana Regeneration Rate
+- ModSynthesis.lua :: (22-24)% increased Mana Regeneration Rate
+- ModSynthesis.lua :: (25-27)% increased Mana Regeneration Rate
+- ModSynthesis.lua :: (28-30)% increased Mana Regeneration Rate
+- ModSynthesis.lua :: (5-7)% increased Mana Regeneration Rate
+- ModSynthesis.lua :: 0.1% of Physical Attack Damage Leeched as Mana
+- ModSynthesis.lua :: 0.2% of Physical Attack Damage Leeched as Mana
+- ModSynthesis.lua :: 0.3% of Physical Attack Damage Leeched as Mana
+- ModSynthesis.lua :: 0.4% of Attack Damage Leeched as Mana
+- ModSynthesis.lua :: 0.5% of Physical Attack Damage Leeched as Mana
+- ModSynthesis.lua :: 1% of Physical Attack Damage Leeched as Mana
+- ModSynthesis.lua :: 10% increased Maximum total Mana Recovery per second from Leech
+- ModSynthesis.lua :: Gain 1 Mana per Enemy Hit with Attacks
+- ModSynthesis.lua :: Gain 2 Mana per Enemy Hit with Attacks
+- ModSynthesis.lua :: Gain 3 Mana per Enemy Hit with Attacks
+- ModSynthesis.lua :: Gain 3 Mana per Enemy Killed
+- ModSynthesis.lua :: Gain 4 Mana per Enemy Hit with Attacks
+- ModSynthesis.lua :: Gain 4 Mana per Enemy Killed
+- ModSynthesis.lua :: Gain 5 Mana per Enemy Killed
+- ModSynthesis.lua :: Recover (1-2)% of Mana on Kill
+- ModTincture.lua :: Gain (2-3) Mana per Enemy Killed with Melee Weapons
+- ModTincture.lua :: Gain (4-5) Mana per Enemy Killed with Melee Weapons
+- ModTincture.lua :: Gain (6-8) Mana per Enemy Killed with Melee Weapons
+- ModTincture.lua :: Gain (9-11) Mana per Enemy Killed with Melee Weapons
+- ModTincture.lua :: Gain 1 Mana per Enemy Hit with Melee Weapons
+- ModTincture.lua :: Gain 2 Mana per Enemy Hit with Melee Weapons
+- ModTincture.lua :: Gain 3 Mana per Enemy Hit with Melee Weapons
+- ModVeiled.lua :: (18-20)% increased Mana Regeneration Rate
+- ModVeiled.lua :: (36-40)% increased Mana Regeneration Rate
+- ModVeiled.lua :: (4-5)% of Damage taken Recouped as Mana
+- ModVeiled.lua :: (7-8)% of Damage taken Recouped as Mana
+- ModVeiled.lua :: Recover (37-40)% of Mana and Energy Shield when you Focus
+### 기타(판테온/정수/그래프트/타투) (14)
+- Crucible.lua :: 0.5% of Attack Damage Leeched as Mana
+- Crucible.lua :: 0.8% of Attack Damage Leeched as Mana
+- Crucible.lua :: 1% of Attack Damage Leeched as Mana
+- Crucible.lua :: 1.6% of Attack Damage Leeched as Mana
+- Crucible.lua :: 12% increased Mana Recovery rate
+- Crucible.lua :: 16% increased Mana Recovery rate
+- Crucible.lua :: 25% reduced Mana Regeneration Rate
+- Crucible.lua :: Grants 6 Mana per Enemy Hit
+- Crucible.lua :: Grants 8 Mana per Enemy Hit
+- Crucible.lua :: Removes 2 of your Mana per Enemy Hit
+- TattooPassives.lua :: 25% reduced Mana Recovery from Flasks
+- TattooPassives.lua :: 8% increased Mana Regeneration Rate
+- TattooPassives.lua :: Consecrated Ground you create grants 30% increased Mana Regeneration
+- TattooPassives.lua :: Non-instant Mana Recovery from Flasks is also Recovered as Life
+
+## RESERVE (414)
+### 트리/노드 (34)
+- tree.lua :: +1 Armour per 10 Unreserved Maximum Mana
+- tree.lua :: +1% to all maximum Elemental Resistances if you have Reserved Life and Mana
+- tree.lua :: 1% increased Area of Effect per 50 Unreserved Maximum Mana, up to 100%
+- tree.lua :: 10% increased Mana Reservation Efficiency of Curse Aura Skills
+- tree.lua :: 10% increased Mana Reservation Efficiency of Herald Skills
+- tree.lua :: 10% increased Mana Reservation Efficiency of Skills that throw Mines
+- tree.lua :: 10% increased Mana Reservation Efficiency of Stance Skills
+- tree.lua :: 12% increased Mana Reservation Efficiency of Skills
+- tree.lua :: 15% increased Mana Reservation Efficiency of Curse Aura Skills
+- tree.lua :: 16% increased Mana Reservation Efficiency of Skills
+- tree.lua :: 20% increased Mana Reservation Efficiency of Curse Aura Skills
+- tree.lua :: 20% increased Mana Reservation Efficiency of Herald Skills
+- tree.lua :: 25% increased Mana Reservation Efficiency of Skills Supported by Spellslinger
+- tree.lua :: 30% increased Mana Reservation Efficiency of Skills that throw Mines
+- tree.lua :: 50% increased Mana Reservation Efficiency of Stance Skills
+- tree.lua :: 6% increased Mana Reservation Efficiency of Skills
+- tree.lua :: 66% increased Mana Reservation Efficiency of Herald Skills
+- tree.lua :: 8% increased Mana Reservation Efficiency of Skills
+- tree.lua :: Anger has 50% increased Mana Reservation Efficiency
+- tree.lua :: Curse Mana Reservation Efficiency
+- tree.lua :: Determination has 50% increased Mana Reservation Efficiency
+- tree.lua :: Discipline has 80% increased Mana Reservation Efficiency
+- tree.lua :: Grace has 50% increased Mana Reservation Efficiency
+- tree.lua :: Grants Armour equal to 25% of your Reserved Mana to you and Allies within 6 metres
+- tree.lua :: Haste has 50% increased Mana Reservation Efficiency
+- tree.lua :: Hatred has 50% increased Mana Reservation Efficiency
+- tree.lua :: Malevolence has 50% increased Mana Reservation Efficiency
+- tree.lua :: Pride has 50% increased Mana Reservation Efficiency
+- tree.lua :: Purity of Fire has 80% increased Mana Reservation Efficiency
+- tree.lua :: Purity of Ice has 80% increased Mana Reservation Efficiency
+- tree.lua :: Purity of Lightning has 80% increased Mana Reservation Efficiency
+- tree.lua :: Skills Reserve Life instead of Mana
+- tree.lua :: Wrath has 50% increased Mana Reservation Efficiency
+- tree.lua :: Zealotry has 50% increased Mana Reservation Efficiency
+### 고유 (96)
+- Alpha's Howl :: 16% increased Mana Reservation Efficiency of Skills
+- Ashes of the Stars :: (10-20)% increased Reservation Efficiency of Skills
+- Aul's Uprising :: Anger has no Reservation
+- Aul's Uprising :: Clarity has no Reservation
+- Aul's Uprising :: Determination has no Reservation
+- Aul's Uprising :: Discipline has no Reservation
+- Aul's Uprising :: Envy has no Reservation
+- Aul's Uprising :: Grace has no Reservation
+- Aul's Uprising :: Haste has no Reservation
+- Aul's Uprising :: Hatred has no Reservation
+- Aul's Uprising :: Malevolence has no Reservation
+- Aul's Uprising :: Pride has no Reservation
+- Aul's Uprising :: Purity of Elements has no Reservation
+- Aul's Uprising :: Purity of Fire has no Reservation
+- Aul's Uprising :: Purity of Ice has no Reservation
+- Aul's Uprising :: Purity of Lightning has no Reservation
+- Aul's Uprising :: Vitality has no Reservation
+- Aul's Uprising :: Wrath has no Reservation
+- Aul's Uprising :: Zealotry has no Reservation
+- Blood Price :: Enemy Monsters within 3 metres have at least 8% of Life Reserved
+- Bloodseeker :: (15-25)% increased Life Reservation Efficiency of Skills
+- Bloodseeker :: (5-10)% increased Maximum Recovery per Life Leech for each 5% of Life Reserved
+- Bubonic Trail :: (16-24)% increased Reservation Efficiency of Skills while affected by a Unique Abyss Jewel
+- Circle of Ambition :: 10% increased Mana Reservation Efficiency of Herald Skills
+- Circle of Ambition :: Herald of Agony has (30-40)% increased Mana Reservation Efficiency
+- Circle of Ambition :: Herald of Ash has (30-40)% increased Mana Reservation Efficiency
+- Circle of Ambition :: Herald of Ice has (30-40)% increased Mana Reservation Efficiency
+- Circle of Ambition :: Herald of Purity has (30-40)% increased Mana Reservation Efficiency
+- Circle of Ambition :: Herald of Thunder has (30-40)% increased Mana Reservation Efficiency
+- Circle of Anguish :: Herald of Ash has (30-40)% increased Mana Reservation Efficiency
+- Circle of Anguish :: Herald of Ash has (60-80)% reduced Mana Reservation Efficiency
+- Circle of Fear :: Herald of Ice has (30-40)% increased Mana Reservation Efficiency
+- Circle of Fear :: Herald of Ice has (60-80)% reduced Mana Reservation Efficiency
+- Circle of Guilt :: Herald of Purity has (30-40)% increased Mana Reservation Efficiency
+- Circle of Guilt :: Herald of Purity has (60-80)% reduced Mana Reservation Efficiency
+- Circle of Nostalgia :: Herald of Agony has (30-40)% increased Mana Reservation Efficiency
+- Circle of Nostalgia :: Herald of Agony has (60-80)% reduced Mana Reservation Efficiency
+- Circle of Regret :: Herald of Thunder has (30-40)% increased Mana Reservation Efficiency
+- Circle of Regret :: Herald of Thunder has (60-80)% reduced Mana Reservation Efficiency
+- Clear Mind :: (40-60)% increased Spell Damage while no Mana is Reserved
+- Conqueror's Efficiency :: 4% increased Mana Reservation Efficiency of Skills
+- Defiance of Destiny :: Gain (10-20)% of Missing Unreserved Life before being Hit by an Enemy
+- Defiance of Destiny :: Gain (25-35)% of Missing Unreserved Life before being Hit by an Enemy
+- Dissolution of the Flesh :: Life that would be lost by taking Damage is instead Reserved
+- Essence Worm :: 80% reduced Reservation Efficiency of Skills
+- Essence Worm :: Socketed Gems have no Reservation
+- Farrul's Fur :: Aspect of the Cat has no Reservation
+- Heretic's Veil :: Socketed Curse Gems have 30% increased Reservation Efficiency
+- Hyrri's Truth :: Precision has 100% increased Mana Reservation Efficiency
+- Ichimonji :: 10% increased Mana Reservation Efficiency of Skills
+- Impresence :: Conductivity has no Reservation if Cast as an Aura
+- Impresence :: Despair has no Reservation if Cast as an Aura
+- Impresence :: Flammability has no Reservation if Cast as an Aura
+- Impresence :: Frostbite has no Reservation if Cast as an Aura
+- Impresence :: Vulnerability has no Reservation if Cast as an Aura
+- Malachai's Awakening :: Adds (42-54) to (78-88) Cold Damage to Spells while no Life is Reserved
+- Malachai's Awakening :: Adds (5-14) to (160-173) Lightning Damage to Spells while no Life is Reserved
+- Malachai's Awakening :: Adds (54-64) to (96-107) Fire Damage to Spells while no Life is Reserved
+- Mask of the Tribunal :: 2% increased Mana Reservation Efficiency of Skills per 250 total Attributes
+- Mask of the Tribunal :: 3% increased Mana Reservation Efficiency of Skills per 250 total Attributes
+- Memory Vault :: 1% increased Armour per 50 Reserved Mana
+- Memory Vault :: 20% reduced Reservation Efficiency of Skills
+- Offering to the Serpent :: Life Leech effects are not removed when Unreserved Life is Filled
+- Prism Guardian :: Socketed Gems Cost and Reserve Life instead of Mana
+- Prism Guardian :: Socketed Gems have 30% increased Reservation Efficiency
+- Replica Alpha's Howl :: 16% increased Mana Reservation Efficiency of Skills
+- Replica Farrul's Fur :: Aspect of the Cat has no Reservation
+- Replica Hyrri's Truth :: Hatred has 100% increased Mana Reservation Efficiency
+- Replica Perfect Form :: Flesh and Stone has no Reservation
+- Rotblood Promise :: Socketed Curse Gems have 50% increased Reservation Efficiency
+- Rotblood Promise :: Socketed Curse Gems have 80% increased Reservation Efficiency
+- Saqawal's Nest :: (12-20)% increased Mana Reservation Efficiency of Skills
+- Skyforth :: 12% increased Reservation Efficiency of Skills
+- Solstice Vigil :: Temporal Chains has no Reservation if Cast as an Aura
+- Stasis Prison :: Temporal Rift has no Reservation
+- The Arkhon's Tools :: (10-20)% increased Mana Reservation Efficiency of Skills
+- The Coming Calamity :: Mana Reservation of Herald Skills is always 45%
+- The Covenant :: Socketed Gems Cost and Reserve Life instead of Mana
+- The Covetous Dark :: Life Leech effects are not removed when Unreserved Life is Filled
+- The Devouring Diadem :: Socketed Gems have 25% increased Reservation Efficiency
+- The Devouring Diadem :: Socketed Gems have 40% reduced Reservation Efficiency
+- The Eternal Struggle :: 9% increased Mana Reservation Efficiency of Skills
+- The Perfect Form :: Arctic Armour has no Reservation
+- The Snowblind Grace :: Arctic Armour has no Reservation
+- The Sundered Will :: (20-35)% reduced Reservation Efficiency of Skills
+- The Will of Esh :: (20-35)% reduced Reservation Efficiency of Skills
+- The Will of Tul :: (20-35)% reduced Reservation Efficiency of Skills
+- The Will of Uul-Netol :: (20-35)% reduced Reservation Efficiency of Skills
+- The Will of Xoph :: (20-35)% reduced Reservation Efficiency of Skills
+- Ventor's Gamble :: (-15-15)% reduced Mana Reservation Efficiency of Skills
+- Victario's Influence :: Socketed Gems have 45% increased Reservation Efficiency
+- Vivinsect :: Socketed Gems have 20% reduced Mana Reservation Efficiency
+- Vivinsect :: Socketed Gems have 20% reduced Reservation Efficiency
+- Waxen Soul :: 2% increased Effect of Shrine Buffs on you for each 5% of Life Reserved
+- Waxen Soul :: Curse Aura Skills reserve Life instead of Mana
+- {version:1}(10-15)% increased Reservation Efficiency of Skills :: (5-10)% increased Reservation Efficiency of Skills
+### 옵션(희귀/주얼/클러스터/타락/인챈트/제작) (282)
+- EnchantmentHelmet.lua :: 20% increased Mana Reservation Efficiency of Skills Supported by Spellslinger
+- EnchantmentHelmet.lua :: 30% increased Mana Reservation Efficiency of Skills Supported by Spellslinger
+- EnchantmentHelmet.lua :: Anger has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Anger has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Arctic Armour has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Arctic Armour has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Clarity has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Clarity has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Determination has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Determination has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Discipline has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Discipline has 45% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Flesh and Stone has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Flesh and Stone has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Grace has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Grace has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Haste has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Haste has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Hatred has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Hatred has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Agony has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Agony has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Ash has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Ash has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Ice has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Ice has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Purity has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Purity has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Thunder has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Herald of Thunder has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Malevolence has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Malevolence has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Petrified Blood has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Petrified Blood has 45% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Precision has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Precision has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Pride has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Pride has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Purity of Elements has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Purity of Elements has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Purity of Fire has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Purity of Fire has 45% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Purity of Ice has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Purity of Ice has 45% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Purity of Lightning has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Purity of Lightning has 45% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Summon Skitterbots has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Summon Skitterbots has 45% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Vitality has 50% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Vitality has 75% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Wrath has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Wrath has 30% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Zealotry has 20% increased Mana Reservation Efficiency
+- EnchantmentHelmet.lua :: Zealotry has 30% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Anger has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Determination has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Discipline has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Grace has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Hatred has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Malevolence has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Pride has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Purity of Elements has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Wrath has (20-30)% increased Mana Reservation Efficiency
+- ModCorrupted.lua :: Zealotry has (20-30)% increased Mana Reservation Efficiency
+- ModDelve.lua :: (8-10)% increased Mana Reservation Efficiency of Skills
+- ModDelve.lua :: 10% increased Mana Reservation Efficiency of Skills
+- ModDelve.lua :: DelveHelmetReducedManaReserved1
+- ModEldritch.lua :: 10% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: 11% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: 12% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: 7% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: 8% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: 9% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 13% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 14% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 15% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 16% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 17% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Pinnacle Atlas Boss is in your Presence, 18% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 10% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 11% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 12% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 13% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 14% increased Mana Reservation Efficiency of Skills
+- ModEldritch.lua :: While a Unique Enemy is in your Presence, 15% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (11-14)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (12-14)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (3-4)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (4-6)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (5-6)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (6-10)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (7-10)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (7-8)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (8-10)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: (9-10)% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: 10% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: 20% increased Mana Reservation Efficiency of Curse Aura Skills
+- ModExplicit.lua :: 4% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: 6% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: 8% increased Mana Reservation Efficiency of Skills
+- ModExplicit.lua :: Anger has (40-50)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Anger has (40-60)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Arctic Armour has 100% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Determination has (40-50)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Discipline has (50-60)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Grace has (40-50)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Hatred has (40-50)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Malevolence has (40-50)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Pride has (40-50)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Purity of Fire has (50-60)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Purity of Ice has (50-60)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Purity of Lightning has (50-60)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: ReducedManaReservedUber1
+- ModExplicit.lua :: Wrath has (40-50)% increased Mana Reservation Efficiency
+- ModExplicit.lua :: Zealotry has (40-50)% increased Mana Reservation Efficiency
+- ModFlask.lua :: Effect is not removed when Unreserved Mana is Filled
+- ModFoulborn.lua :: Gain (15-30)% of Missing Unreserved Mana before being Hit by an Enemy
+- ModFoulbornMap.lua :: Gain (15-30)% of Missing Unreserved Mana before being Hit by an Enemy
+- ModItemExclusive.lua :: (-15-15)% reduced Mana Reservation Efficiency of Skills
+- ModItemExclusive.lua :: (10-20)% increased Mana Reservation Efficiency of Skills
+- ModItemExclusive.lua :: (12-20)% increased Mana Reservation Efficiency of Skills
+- ModItemExclusive.lua :: (40-60)% increased Spell Damage while no Mana is Reserved
+- ModItemExclusive.lua :: 1% increased Armour per 100 Reserved Mana
+- ModItemExclusive.lua :: 1% increased Armour per 50 Reserved Mana
+- ModItemExclusive.lua :: 10% increased Mana Reservation Efficiency of Herald Skills
+- ModItemExclusive.lua :: 10% increased Mana Reservation Efficiency of Skills
+- ModItemExclusive.lua :: 16% increased Mana Reservation Efficiency of Skills
+- ModItemExclusive.lua :: 2% increased Mana Reservation Efficiency of Skills per 250 total Attributes
+- ModItemExclusive.lua :: 3% increased Mana Reservation Efficiency of Skills per 250 total Attributes
+- ModItemExclusive.lua :: 4% increased Mana Reservation Efficiency of Skills
+- ModItemExclusive.lua :: CatAspectReservesNoMana
+- ModItemExclusive.lua :: CatAspectReservesNoManaUnique__1___
+- ModItemExclusive.lua :: ChronomanceReservesNoMana
+- ModItemExclusive.lua :: Curse Aura Skills reserve Life instead of Mana
+- ModItemExclusive.lua :: DivergentCatAspectReservesNoManaUnique__1___
+- ModItemExclusive.lua :: DivergentGainArmourEqualToManaReservedUnique__1
+- ModItemExclusive.lua :: GainArmourEqualTo100ManaReserved
+- ModItemExclusive.lua :: GainArmourEqualToManaReserved
+- ModItemExclusive.lua :: GainArmourEqualToManaReservedUnique__1
+- ModItemExclusive.lua :: Hatred has 100% increased Mana Reservation Efficiency
+- ModItemExclusive.lua :: Herald of Agony has (30-40)% increased Mana Reservation Efficiency
+- ModItemExclusive.lua :: Herald of Ash has (30-40)% increased Mana Reservation Efficiency
+- ModItemExclusive.lua :: Herald of Ice has (30-40)% increased Mana Reservation Efficiency
+- ModItemExclusive.lua :: Herald of Purity has (30-40)% increased Mana Reservation Efficiency
+- ModItemExclusive.lua :: Herald of Thunder has (30-40)% increased Mana Reservation Efficiency
+- ModItemExclusive.lua :: Mana Reservation of Herald Skills is always 45%
+- ModItemExclusive.lua :: Precision has 100% increased Mana Reservation Efficiency
+- ModItemExclusive.lua :: Socketed Gems Cost and Reserve Life instead of Mana
+- ModItemExclusive.lua :: SocketedAurasReserveNoMana
+- ModItemExclusive.lua :: SocketedAurasReserveNoManaUnique__1
+- ModItemExclusive.lua :: SpellDamageWithNoManaReserved
+- ModItemExclusive.lua :: SpellDamageWithNoManaReservedUniqueJewel30
+- ModJewel.lua :: (2-3)% increased Mana Reservation Efficiency of Skills
+- ModJewel.lua :: (8-10)% increased Mana Reservation Efficiency of Skills
+- ModJewel.lua :: 10% increased Mana Reservation Efficiency of Skills
+- ModJewel.lua :: DelveHelmetReducedManaReserved1
+- ModJewelAbyss.lua :: (8-10)% increased Mana Reservation Efficiency of Skills
+- ModJewelAbyss.lua :: 10% increased Mana Reservation Efficiency of Skills
+- ModJewelAbyss.lua :: DelveHelmetReducedManaReserved1
+- ModJewelCharm.lua :: (4-7)% increased Mana Reservation Efficiency of Skills
+- ModJewelCharm.lua :: (8-12)% increased Mana Reservation Efficiency of Skills
+- ModJewelCharm.lua :: AnimalCharmReservedManaGrantedAsArmour
+- ModJewelCharm.lua :: AnimalCharmReservedManaGrantedAsArmour1
+- ModJewelCharm.lua :: AnimalCharmReservedManaGrantedAsArmour2
+- ModJewelCharm.lua :: Grants Armour equal to (3-4)% of your Reserved Mana to you and Allies within 6 metres
+- ModJewelCharm.lua :: Grants Armour equal to (5-6)% of your Reserved Mana to you and Allies within 6 metres
+- ModMercenary.lua :: 20% increased Mana Reservation Efficiency of Skills Supported by Spellslinger
+- ModMercenary.lua :: Your Skills that throw Mines reserve Life instead of Mana
+- ModNecropolis.lua :: (10-15)% increased Mana Reservation Efficiency of Skills
+- ModScalability.lua :: # Armour per 10 Unreserved Maximum Mana
+- ModScalability.lua :: #% increased Area of Effect per 50 Unreserved Maximum Mana, up to 100%
+- ModScalability.lua :: #% increased Armour per 100 Reserved Mana
+- ModScalability.lua :: #% increased Armour per 50 Reserved Mana
+- ModScalability.lua :: #% increased Mana Reservation Efficiency of Banner Skills
+- ModScalability.lua :: #% increased Mana Reservation Efficiency of Curse Aura Skills
+- ModScalability.lua :: #% increased Mana Reservation Efficiency of Herald Skills
+- ModScalability.lua :: #% increased Mana Reservation Efficiency of Skills
+- ModScalability.lua :: #% increased Mana Reservation Efficiency of Skills Supported by Spellslinger
+- ModScalability.lua :: #% increased Mana Reservation Efficiency of Skills per 250 total Attributes
+- ModScalability.lua :: #% increased Mana Reservation Efficiency of Skills that throw Mines
+- ModScalability.lua :: #% increased Mana Reservation Efficiency of Stance Skills
+- ModScalability.lua :: #% increased Mana Reservation of Skills
+- ModScalability.lua :: #% increased Spell Damage while no Mana is Reserved
+- ModScalability.lua :: #% less Mana Reservation of Skills
+- ModScalability.lua :: #% more Mana Reservation of Skills
+- ModScalability.lua :: #% reduced Mana Reservation Efficiency of Banner Skills
+- ModScalability.lua :: #% reduced Mana Reservation Efficiency of Curse Aura Skills
+- ModScalability.lua :: #% reduced Mana Reservation Efficiency of Herald Skills
+- ModScalability.lua :: #% reduced Mana Reservation Efficiency of Skills
+- ModScalability.lua :: #% reduced Mana Reservation Efficiency of Skills Supported by Spellslinger
+- ModScalability.lua :: #% reduced Mana Reservation Efficiency of Skills per 250 total Attributes
+- ModScalability.lua :: #% reduced Mana Reservation Efficiency of Skills that throw Mines
+- ModScalability.lua :: #% reduced Mana Reservation Efficiency of Stance Skills
+- ModScalability.lua :: #% reduced Mana Reservation of Skills
+- ModScalability.lua :: #% reduced Spell Damage while no Mana is Reserved
+- ModScalability.lua :: #% to all maximum Elemental Resistances if you have Reserved Life and Mana
+- ModScalability.lua :: Anger has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Anger has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Arctic Armour has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Arctic Armour has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Blood and Sand has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Blood and Sand has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Clarity has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Clarity has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Curse Aura Skills reserve Life instead of Mana
+- ModScalability.lua :: Defiance Banner has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Defiance Banner has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Determination has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Determination has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Discipline has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Discipline has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Dread Banner has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Dread Banner has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Effect is not removed when Unreserved Mana is Filled\nEffect does not Queue
+- ModScalability.lua :: Flesh and Stone has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Flesh and Stone has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Gain #% of Missing Unreserved Mana before being Hit by an Enemy
+- ModScalability.lua :: Grace has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Grace has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Grants Armour equal to #% of your Reserved Mana to you and Allies within 6 metres
+- ModScalability.lua :: Grants maximum Energy Shield equal to #% of your Reserved Mana to\nyou and Allies within 6 metres
+- ModScalability.lua :: Haste has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Haste has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Hatred has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Hatred has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Agony has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Agony has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Ash has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Ash has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Ice has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Ice has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Purity has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Purity has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Thunder has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Herald of Thunder has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Malevolence has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Malevolence has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Mana Reservation of Herald Skills is always 45%
+- ModScalability.lua :: Petrified Blood has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Petrified Blood has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Precision has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Precision has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Precision has 100% increased Mana Reservation Efficiency
+- ModScalability.lua :: Pride has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Pride has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Purity of Elements has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Purity of Elements has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Purity of Fire has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Purity of Fire has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Purity of Ice has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Purity of Ice has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Purity of Lightning has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Purity of Lightning has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Skills Reserve Life instead of Mana
+- ModScalability.lua :: Skills Supported by Spellslinger have #% increased Mana Reservation
+- ModScalability.lua :: Skills Supported by Spellslinger have #% reduced Mana Reservation
+- ModScalability.lua :: Socketed Gems Cost and Reserve Life instead of Mana
+- ModScalability.lua :: Summon Skitterbots has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Summon Skitterbots has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Vitality has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Vitality has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: War Banner has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: War Banner has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Wrath has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Wrath has #% reduced Mana Reservation Efficiency
+- ModScalability.lua :: Your Skills that throw Mines reserve Life instead of Mana
+- ModScalability.lua :: Zealotry has #% increased Mana Reservation Efficiency
+- ModScalability.lua :: Zealotry has #% reduced Mana Reservation Efficiency
+- ModScourge.lua :: (10-12)% increased Mana Reservation Efficiency of Skills
+- ModScourge.lua :: (18-24)% reduced Mana Reservation Efficiency of Skills
+- ModScourge.lua :: (6-8)% increased Mana Reservation Efficiency of Skills
+- ModSynthesis.lua :: (6-10)% increased Mana Reservation Efficiency of Skills
+- ModSynthesis.lua :: Determination has 20% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Discipline has 20% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Grace has 20% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Purity of Fire has (60-80)% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Purity of Fire has 20% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Purity of Ice has (60-80)% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Purity of Ice has 20% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Purity of Lightning has (60-80)% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Purity of Lightning has 20% increased Mana Reservation Efficiency
+- ModSynthesis.lua :: Vitality has 20% increased Mana Reservation Efficiency
+### 기타(판테온/정수/그래프트/타투) (2)
+- TattooPassives.lua :: 40% more Mana Reservation of Aura Skills
+- TattooPassives.lua :: Skills Reserve Life instead of Mana
