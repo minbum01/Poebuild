@@ -16,8 +16,10 @@ cur = {}  # index -> gem
 best_ops = []
 best = evaluate(BASE, [{"name": "BASE", "ops": []}])[0]
 log = []
+import os
+LOCK = {int(x) for x in os.environ.get("LOCK_GEMS", "").split(",") if x}
 for it in range(2):
-    for idx in range(2, 7):
+    for idx in [i for i in range(2, 7) if i not in LOCK]:
         cs = [{"name": f"slot{idx}={g}", "ops": best_ops_f + [{"op": "gem", "group": "Main", "index": idx, "name": g}]}
               for g in pool if g not in cur.values() for best_ops_f in [[o for o in best_ops if not (o["op"] == "gem" and o["index"] == idx)]]]
         res = par(cs)

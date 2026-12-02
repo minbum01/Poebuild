@@ -88,3 +88,7 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - 대형 클러스터(주얼홈 2) 실제 장착 + 홈에 Forbidden Flame/Flesh. 유형: 번개/완드/방패, notable 선별 후 상위 조합.
 - 최선: 방패 대형 클러스터 ["Prodigious Defence","Strike Leader","Riot Queller"] + 금단 Bastion of Hope → DPS 814,028 / EHP 198,744 / 점수 11.209 (점검 통과, 부여 노드 확인: Bastion of Hope, Aspect of Stone 1개).
 - DPS 우선이면: 번개 클러스터 [Scintillating Idea, Overshock, Storm Drinker] + Augury of Penitence → DPS 1,052,088 / EHP 131,877.
+
+## 사용자 지정 고정 보조: Greater Fork + Returning Projectiles (2026-12-02)
+- 주 링크 2·3번 칸 고정(LOCK_GEMS=2,3). [PoB 한계] PoB 는 추가 타격/폭발 겹침을 계산 못 함 → PoB DPS 는 실제보다 낮음.
+- mom_cl1 에 적용 시 PoB DPS: PSotA 403,338 / KBoC 273,303 (EHP 198,744 동일).
