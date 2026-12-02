@@ -1,0 +1,92 @@
+{
+ "honest": {
+  "i": 1,
+  "m": {
+   "Charges": 12,
+   "Crit": 24.19,
+   "DPS": 1858752.698125,
+   "EHP": 72128.208295687,
+   "EHPmin": 72128.208295687,
+   "Mana": 8888,
+   "ManaUnreserved": 8423,
+   "MoMraw": 72,
+   "Phys": 11047,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 11047
+  },
+  "name": "Auxium, 플라스크 없음",
+  "ok": true
+ },
+ "mageblood": {
+  "i": 1,
+  "m": {
+   "Charges": 12,
+   "Crit": 24.19,
+   "DPS": 1547692.3294507,
+   "EHP": 102827.50876987,
+   "EHPmin": 102827.50876987,
+   "Mana": 8544,
+   "ManaUnreserved": 8079,
+   "MoMraw": 72,
+   "Phys": 11520,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 11520
+  },
+  "name": "MB final",
+  "ok": true
+ },
+ "ops": [
+  {
+   "op": "item",
+   "slot": "Belt",
+   "raw": "Rarity: UNIQUE\nMageblood\nHeavy Belt\nRequires Level 44\nImplicits: 1\n{tags:attribute}+35 to Strength\n{tags:attribute}+50 to Dexterity\n{tags:resistance}+25% to Fire Resistance\n{tags:resistance}+25% to Cold Resistance\nMagic Utility Flasks cannot be Used\nLeftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you\nMagic Utility Flask Effects cannot be removed"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 1",
+   "raw": "Rarity: NORMAL\nIron Flask"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 2",
+   "raw": "Rarity: NORMAL\nIron Flask"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 3",
+   "raw": "Rarity: NORMAL\nIron Flask"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 4",
+   "raw": "Rarity: NORMAL\nIron Flask"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 5",
+   "raw": "Rarity: NORMAL\nIron Flask"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 1",
+   "raw": "Rarity: MAGIC\nAbecedarian's Topaz Flask\n25% increased effect\n17% increased Attack Speed during Effect"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 2",
+   "raw": "Rarity: MAGIC\nAbecedarian's Granite Flask\n25% increased effect\n60% increased Armour during Effect"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 3",
+   "raw": "Rarity: MAGIC\nAbecedarian's Bismuth Flask\n25% increased effect\n60% increased Evasion Rating during Effect"
+  },
+  {
+   "op": "item",
+   "slot": "Flask 4",
+   "raw": "Rarity: MAGIC\nAbecedarian's Silver Flask\n25% increased effect\n34% chance to Freeze, Shock and Ignite during Effect"
+  }
+ ]
+}
