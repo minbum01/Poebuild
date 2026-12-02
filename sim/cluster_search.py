@@ -5,7 +5,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from opt import evaluate, score
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = sys.argv[1]
-L = json.load(open(ROOT / "research/opt/np_fix1.json"))
+L = json.load(open(sys.argv[2] if len(sys.argv) > 2 else ROOT / "research/opt/np_fix1.json"))
 b0 = evaluate(BASE, [{"name": "b", "ops": []}])[0]["m"]
 VAL = {str(x["id"]): -(x.get("CombinedDPS_path", 0) / b0["DPS"] + x.get("TotalEHP_path", 0) / b0["EHP"]) for x in L if x["alloc"]}
 TR = {"op": "trim", "protect": ["Chaos Inoculation", "Elemental Overload", "Overcharge", "Instability", "Infused", "Divine Flesh"], "values": VAL}

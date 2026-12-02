@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PathOfBuilding>
 	<Build ascendClassName="Hierophant" bandit="None" characterLevelAutoMode="false" className="Templar" level="95" mainSocketGroup="1" pantheonMajorGod="None" pantheonMinorGod="None" targetVersion="3_0" viewMode="CALCS">
-		<PlayerStat stat="AverageDamage" value="99534.379287"/>
-		<PlayerStat stat="AverageBurstDamage" value="99534.379287"/>
-		<PlayerStat stat="Speed" value="6.9915"/>
+		<PlayerStat stat="AverageDamage" value="75975.085944"/>
+		<PlayerStat stat="AverageBurstDamage" value="75975.085944"/>
+		<PlayerStat stat="Speed" value="6.5175"/>
 		<PlayerStat stat="PreEffectiveCritChance" value="22.45"/>
-		<PlayerStat stat="CritChance" value="22.001"/>
+		<PlayerStat stat="CritChance" value="20.8785"/>
 		<PlayerStat stat="CritMultiplier" value="1"/>
-		<PlayerStat stat="HitChance" value="98"/>
-		<PlayerStat stat="TotalDPS" value="695894.61278506"/>
+		<PlayerStat stat="HitChance" value="93"/>
+		<PlayerStat stat="TotalDPS" value="495167.62264002"/>
 		<PlayerStat stat="TotalDot" value="0"/>
-		<PlayerStat stat="WithBleedDPS" value="695894.61278506"/>
-		<PlayerStat stat="IgniteDPS" value="504.23091912128"/>
-		<PlayerStat stat="WithIgniteDPS" value="696398.84370418"/>
-		<PlayerStat stat="WithPoisonDPS" value="695894.61278506"/>
-		<PlayerStat stat="TotalDotDPS" value="504.23091912128"/>
-		<PlayerStat stat="MirageDPS" value="509681.17606284"/>
-		<PlayerStat stat="CullingDPS" value="134008.89108522"/>
+		<PlayerStat stat="WithBleedDPS" value="495167.62264002"/>
+		<PlayerStat stat="IgniteDPS" value="352.42262884597"/>
+		<PlayerStat stat="WithIgniteDPS" value="495520.04526887"/>
+		<PlayerStat stat="WithPoisonDPS" value="495167.62264002"/>
+		<PlayerStat stat="TotalDotDPS" value="352.42262884597"/>
+		<PlayerStat stat="MirageDPS" value="362676.02449379"/>
+		<PlayerStat stat="CullingDPS" value="95355.118862518"/>
 		<PlayerStat stat="ReservationDPS" value="0"/>
-		<PlayerStat stat="CombinedDPS" value="1340088.9108522"/>
+		<PlayerStat stat="CombinedDPS" value="953551.18862518"/>
 		<PlayerStat stat="ManaCost" value="30"/>
 		<PlayerStat stat="ManaPercentCost" value="0"/>
 		<PlayerStat stat="ManaPerSecondCost" value="0"/>
@@ -28,39 +28,39 @@
 		<PlayerStat stat="LifePerSecondCost" value="0"/>
 		<PlayerStat stat="LifePercentPerSecondCost" value="0"/>
 		<PlayerStat stat="ESCost" value="0"/>
-		<PlayerStat stat="ESPerSecondCost" value="209.745"/>
+		<PlayerStat stat="ESPerSecondCost" value="195.525"/>
 		<PlayerStat stat="ESPercentPerSecondCost" value="0"/>
 		<PlayerStat stat="RageCost" value="0"/>
 		<PlayerStat stat="SoulCost" value="0"/>
-		<PlayerStat stat="Str" value="108"/>
-		<PlayerStat stat="ReqStr" value="111"/>
+		<PlayerStat stat="Str" value="98"/>
+		<PlayerStat stat="ReqStr" value="79"/>
 		<PlayerStat stat="Dex" value="99"/>
 		<PlayerStat stat="ReqDex" value="119"/>
-		<PlayerStat stat="Int" value="560"/>
+		<PlayerStat stat="Int" value="549"/>
 		<PlayerStat stat="ReqInt" value="245"/>
 		<PlayerStat stat="Devotion" value="0"/>
-		<PlayerStat stat="TotalEHP" value="158956.42477768"/>
-		<PlayerStat stat="PhysicalMaximumHitTaken" value="11576"/>
-		<PlayerStat stat="LightningMaximumHitTaken" value="133307"/>
-		<PlayerStat stat="FireMaximumHitTaken" value="133307"/>
-		<PlayerStat stat="ColdMaximumHitTaken" value="133307"/>
+		<PlayerStat stat="TotalEHP" value="165986.45369799"/>
+		<PlayerStat stat="PhysicalMaximumHitTaken" value="11418"/>
+		<PlayerStat stat="LightningMaximumHitTaken" value="131344"/>
+		<PlayerStat stat="FireMaximumHitTaken" value="131344"/>
+		<PlayerStat stat="ColdMaximumHitTaken" value="131344"/>
 		<PlayerStat stat="ChaosMaximumHitTaken" value="inf"/>
-		<PlayerStat stat="MainHandAccuracy" value="3398"/>
+		<PlayerStat stat="MainHandAccuracy" value="2783"/>
 		<PlayerStat stat="Life" value="1"/>
-		<PlayerStat stat="Spec:LifeInc" value="27"/>
+		<PlayerStat stat="Spec:LifeInc" value="22"/>
 		<PlayerStat stat="LifeUnreserved" value="1"/>
 		<PlayerStat stat="LifeRecoverable" value="1"/>
 		<PlayerStat stat="LifeUnreservedPercent" value="100"/>
 		<PlayerStat stat="LifeRegenRecovery" value="0"/>
 		<PlayerStat stat="LifeLeechGainRate" value="0"/>
-		<PlayerStat stat="Mana" value="8616"/>
-		<PlayerStat stat="Spec:ManaInc" value="448"/>
-		<PlayerStat stat="ManaUnreserved" value="8151"/>
-		<PlayerStat stat="ManaUnreservedPercent" value="94.603064066852"/>
-		<PlayerStat stat="ManaRegenRecovery" value="1433.7"/>
+		<PlayerStat stat="Mana" value="8496"/>
+		<PlayerStat stat="Spec:ManaInc" value="450"/>
+		<PlayerStat stat="ManaUnreserved" value="8031"/>
+		<PlayerStat stat="ManaUnreservedPercent" value="94.526836158192"/>
+		<PlayerStat stat="ManaRegenRecovery" value="1437.2"/>
 		<PlayerStat stat="ManaLeechGainRate" value="0"/>
-		<PlayerStat stat="EnergyShield" value="3920"/>
-		<PlayerStat stat="EnergyShieldRecoveryCap" value="3920"/>
+		<PlayerStat stat="EnergyShield" value="3866"/>
+		<PlayerStat stat="EnergyShieldRecoveryCap" value="3866"/>
 		<PlayerStat stat="Spec:EnergyShieldInc" value="30"/>
 		<PlayerStat stat="EnergyShieldRegenRecovery" value="0"/>
 		<PlayerStat stat="EnergyShieldLeechGainRate" value="0"/>
@@ -74,7 +74,7 @@
 		<PlayerStat stat="Spec:ArmourInc" value="24"/>
 		<PlayerStat stat="PhysicalDamageReduction" value="43"/>
 		<PlayerStat stat="EffectiveBlockChance" value="38"/>
-		<PlayerStat stat="EffectiveSpellBlockChance" value="54"/>
+		<PlayerStat stat="EffectiveSpellBlockChance" value="60"/>
 		<PlayerStat stat="AttackDodgeChance" value="0"/>
 		<PlayerStat stat="SpellDodgeChance" value="0"/>
 		<PlayerStat stat="EffectiveSpellSuppressionChance" value="14"/>
@@ -90,7 +90,7 @@
 		<PlayerStat stat="FullDPS" value="0"/>
 		<PlayerStat stat="FullDotDPS" value="0"/>
 		<PlayerStat stat="PowerCharges" value="10"/>
-		<PlayerStat stat="PowerChargesMax" value="11"/>
+		<PlayerStat stat="PowerChargesMax" value="10"/>
 		<PlayerStat stat="FrenzyCharges" value="3"/>
 		<PlayerStat stat="FrenzyChargesMax" value="3"/>
 		<PlayerStat stat="EnduranceCharges" value="4"/>
@@ -156,7 +156,7 @@
 		<ConfigSet id="1" title="Default">
 			<Input boolean="true" name="conditionEnemyChilled"/>
 			<Input boolean="true" name="conditionEnemyShocked"/>
-			<Input name="conditionShockEffect" number="9"/>
+			<Input name="conditionShockEffect" number="8"/>
 			<Input boolean="false" name="conditionStationary"/>
 			<Input name="skillForkCount" number="2"/>
 			<Input boolean="true" name="usePowerCharges"/>
@@ -899,8 +899,8 @@ Variant: Pre 2.6.0
 Variant: Pre 3.5.0
 Variant: Current
 Selected Variant: 4
-{variant:1,2}Chain Belt
 {variant:3,4}Crystal Belt
+{variant:1,2}Chain Belt
 LevelReq: 79
 Implicits: 2
 {tags:defences}{variant:1,2}+20 to maximum Energy Shield
@@ -980,8 +980,8 @@ Variant: Pre 2.6.0
 Variant: Pre 3.5.0
 Variant: Current
 Selected Variant: 4
-{variant:1,2}Chain Belt
 {variant:3,4}Crystal Belt
+{variant:1,2}Chain Belt
 LevelReq: 79
 Implicits: 3
 {tags:defences}{variant:1,2}+20 to maximum Energy Shield
@@ -2766,6 +2766,37 @@ Corrupted
 			<ModRange id="9" range="0.5"/>
 			<ModRange id="10" range="0.5"/>
 		</Item>
+		<Item id="98" variant="2">
+			Rarity: UNIQUE
+Foulborn The Aylardex
+Agate Amulet
+Variant: Pre 2.5.0
+Variant: Current
+Selected Variant: 2
+LevelReq: 16
+Implicits: 3
+{crafted}Allocates Aspect of Stone
+5% Chance to Block Attack Damage
+5% Chance to Block Spell Damage
+{mutated}Eldritch Battery
+{range:0.5}+(50-70) to maximum Mana
++1 to Maximum Power Charges
+10% increased Mana Regeneration Rate per Power Charge
+{range:0.5}(80-100)% increased Power Charge Duration
+1% of Damage is taken from Mana before Life per Power Charge
+40% reduced Critical Strike Chance per Power Charge
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+		</Item>
 		<ItemSet id="1" title="Default" useSecondWeaponSet="false">
 			<Slot itemId="83" itemPbURL="" name="Weapon 1"/>
 			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap"/>
@@ -2823,7 +2854,7 @@ Corrupted
 			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 4"/>
 			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 5"/>
 			<Slot itemId="0" itemPbURL="" name="Boots Abyssal Socket 6"/>
-			<Slot itemId="96" itemPbURL="" name="Amulet"/>
+			<Slot itemId="98" itemPbURL="" name="Amulet"/>
 			<Slot itemId="90" itemPbURL="" name="Ring 1"/>
 			<Slot itemId="91" itemPbURL="" name="Ring 2"/>
 			<Slot itemId="0" itemPbURL="" name="Ring 3"/>
@@ -2865,7 +2896,7 @@ Corrupted
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemPowerSiphon" level="20" nameSpec="Power Siphon of the Archmage" quality="20" skillId="PowerSiphonAltX" variantId="PowerSiphonAltX"/>
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemPowerChargeOnCrit" level="20" nameSpec="Power Charge On Critical" quality="20" skillId="SupportPowerChargeOnCritical" variantId="SupportPowerChargeOnCritical"/>
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemInvertTheRules" level="3" nameSpec="Invert the Rules" quality="20" skillId="SupportInvertTheRules" variantId="SupportInvertTheRules"/>
-				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemMeleeDamageOnFullLife" level="20" nameSpec="Damage on Full Life" quality="20" skillId="SupportDamageOnFullLife" variantId="SupportDamageOnFullLife"/>
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemLightningPenetrationPlus" level="5" nameSpec="Awakened Lightning Penetration" quality="20" skillId="SupportAwakenedLightningPenetration" variantId="SupportAwakenedLightningPenetration"/>
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemWeaponElementalDamagePlus" level="5" nameSpec="Awakened Elemental Damage with Attacks" quality="20" skillId="SupportAwakenedElementalDamageWithAttacks" variantId="SupportAwakenedElementalDamageWithAttacks"/>
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemSacredWisps" level="20" nameSpec="Sacred Wisps" quality="20" skillId="SupportSacredWisps" variantId="SupportSacredWisps"/>
 			</Skill>
@@ -2881,9 +2912,9 @@ Corrupted
 		</SkillSet>
 	</Skills>
 	<Tree activeSpec="1">
-		<Spec ascendClassId="2" classId="5" clusterHashFormatVersion="2" masteryEffects="" nodes="922,1203,2292,2913,4367,5289,5296,7388,8948,10115,10490,10829,11046,11420,11455,11551,12250,12913,13009,13714,14151,15064,15117,15405,16167,17735,18174,18182,18767,19144,19501,20228,20528,20844,21634,21650,22061,22088,22315,22637,22972,23122,24362,25411,25651,25714,26196,26866,26960,27163,27203,27564,27656,27929,28330,28475,29026,29199,29781,29994,30733,30940,31683,31931,32091,33310,33631,33740,34173,35556,36634,36678,36858,37999,38176,38516,38701,39841,39916,41967,42760,42804,43000,43162,44103,44184,44908,45680,46340,46578,46904,46910,47251,48298,48362,48514,49178,49254,49605,49651,50472,50826,50862,53456,55332,55485,56066,56158,56295,57061,58210,60398,60440,61419,61525,61834,62217,62303,62970,63067,63228,63447,63944,63965,65034" secondaryAscendClassId="0" treeVersion="3_30">
+		<Spec ascendClassId="2" classId="5" clusterHashFormatVersion="2" masteryEffects="" nodes="922,2292,2913,4367,5289,5296,7388,8948,10115,10490,10829,11046,11420,11455,11551,11689,12250,12913,13009,13714,14151,15064,15117,15405,16167,17735,18174,18182,18767,19008,19144,19501,19939,20228,20528,20844,21634,21650,22061,22088,22315,22637,22972,23122,24362,25411,25651,25714,26196,26866,26960,27163,27203,27564,27656,27929,28330,28475,29026,29199,29781,29994,30733,30940,31683,31931,32091,33310,33631,33740,35556,36634,36678,36858,37999,38176,38516,38701,39841,39916,41967,42760,42804,43000,43162,44103,44184,44908,45680,46340,46578,46904,46910,47251,48298,48362,48514,49178,49605,49651,50472,50826,50862,53456,55332,55485,56066,56158,56295,57061,58210,60398,60440,61419,61525,61834,62217,62303,63067,63228,63447,63944,63965,65034,65167" secondaryAscendClassId="0" treeVersion="3_30">
 			<URL>
-				https://www.pathofexile.com/passive-skill-tree/AAAABgUCewOaBLMI9AthEQ8UqRSwHNwi9CeDKPoqTSsmLJwsvy0fL9oycTLRNZI3RzrYOw08LT8nRUdG_kcGSU9KyEwtTwRQMFFsVIJUklYtVkhXK1htWbxaUl8qY0NkM2RyZlRo8mlQahtqQ2usbAhtGW6qbztxYnIPdFV1KngNe8N8u31bgh6DX4PMhX2K5I8aj0aP-pRvlSCWdJctm6Gb7KPvpwinNKf4qJqsR6yYr2yycLUEtfK3OLc-uJO8qrzqvYLAGsBmwcXB88UoxorGrtDQ2CTYvdsC217b597l42Lr7uwY7-vxivMJ81_1-vZb9vz31_nI-d3-CgAA
+				https://www.pathofexile.com/passive-skill-tree/AAAABgUCewOaCPQLYREPFKkUsBzcIvQngyj6Kk0rJiycLL8tHy2pL9oycTLRNZI3RzrYOw08LT8nRUdG_kcGSU9KQErITC1N408EUDBRbFSCVJJWLVZIVytYbVm8WlJfKmNDZDNkcmZUaPJpUGobakNrrGwIbRluqm87cWJyD3RVdSp4DXvDfLt9W4Ieg1-DzIrkjxqPRo_6lG-VIJZ0ly2boZvso--nCKc0p_iomqxHrJivbLJwtQS18rc4tz64k7yqvOq9gsAawcXB88UoxorGrtDQ2CTYvdsC217b597l42Lr7uwY7-vxivMJ81_2W_b899f5yPnd_gr-jwAA
 			</URL>
 			<Sockets>
 				<Socket itemId="13" nodeId="26196"/>

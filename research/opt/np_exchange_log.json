@@ -1,4 +1,6 @@
 [
- "R0: +Ritual of Memory(2) -> DPS 1,440,183 EHP 152,724",
- "R1: 개선 없음 (상위 후보: ['+Shield Spell Damage and Spell Block(1)', '+Shield Spell Damage and Spell Block(1)', '+Safeguard(5)', '+Life(2)', '+Life(2)'])"
+ "R0: +Shield Spell Damage and Spell Block(1) -> DPS 952,138 EHP 160,571",
+ "R1: +Life(1) -> DPS 970,692 EHP 163,630",
+ "R2: +Life(1) -> DPS 970,692 EHP 163,630",
+ "R3: 개선 없음 (상위 후보: ['+Safeguard(5)', '+Fusillade(5)', '+Life(1)', '+Life(1)', '+Life(1)'])"
 ]

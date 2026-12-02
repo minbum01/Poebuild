@@ -6,3 +6,20 @@ supports: {4: 'Awakened Lightning Penetration'}
 pass0 slot4 -> Awakened Lightning Penetration: DPS 972,683
 FINAL {'Charges': 11, 'Crit': 21.6876, 'DPS': 972683.23420921, 'EHP': 155845.25885433, 'EHPmin': 155845.25885433, 'Leech': 0, 'Mana': 8234, 'ManaUnreserved': 7769, 'Manual': 819.61236, 'MoMraw': 71, 'Net': 602.28764, 'Phys': 11074, 'Regen': 1421.9, 'Shock': 8, 'Speed': 6.636, 'leak': 0, 'leakMin': 0, 'minHit': 11074}
 @@AUDIT@@OK
+Amulet: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Belt: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Body Armour: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Boots: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Gloves: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Helmet: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Ring 1: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Ring 2: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Weapon 1: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+Weapon 2: (현재 유지) -> DPS 972,683 EHP 155,845 Net +602
+@@AUDIT@@OK
+R0: +Shield Spell Damage and Spell Block(1) -> DPS 952,138 EHP 160,571
+R1: +Life(1) -> DPS 970,692 EHP 163,630
+R2: +Life(1) -> DPS 970,692 EHP 163,630
+R3: 개선 없음 (상위 후보: ['+Safeguard(5)', '+Fusillade(5)', '+Life(1)', '+Life(1)', '+Life(1)'])
+done builds/mom_fix3.xml
+@@AUDIT@@OK
