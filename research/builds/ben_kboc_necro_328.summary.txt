@@ -1,0 +1,43 @@
+# ben_kboc_necro_328  (https://pobb.in/CRUm8mjyJeRL)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Witch Necromancer 100
+  tree spec title: None ; treeVersion 3_28
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Helmet : Tempest Shield, Enlighten, Discipline, Precision
+  SKILL Gloves : Desecrate, Volatile Dead of Seething, Spellslinger, Clarity
+  SKILL Weapon 2 Swap : Damage on Full Life, Damage on Full Life
+  SKILL Weapon 2 Swap : Damage on Full Life
+  SKILL Weapon 1 Swap : Damage on Full Life, Damage on Full Life
+  SKILL Weapon 1 Swap : Damage on Full Life
+  SKILL Body Armour : Kinetic Blast of Clustering, Damage on Full Life, Item Rarity, Increased Critical Damage, Sacred Wisps, Greater Fork
+  SKILL Weapon 2 : Immortal Call, Cast when Damage Taken
+  SKILL Weapon 2 : Flame Dash
+  SKILL Boots : Shield Charge, Faster Attacks, Mark On Hit, Assassin's Mark
+  SKILL Weapon 1 : Spellslinger, Bone Offering, Tornado
+  STATS {"CombinedDPS": 191818.11763066, "CritChance": 42.11, "EnergyShield": 12099, "FullDPS": 0, "Life": 1, "Mana": 3935, "ManaUnreserved": 65, "Speed": 3.8980032, "TotalDPS": 116645.1581432, "TotalEHP": 422518.95182273}
+
+## Equipped items (active item set)
+[Weapon 2 Swap] War Hammer | 10% reduced Enemy Stun Threshold
+[Weapon 1 Swap] Stone Hammer of Craft | 15% reduced Enemy Stun Threshold | +27 to Intelligence
+[Weapon 1] Damnation Cry | Kinetic Wand | Quality does not increase Physical Damage | 1% increased Attack Speed per 8% Quality | Cannot roll Caster Modifiers | +157 to maximum Mana | 18% increased Attack Speed | 33% increased Critical Strike Chance | +37% to Global Critical Strike Multiplier | Attacks with this Weapon Penetrate 16% Chaos Resistance | 50% increased Spell Damage | Gain 4% of Non-Chaos Damage as extra Chaos Damage | Split | Fractured Item
+[Amulet] Whispers of Infinity | Seaglass Amulet | Allocates Force of Darkness | 11% faster start of Energy Shield Recharge | 12 to 26 Added Attack Chaos Damage per 100 Maximum Mana | +98 to maximum Energy Shield | 40% reduced maximum Mana | Skills Cost Energy Shield instead of Mana or Life
+[Helmet] Pain Cowl | Lich's Circlet | Searing Exarch Item | Eater of Worlds Item | 6% of Physical Damage from Hits taken as Chaos Damage | 4% increased Damage per Power Charge | +58 to maximum Energy Shield | 100% increased Energy Shield | +70 to maximum Mana | +34% to Fire Resistance | +45% to Lightning Resistance | 45% increased Rarity of Items Dropped by Slain Rare or Unique Enemies | Fractured Item
+[Weapon 2] Damnation Ward | Titanium Spirit Shield | Shaper Item | 79% increased Chance to Block | +47 to Intelligence | +90 to maximum Energy Shield | 104% increased Energy Shield | Recover 5% of Energy Shield when you Block | +10% chance to Suppress Spell Damage | Split
+[Body Armour] Horror Mantle | Twilight Regalia | Searing Exarch Item | Eater of Worlds Item | 8% increased Explicit Defence Modifier magnitudes | 10% of Physical Damage from Hits taken as Chaos Damage | +1% to all maximum Resistances | +55 to Intelligence | +102 to maximum Energy Shield | 145% increased Energy Shield | +41% to Fire Resistance | 12% increased Stun and Block Recovery | +10% chance to Suppress Spell Damage | Fractured Item
+[Gloves] Pandemonium Hold | Warlock Gloves | Searing Exarch Item | Eater of Worlds Item | +5% chance to Suppress Spell Damage | Gain 1 Rage on Attack Hit | 98% increased Energy Shield | +54 to Intelligence | +46 to maximum Energy Shield | +71 to maximum Mana | +15% to Fire Resistance | +20% to Fire and Cold Resistances | Fractured Item
+[Ring 1] Havoc Whorl | Helical Ring | -2 Prefix Modifiers allowed | +1 Suffix Modifier allowed | Implicit Modifiers Cannot Be Changed | 50% increased Suffix Modifier magnitudes | 102% of Hit Damage from you and your Minions cannot be Reflected | +91 to Intelligence | +76% to Cold Resistance | +69% to Lightning Resistance | +54 to maximum Mana | Split
+[Ring 2] Shavronne's Revelation | Moonstone Ring | +25 to maximum Energy Shield | +70 to Intelligence | Right ring slot: You cannot Regenerate Mana | Right ring slot: Regenerate 6.4% of Energy Shield per second | Right ring slot: +315 to maximum Mana | Left ring slot: You cannot Recharge or Regenerate Energy Shield | Left ring slot: Regenerate 39.3 Mana per Second | Left ring slot: +285 to maximum Energy Shield | Corrupted
+[Flask 2] Masochist's Quicksilver Flask of the Cheetah | Used when Charges reach full | Gain 2 Charges when you are Hit by an Enemy | 13% increased Movement Speed during Effect
+[Flask 3] Flagellant's Ruby Flask of Craft | Used when Charges reach full | Gain 3 Charges when you are Hit by an Enemy | 50% Chance to Avoid being Stunned during Effect
+[Flask 4] Flagellant's Sapphire Flask of Craft | Used when Charges reach full | Gain 3 Charges when you are Hit by an Enemy | 30% increased Rarity of Items found during Effect
+[Flask 1] Rumi's Concoction | Granite Flask | Used when Charges reach full | +12% Chance to Block Attack Damage during Effect | +6% Chance to Block Spell Damage during Effect
+[Flask 5] Flagellant's Topaz Flask of the Owl | Used when Charges reach full | Gain 3 Charges when you are Hit by an Enemy | 65% reduced Effect of Curses on you during Effect
+[Boots] Entropy Pace | Warlock Boots | Searing Exarch Item | Eater of Worlds Item | Gain 4% of Physical Damage as Extra Chaos Damage | 4% increased Action Speed | +55 to Intelligence | +49 to maximum Energy Shield | 84% increased Energy Shield | +29% to Cold Resistance | +48% to Lightning Resistance | 20% increased Movement Speed | 100% chance to Avoid being Chilled | Fractured Item
+[Belt] Foulborn Headhunter | Leather Belt | +40 to maximum Life | +63 to Strength | +56 to Dexterity | +60 to maximum Life | When you Kill a Rare monster, you gain its Modifiers for 60 seconds | Culling Strike
+[Tree jewel socket 61834] Brutal Restraint | Timeless Jewel | Denoted service of 6830 dekhara in the akhara of Balbala | Passives in radius are Conquered by the Maraketh | Historic
+[Tree jewel socket 64583] Oblivion Sliver | Small Cluster Jewel | Adds 2 Passive Skills | Added Small Passive Skills grant: 15% increased Armour | Damage Penetrates 1% Lightning Resistance | Added Small Passive Skills also grant: +4% to all Elemental Resistances | Added Small Passive Skills also grant: 4% increased Mana Regeneration Rate | Added Small Passive Skills also grant: +10 to Maximum Mana | 1 Added Passive Skill is Enduring Composure | Corrupted
+[Tree jewel socket 21984] Behemoth Vessel | Large Cluster Jewel | Adds 8 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 12% increased Chaos Damage | Added Small Passive Skills also grant: +2 to Dexterity | 1 Added Passive Skill is Overwhelming Malice | 1 Added Passive Skill is Touch of Cruelty | 1 Added Passive Skill is Unholy Grace
+[Tree jewel socket 33753] Sol Shard | Cobalt Jewel | 20% reduced Effect of Curses on you | Corrupted Blood cannot be inflicted on you | 5% increased Attack Speed while holding a Shield | 8% increased maximum Energy Shield | 12% increased Area Damage | Attacks have 5% chance to cause Bleeding | 16% increased Bleeding Duration | Corrupted
+[Tree jewel socket 32763] Large Cluster Jewel | Adds 12 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 10% increased Spell Damage | Added Small Passive Skills also grant: +4 to All Attributes | Added Small Passive Skills also grant: +5% to Fire Resistance | Added Small Passive Skills also grant: +10 to Maximum Energy Shield | Added Small Passive Skills also grant: +10 to Maximum Mana
+[Tree jewel socket 13170] Watcher's Eye | Prismatic Jewel | 4% increased maximum Energy Shield | 6% increased maximum Life | 5% increased maximum Mana | You gain Onslaught for 4 seconds on Kill while affected by Haste | Gain 10% of Maximum Mana as Extra Maximum Energy Shield while affected by Clarity
+[Tree jewel socket 61419] The Light of Meaning | Prismatic Jewel | Passive Skills in Radius also grant 3% increased Energy Shield
+[Tree jewel socket 6910] Empyrean Curio | Cobalt Jewel | +12% to Global Critical Strike Multiplier | 8% increased Damage | 8% increased maximum Energy Shield | 10% increased maximum Mana | Fractured Item

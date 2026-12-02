@@ -1,0 +1,45 @@
+# dapperdd_kboc_scion_329  (https://pobb.in/FFVQ5s4IZTgS)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Scion Reliquarian 95
+  tree spec title: None ; treeVersion 3_29
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Gloves : Discipline, Purity of Fire, Grace, Enlighten
+  SKILL Helmet : Clarity
+  SKILL Helmet : Blood Rage
+  SKILL Body Armour : Greater Fork, Kinetic Blast of Clustering, Returning Projectiles, Power Charge On Critical, Sacred Wisps, Increased Critical Damage
+  SKILL Boots : Spellslinger, Tornado
+  SKILL Weapon 1 : Shield Charge, Faster Attacks
+  SKILL Weapon 2 : Assassin's Mark, Mark On Hit
+  SKILL - : 
+  SKILL Gloves : Despair
+  STATS {"CombinedDPS": 5371455.8985884, "CritChance": 100, "EnergyShield": 6590, "FullDPS": 0, "Life": 1, "Mana": 5206, "ManaUnreserved": 177, "Speed": 4.2688, "TotalDPS": 3580970.5990589, "TotalEHP": 62126.753701648}
+
+## Equipped items (active item set)
+[Flask 1] Stormblood | Sapphire Flask | Used when Charges reach full | 40% chance to gain a Flask Charge when you deal a Critical Strike | All Damage from Critical Strikes can apply Cold Ailments during effect | 50% reduced Duration
+[Flask 2] Constant Quicksilver Flask of the Hare | 69% increased effect | Gains no Charges during Effect | 20% increased Charge Recovery | 6% increased Movement Speed during Effect
+[Flask 3] Abecedarian's Silver Flask of the Cheetah | 69% increased effect | Gains no Charges during Effect | 35% reduced Duration | 25% increased effect | 14% increased Movement Speed during Effect
+[Flask 4] Alchemist's Jade Flask of the Impala | Intangibility: 9% | 70% increased effect | Gains no Charges during Effect | 25% reduced Duration | 25% increased effect | 60% increased Evasion Rating during Effect
+[Belt] Mageblood | Heavy Belt | +42 to Strength | +60 to Dexterity | +19% to Fire Resistance | +19% to Cold Resistance | Magic Utility Flasks cannot be Used | Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you | Magic Utility Flask Effects cannot be removed
+[Flask 5] Alchemist's Ruby Flask of the Cheetah | 70% increased effect | Gains no Charges during Effect | 24% reduced Duration | 25% increased effect | 14% increased Movement Speed during Effect
+[Weapon 1] Pain Chant | Kinetic Wand | Cannot roll Caster Modifiers | 89% increased Spell Damage | +141 to maximum Mana | 66% increased Mana Regeneration Rate | Attacks with this Weapon Penetrate 12% Chaos Resistance | 35% increased Critical Strike Chance | Fractured Item
+[Amulet] Whispers of Infinity | Seaglass Amulet | Allocates Charisma | 15% faster start of Energy Shield Recharge | 8 to 30 Added Attack Chaos Damage per 100 Maximum Mana | +64 to maximum Energy Shield | 40% reduced maximum Mana | Skills Cost Energy Shield instead of Mana or Life
+[Helmet] The Unblinking Eye | Harlequin Mask | Shaper Item | +1 to Maximum Power Charges | 26% increased Effect of Cold Ailments | +17% chance to Suppress Spell Damage | +100 to Dexterity | 145% increased Evasion and Energy Shield | Increases and Reductions to your Evasion Rating also apply to your Spell Damage | Physical Damage Reduction is zero | Corrupted
+[Weapon 2] Blight Call | Harmonic Spirit Shield | Memory Strands: 84 | 12% increased Spell Damage | +79 to maximum Energy Shield | 107% increased Energy Shield | Regenerate 66.8 Life per second | +70 to maximum Mana | +3% to maximum Cold Resistance | +45% to Lightning Resistance
+[Body Armour] Sol Coat | Necrotic Armour | Intangibility: 50% | Searing Exarch Item | Eater of Worlds Item | 8% increased Explicit Defence Modifier magnitudes | Discipline has 26% increased Aura Effect | +25% to Critical Strike Multiplier for Attack Damage | +52 to Intelligence | +351 to Evasion Rating | 156% increased Evasion and Energy Shield | +86 to maximum Energy Shield | 16% increased Stun and Block Recovery | 6% increased Attributes | +22% chance to Suppress Spell Damage | Fractured Item
+[Gloves] Shaper's Touch | Crusader Gloves | Shaper Item | Curse Enemies with Despair on Hit | 120% increased Armour and Energy Shield | +2 Accuracy Rating per 2 Intelligence | +1 Life per 4 Dexterity | +1 Mana per 4 Strength | 1% increased Energy Shield per 10 Strength | 2% increased Evasion Rating per 10 Intelligence | 2% increased Melee Physical Damage per 10 Dexterity | Corrupted
+[Boots] Omeyocan | Carnal Boots | 20% increased maximum Mana | +29% to Lightning Resistance | 30% increased Movement Speed | 20% increased Evasion Rating per 500 Maximum Mana | You have Onslaught while not on Low Mana | Lose 7% of Mana per Second
+[Ring 1] Oblivion Nail | Helical Ring | Intangibility: 29% | -2 Prefix Modifiers allowed | +1 Suffix Modifier allowed | Implicit Modifiers Cannot Be Changed | 50% increased Suffix Modifier magnitudes | +96 to Intelligence | +63 to maximum Mana | +22% to all Elemental Resistances | +22 to all Attributes | +37% to Global Critical Strike Multiplier | Fractured Item
+[Ring 2] Shavronne's Revelation | Moonstone Ring | +1 to Maximum Power Charges | +64 to Intelligence | Right ring slot: You cannot Regenerate Mana | Right ring slot: Regenerate 6% of Energy Shield per second | Right ring slot: +300 to maximum Mana | Left ring slot: You cannot Recharge or Regenerate Energy Shield | Left ring slot: Regenerate 48 Mana per Second | Left ring slot: +250 to maximum Energy Shield | Corrupted
+[Tree jewel socket 9408] Forbidden Flame | Crimson Jewel | Allocates Occultist if you have the matching modifier on Forbidden Flesh | Corrupted
+[Tree jewel socket 36634] Lethal Pride | Timeless Jewel | Intangibility: 5% | Commanded leadership over 16795 warriors under Rakiata | Passives in radius are Conquered by the Karui | Historic
+[Tree jewel socket 29712] Forbidden Flesh | Cobalt Jewel | Allocates Occultist if you have the matching modifier on Forbidden Flame | Corrupted
+[Tree jewel socket 33753] Split Personality | Crimson Jewel | This Jewel's Socket has 25% increased effect per Allocated Passive Skill between | it and your Class' starting location | +5 to Intelligence | +5 to maximum Mana | Corrupted
+[Tree jewel socket 6230] Foulborn Might of the Meek | Crimson Jewel | 75% increased Effect of non-Keystone Passive Skills in Radius | Notable Passive Skills in Radius grant nothing
+[Tree jewel socket 64583] Carrion Prism | Cobalt Jewel | Intangibility: 11% | 10% increased Spell Damage | 5% increased Cast Speed while holding a Shield | 9% increased maximum Mana | 14% increased Mana Cost Efficiency
+[Tree jewel socket 61419] Intuitive Leap | Viridian Jewel | Passive Skills in Radius can be Allocated without being connected to your tree | Passage
+[Tree jewel socket 7960] Viper Eye | Large Cluster Jewel | Intangibility: 7% | Adds 8 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 12% increased Chaos Damage | 1 Added Passive Skill is Overwhelming Malice | 1 Added Passive Skill is Unholy Grace | 1 Added Passive Skill is Unwaveringly Evil
+[Tree jewel socket 13170] Watcher's Eye | Prismatic Jewel | 5% increased maximum Energy Shield | 6% increased maximum Life | 6% increased maximum Mana | 20% of Cold and Lightning Damage taken as Fire Damage while affected by Purity of Fire | Gain 10% of Maximum Mana as Extra Maximum Energy Shield while affected by Clarity | Unaffected by Vulnerability while affected by Determination
+[Tree jewel socket 48768] The Light of Meaning | Prismatic Jewel | Passive Skills in Radius also grant 7% increased Evasion Rating | Corrupted
+[Tree jewel socket 31683] Unnatural Instinct | Viridian Jewel | Allocated Small Passive Skills in Radius grant nothing | Grants all bonuses of Unallocated Small Passive Skills in Radius
+[Tree jewel socket 21984] Carrion Wound | Large Cluster Jewel | Intangibility: 8% | Adds 12 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 10% increased Spell Damage | Added Small Passive Skills also grant: +4 to All Attributes | Added Small Passive Skills also grant: +8 to Intelligence | Added Small Passive Skills also grant: +10 to Maximum Energy Shield | Added Small Passive Skills have 35% increased Effect | Fractured Item
+[Tree jewel socket 6910] Split Personality | Crimson Jewel | This Jewel's Socket has 25% increased effect per Allocated Passive Skill between | it and your Class' starting location | +5 to Intelligence | +5 to maximum Mana | Corrupted
+[Tree jewel socket 32763] Vivid Ornament | Large Cluster Jewel | Intangibility: 29% | Adds 12 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 10% increased Spell Damage | Added Small Passive Skills also grant: +4 to All Attributes | Added Small Passive Skills also grant: +8 to Intelligence | Added Small Passive Skills also grant: +11 to Maximum Energy Shield | Added Small Passive Skills have 35% increased Effect | Fractured Item

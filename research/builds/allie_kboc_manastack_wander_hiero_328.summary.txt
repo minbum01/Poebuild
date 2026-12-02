@@ -1,0 +1,50 @@
+# allie_kboc_manastack_wander_hiero_328  (https://pobb.in/RjSOOkPuyCkM)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 100
+  tree spec title: Endgame Gear Crafting {13} ; treeVersion 3_28
+  (skill set: Endgame Gear Crafting {13}; item set: 13; tree spec: 28)
+  SKILL Body Armour : Kinetic Blast of Clustering, Sacred Wisps(off), Increased Critical Damage, Vicious Projectiles, Greater Fork, Damage on Full Life, Returning Projectiles
+  SKILL Helmet : Purity of Fire, Arctic Armour, Herald of Purity, Enlighten
+  SKILL Gloves : Immortal Call, Cast when Damage Taken, Frostblink
+  SKILL Boots : Wall of Force, Trap, Advanced Traps
+  SKILL Weapon 1 : Shield Charge, Sniper's Mark, Mark On Hit
+  SKILL Weapon 2 : Despair
+  SKILL Weapon 2 : Spellslinger, Tornado
+  SKILL Helmet : Aspect of the Spider
+  SKILL - : Summon Spectral Tiger
+  STATS {"CombinedDPS": 9188400.9896843, "FullDPS": 36788140.931587, "TotalEHP": 512916.2455329, "Life": 1, "Mana": 11664, "ManaUnreserved": 348, "EnergyShield": 22624, "CritChance": 100, "Speed": 5.08599}
+
+## Equipped items (active item set)
+[Ring 2] Kalandra's Touch | Ring | Reflects your opposite Ring | Mirrored
+[Gloves Abyssal Socket 1] New Item | Searching Eye Jewel | +12% to Global Critical Strike Multiplier | +39 to maximum Energy Shield | +40 to maximum Mana | 8% increased Attack Speed if you've dealt a Critical Strike Recently
+[Belt] Mageblood | Heavy Belt | +(25-35) to Strength | +(30-50) to Dexterity | +(15-25)% to Fire Resistance | +(15-25)% to Cold Resistance | Magic Utility Flask cannot be Used | Leftmost (2-4) Magic Utility Flasks constantly apply their Flask Effects to you | Magic Utility Flask Effects cannot be removed
+[Flask 5] Dabbler's Diamond Flask of Bog Moss | (60-70)% increased effect | Gains no Charges during Effect | 30% reduced Duration | 25% increased effect | 55% chance to Avoid being Shocked during Effect
+[Boots Abyssal Socket 1] New Item | Searching Eye Jewel | +12% to Global Critical Strike Multiplier | +39 to maximum Energy Shield | +40 to maximum Mana | 8% increased Attack Speed if you've dealt a Critical Strike Recently
+[Ring 1] New Item | Helical Ring | -2 Prefix Modifiers allowed | +1 Suffix Modifier allowed | Implicit Modifiers Cannot Be Changed | 50% increased Suffix Modifier magnitudes | +71 to maximum Mana | +31% to Global Critical Strike Multiplier | +(51-87) to Intelligence | +(10-19) to all Attributes
+[Boots] New Item | Warlock Boots | Searing Exarch Item | Eater of Worlds Item | 5% increased Action Speed | Gain 6% of Physical Damage as Extra Chaos Damage | +54 to Intelligence | 95% increased Energy Shield | +71 to maximum Mana | Has 1 Abyssal Socket | 5% reduced Elemental Damage Taken while stationary | (25-30)% increased Movement Speed | (10-12)% increased Movement Speed if you haven't been Hit Recently
+[Gloves] New Item | Warlock Gloves | Searing Exarch Item | Eater of Worlds Item | Gain 1 Rage on Attack Hit | 4% increased Damage per 100 Intelligence | +55 to Intelligence | +49 to maximum Energy Shield | 100% increased Energy Shield | (17-18)% increased Attack Speed | Has 1 Abyssal Socket | +(45-54) to maximum Mana
+[Body Armour] New Item | Twilight Regalia | Searing Exarch Item | Eater of Worlds Item | 8% increased Explicit Defence Modifier magnitudes | 1% less Damage Taken per 180 Intelligence | (21-23)% increased Arctic Armour Buff Effect | +55 to Intelligence | +108 to maximum Energy Shield | 118% increased Energy Shield | 6% increased Attributes | You take 10% reduced Extra Damage from Critical Strikes per Endurance Charge | 54% increased Global Defences
+[Weapon 2] Atziri's Reflection | Golden Buckler | 6% increased Movement Speed | +(40-60) to Intelligence | (180-200)% increased Evasion Rating | +(180-200) to maximum Energy Shield | +(20-30)% to all Elemental Resistances | Hex Reflection | Unaffected by Curses | (15-20)% increased Effect of your Curses
+[Helmet] New Item | Lich's Circlet | Searing Exarch Item | Eater of Worlds Item | While a Unique Enemy is in your Presence, 17% increased Despair Curse Effect | 8% of Physical Damage from Hits taken as Chaos Damage | +60 to Intelligence | +57 to maximum Energy Shield | 99% increased Energy Shield | Grants Level 30 Aspect of the Spider Skill | +2 to Level of Socketed Aura Gems | +(45-54) to maximum Mana
+[Amulet] Eyes of the Greatwolf | Greatwolf Talisman | Allocates Tranquility | (24-32)% increased Attributes | (40-60)% increased maximum Mana | Implicit Modifier magnitudes are doubled
+[Flask 1] Bottled Faith | Sulphur Flask | Creates Consecrated Ground on Use | (30-15)% reduced Duration | Consecrated Ground created by this Flask has Tripled Radius | Consecrated Ground created during Effect applies (7-10)% increased Damage taken to Enemies | (100-150)% increased Critical Strike Chance against Enemies on Consecrated Ground during Effect
+[Weapon 1] New Item | Kinetic Wand | Quality does not increase Physical Damage | 1% increased Attack Speed per 8% Quality | Cannot roll Caster Modifiers | 19% increased Attack Speed | 37% increased Critical Strike Chance | +139 to maximum Mana | Attacks with this Weapon Penetrate (14-16)% Chaos Resistance | (83-94)% increased Spell Damage | +(20-24) to Strength and Intelligence | (21-25)% increased Critical Strike Chance
+[Flask 2] Dabbler's Quicksilver Flask | (60-70)% increased effect | Gains no Charges during Effect | 30% reduced Duration | 25% increased effect | Regenerate 3% of Life per second during Effect
+[Flask 4] Dabbler's Jade Flask of the Impala | (60-70)% increased effect | Gains no Charges during Effect | 30% reduced Duration | 25% increased effect | 60% increased Evasion Rating during Effect
+[Flask 3] Dabbler's Ruby Flask of the Cheetah | (60-70)% increased effect | Gains no Charges during Effect | 30% reduced Duration | 25% increased effect | 14% increased Movement Speed during Effect
+[Belt Abyssal Socket 1] New Item | Murderous Eye Jewel | Corrupted Blood cannot be inflicted on you | +16 to Dexterity | 4% increased Attack Speed | +35 to maximum Mana | Corrupted
+[Tree jewel socket 61834] Lethal Pride [17127; 7.04; Ghost Dance] | Timeless Jewel | Commanded leadership over 17127 warriors under Rakiata | Passives in radius are Conquered by the Karui | Historic
+[Tree jewel socket 64583] Stormshroud | Viridian Jewel | +(10-15)% to Lightning Resistance | Modifiers to Chance to Avoid being Shocked apply to all Elemental Ailments
+[Tree jewel socket 9408] Forbidden Flesh | Cobalt Jewel | Requires Class Templar | Allocates Radiant Faith if you have the matching modifier on Forbidden Flame | Corrupted
+[Tree jewel socket 36634] Impossible Escape | Viridian Jewel | Passive Skills in radius of Acrobatics can be allocated without being connected to your tree | Corrupted
+[Tree jewel socket 29712] Forbidden Flame | Crimson Jewel | Requires Class Templar | Allocates Radiant Faith if you have the matching modifier on Forbidden Flesh | Corrupted
+[Tree jewel socket 21984] New Item | Large Cluster Jewel | Adds 12 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 10% increased Spell Damage | Added Small Passive Skills also grant: +4 to All Attributes | Added Small Passive Skills also grant: +8 to Intelligence | Added Small Passive Skills also grant: +10 to Maximum Mana | Added Small Passive Skills have 35% increased Effect
+[Tree jewel socket 33753] Sublime Vision | Prismatic Jewel | Shaper Item | Auras from your Skills have (20-40)% increased Effect on you | 30% of Cold and Lightning Damage taken as Fire Damage while affected by Purity of Fire | Aura Skills other than Purity of Fire are Disabled
+[Tree jewel socket 7960] New Item | Large Cluster Jewel | Adds 8 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 12% increased Chaos Damage | 1 Added Passive Skill is Overwhelming Malice | 1 Added Passive Skill is Touch of Cruelty | 1 Added Passive Skill is Unholy Grace
+[Tree jewel socket 32763] New Item | Large Cluster Jewel | Adds 12 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 10% increased Spell Damage | Added Small Passive Skills also grant: +4 to All Attributes | Added Small Passive Skills also grant: +8 to Intelligence | Added Small Passive Skills also grant: +10 to Maximum Mana | Added Small Passive Skills have 35% increased Effect
+[Tree jewel socket 13170] Watcher's Eye | Prismatic Jewel | (4-6)% increased maximum Energy Shield | (4-6)% increased maximum Life | (4-6)% increased maximum Mana | (10-20)% of Cold and Lightning Damage taken as Fire Damage while affected by Purity of Fire
+[Tree jewel socket 61419] The Light of Meaning | Prismatic Jewel | Passive Skills in Radius also grant 3% increased Energy Shield
+[Tree jewel socket 41263] Stormshroud | Viridian Jewel | +(10-15)% to Lightning Resistance | Modifiers to Chance to Avoid being Shocked apply to all Elemental Ailments
+[Tree jewel socket 48768] Unnatural Instinct | Viridian Jewel | Allocated Small Passive Skills in Radius grant nothing | Grants all bonuses of Unallocated Small Passive Skills in Radius
+[Tree jewel socket 33631] Watcher's Eye | Prismatic Jewel | (4-6)% increased maximum Energy Shield | (4-6)% increased maximum Life | (4-6)% increased maximum Mana | Gain (6-10)% of Maximum Mana as Extra Maximum Energy Shield while affected by Clarity
+[Tree jewel socket 6910] Split Personality | Crimson Jewel | This Jewel's Socket has 25% increased effect per Allocated Passive Skill between | it and your Class' starting location | +5 to Intelligence | +5 to maximum Mana | Corrupted
+[Tree jewel socket 6230] The Light of Meaning | Prismatic Jewel | Passive Skills in Radius also grant +5 to Maximum Mana

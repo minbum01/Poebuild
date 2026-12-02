@@ -29,7 +29,8 @@ def load_xml(src: str) -> str:
         return text if text.lstrip().startswith("<") else decode_code(text)
     m = re.match(r"https?://pobb\.in/([\w-]+)", src)
     if m:
-        with urllib.request.urlopen(f"https://pobb.in/{m.group(1)}/raw", timeout=30) as r:
+        req = urllib.request.Request(f"https://pobb.in/{m.group(1)}/raw", headers={"User-Agent": "Path of Building/2.69.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
             return decode_code(r.read().decode())
     return decode_code(src)
 
@@ -50,6 +51,7 @@ def calc(xml: str, tree: str = "3_30", save: str | None = None) -> dict:
 
 
 def fmt(v):
+    if v is None: return "∞"
     return f"{v:,.1f}" if abs(v) < 1000 else f"{v:,.0f}"
 
 
@@ -61,9 +63,18 @@ def main():
     c.add_argument("--save", help="(트리 변환된) 빌드를 이 경로에 XML로 저장")
     d = sub.add_parser("decode"); d.add_argument("src"); d.add_argument("-o")
     e = sub.add_parser("encode"); e.add_argument("xml")
+    u = sub.add_parser("upload", help="XML -> pobb.in 업로드 (PoB와 같은 방식: 코드를 POST)")
+    u.add_argument("xml")
     b = sub.add_parser("build", help="스펙(.lua) -> 빌드 XML 생성 후 계산")
     b.add_argument("spec"); b.add_argument("-o", required=True)
     a = ap.parse_args()
+    if a.cmd == "upload":
+        code = encode_xml(pathlib.Path(a.xml).read_text(encoding="utf-8"))
+        req = urllib.request.Request("https://pobb.in/pob/", data=code.encode(), method="POST",
+                                     headers={"User-Agent": "Path of Building/2.69.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            print("https://pobb.in/" + r.read().decode().strip())
+        return
     if a.cmd == "build":
         out = pathlib.Path(a.o).resolve()
         r = subprocess.run(["luajit", str(ROOT / "sim" / "build_from_spec.lua"), str(pathlib.Path(a.spec).resolve()), str(out)],

@@ -1,0 +1,43 @@
+# kingyx_kboc_necro_329  (https://pobb.in/nJCQ4tg_sqZP)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Witch Necromancer 97
+  tree spec title: None ; treeVersion 3_29
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Weapon 1 Swap : Enhance, Enlighten
+  SKILL Weapon 1 Swap : Empower
+  SKILL Weapon 1 Swap : Enhance, Enhance, Greater Chain
+  SKILL Helmet : Despair, Arcanist Brand, Enfeeble, Punishment
+  SKILL Boots : Spellslinger, Tornado, Bone Offering, Tempest Shield
+  SKILL Weapon 2 : Shield Charge, Precision, Clarity
+  SKILL Weapon 2 Swap : Greater Chain
+  SKILL Weapon 2 Swap : Companionship
+  SKILL Gloves : Spellslinger, Desecrate, Spell Cascade, Volatile Dead of Seething
+  SKILL Weapon 1 : Frostblink, Assassin's Mark, Mark On Hit
+  SKILL Body Armour : Kinetic Blast of Clustering, Sacred Wisps, Returning Projectiles, Increased Critical Damage, Greater Fork, Damage on Full Life
+  SKILL - : 
+  STATS {"CombinedDPS": 1933206.2004851, "CritChance": 88.6644, "EnergyShield": 7527, "FullDPS": 0, "Life": 1, "Mana": 4753, "ManaUnreserved": 304, "Speed": 9.589528, "TotalDPS": 1297443.0209523, "TotalEHP": 343966.75321076}
+
+## Equipped items (active item set)
+[Belt] Headhunter | Leather Belt | +39 to maximum Life | +51 to Strength | +57 to Dexterity | +56 to maximum Life | 24% increased Damage with Hits against Rare monsters | When you Kill a Rare monster, you gain its Modifiers for 60 seconds
+[Weapon 1] Dragon Gnarl | Kinetic Wand | Intangibility: 41% | Quality does not increase Physical Damage | 1% increased Attack Speed per 8% Quality | Cannot roll Caster Modifiers | 17% increased Attack Speed | 34% increased Critical Strike Chance | +26% to Global Critical Strike Multiplier | Attacks with this Weapon Penetrate 16% Chaos Resistance | 50% increased Spell Damage | Gain 4% of Non-Chaos Damage as extra Chaos Damage | +159 to maximum Mana | Fractured Item
+[Flask 5] Rumi's Concoction | Granite Flask | Used when Charges reach full | +12% Chance to Block Attack Damage during Effect | +6% Chance to Block Spell Damage during Effect
+[Amulet] Whispers of Infinity | Seaglass Amulet | Allocates Force of Darkness | 15% faster start of Energy Shield Recharge | 8 to 25 Added Attack Chaos Damage per 100 Maximum Mana | +83 to maximum Energy Shield | 50% reduced maximum Mana | Skills Cost Energy Shield instead of Mana or Life
+[Helmet] Crown of the Inward Eye | Prophet Crown | 333% increased Armour and Energy Shield | 18% increased maximum Life, Mana and Global Energy Shield | Transfiguration of Soul | Transfiguration of Body | Transfiguration of Mind
+[Weapon 2] Blood Sanctuary | Titanium Spirit Shield | Intangibility: 10% | Shaper Item | 15% Chance to Block Spell Damage | 78% increased Spell Damage | +41% to Fire Resistance | +48% to Lightning Resistance | Recover 5% of Energy Shield when you Block | 50% increased Chance to Block
+[Body Armour] Woe Jack | Twilight Regalia | Intangibility: 12% | Searing Exarch Item | Eater of Worlds Item | 10% of Physical Damage from Hits taken as Chaos Damage | 13% increased effect of Offerings | +43 to Intelligence | +76 to maximum Energy Shield | 93% increased Energy Shield | +22 to maximum Mana | +32% to Fire Resistance | +20% to Cold and Lightning Resistances
+[Gloves] Maelstrom Hand | Paladin Gloves | Intangibility: 11% | Searing Exarch Item | Eater of Worlds Item | 0.2% of Chaos Damage Leeched as Life | Gain 1 Rage on Attack Hit | +49 to Intelligence | +51 to Armour | 84% increased Armour and Energy Shield | +24 to maximum Energy Shield | +47% to Cold Resistance | +53 to maximum Mana | +47% to Fire Resistance | Fractured Item
+[Boots] Beast Spark | Paladin Boots | Intangibility: 47% | Searing Exarch Item | Eater of Worlds Item | Gain 4% of Physical Damage as Extra Chaos Damage | 4% increased Action Speed | +45 to Armour | +18 to maximum Energy Shield | +65 to maximum Mana | +46% to Fire Resistance | +30% to Cold Resistance | 32% increased Movement Speed | +35% to Lightning Resistance
+[Ring 1] Anathema | Moonstone Ring | 9% increased Cast Speed | +39 to Intelligence | 14% increased Cast Speed | 18% chance to gain a Power Charge when you Cast a Curse Spell | Your Curse Limit is equal to your maximum Power Charges
+[Ring 2] Shavronne's Revelation | Moonstone Ring | 10% increased Cast Speed | +67 to Intelligence | Right ring slot: You cannot Regenerate Mana | Right ring slot: Regenerate 6% of Energy Shield per second | Right ring slot: +250 to maximum Mana | Left ring slot: You cannot Recharge or Regenerate Energy Shield | Left ring slot: Regenerate 40 Mana per Second | Left ring slot: +250 to maximum Energy Shield
+[Weapon 1 Swap] Silverbranch | Crude Bow | +1 to Level of Socketed Bow Gems | 88% increased Physical Damage | 10% increased Attack Speed | Gain 10 Mana per Enemy Killed | +30 to Accuracy Rating
+[Weapon 2 Swap] Maloney's Mechanism | Ornate Quiver | Has 1 Socket | Has 2 Sockets | Trigger a Socketed Bow Skill when you Attack with a Bow, with a 1 second Cooldown | 11% increased Attack Speed | +50 to maximum Life | 5% chance to Blind Enemies on Hit with Attacks
+[Flask 1] Experimenter's Gold Flask of Craft | Used when Charges reach full | 36% increased Duration | 22% increased Rarity of Items found during Effect
+[Flask 2] Alchemist's Bismuth Flask of the Kaleidoscope | Used when Charges reach full | 23% reduced Duration | 25% increased effect | 17% additional Elemental Resistances during Effect
+[Flask 3] Alchemist's Quicksilver Flask of the Cheetah | Used when Charges reach full | 26% reduced Duration | 25% increased effect | 14% increased Movement Speed during Effect
+[Flask 4] Ample Silver Flask of the Owl | Used when Charges reach full | +35 to Maximum Charges | 65% reduced Effect of Curses on you during Effect
+[Tree jewel socket 61834] Apocalypse Heart | Crimson Jewel | You cannot be Cursed with Silence | Corrupted Blood cannot be inflicted on you | 4% increased Attack Speed while holding a Shield | +11% to Global Critical Strike Multiplier | 15% increased Mana Regeneration Rate | Corrupted
+[Tree jewel socket 36634] Watcher's Eye | Prismatic Jewel | 4% increased maximum Energy Shield | 6% increased maximum Life | 6% increased maximum Mana | 9% increased Recovery rate of Life and Energy Shield while affected by Malevolence | Gain 8% of Maximum Mana as Extra Maximum Energy Shield while affected by Clarity
+[Tree jewel socket 13170] Carrion Glisten | Small Cluster Jewel | Intangibility: 8% | Adds 2 Passive Skills | Added Small Passive Skills grant: 15% increased Armour | Added Small Passive Skills also grant: +4% to Cold Resistance | Added Small Passive Skills also grant: +9 to Dexterity | Added Small Passive Skills also grant: +13 to Maximum Mana | 1 Added Passive Skill is Enduring Composure
+[Tree jewel socket 64583] Replica Reckless Defence | Cobalt Jewel | +4% Chance to Block Attack Damage | +6% Chance to Block Spell Damage | +10% chance to be Frozen, Shocked and Ignited
+[Tree jewel socket 61419] The Light of Meaning | Prismatic Jewel | Passive Skills in Radius also grant 3% increased Energy Shield
+[Tree jewel socket 26196] Healthy Mind | Cobalt Jewel | 18% increased maximum Mana | Increases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value | Corrupted
+[Tree jewel socket 21984] Honour Hope | Large Cluster Jewel | Intangibility: 17% | Adds 8 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 12% increased Chaos Damage | Added Small Passive Skills also grant: +5% to Fire Resistance | 1 Added Passive Skill is Overwhelming Malice | 1 Added Passive Skill is Unholy Grace | 1 Added Passive Skill is Unwaveringly Evil

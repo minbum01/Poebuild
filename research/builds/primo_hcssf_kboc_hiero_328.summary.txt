@@ -1,0 +1,30 @@
+# primo_hcssf_kboc_hiero_328  (https://pobb.in/-3MSLwr1vZUN)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 84
+  tree spec title: End ; treeVersion 3_28
+  (skill set: End; item set: 7; tree spec: 7)
+  SKILL Gloves : Wall of Force, Precision
+  SKILL Weapon 2 : Shield Charge, Faster Attacks, Momentum
+  SKILL Body Armour : Spellslinger, Culling Strike, Tornado
+  SKILL Boots : Kinetic Blast of Clustering, Returning Projectiles, Fork, Physical to Lightning
+  SKILL Weapon 1 : Frostblink, Mark On Hit, Assassin's Mark
+  SKILL Helmet : Sigil of Power, Arcane Cloak, More Duration
+  STATS {"CombinedDPS": 19635.352639499, "CritChance": 56.3816, "EnergyShield": 1417, "FullDPS": 0, "Life": 3167, "Mana": 3701, "ManaUnreserved": 2719, "Speed": 2.8014, "TotalDPS": 19601.323799052, "TotalEHP": 26137.840183228}
+
+## Equipped items (active item set)
+[Weapon 1 Swap] Rusted Sword | 40% increased Global Accuracy Rating
+[Weapon 2 Swap] Squire's Rusted Spike | +25% to Global Critical Strike Multiplier | 17% increased Physical Damage | +17 to Accuracy Rating
+[Flask 5] Investigator's Quicksilver Flask of the Lynx | 16% increased Duration | 11% increased Movement Speed during Effect
+[Flask 4] Endless Quartz Flask of the Gazelle | 30% increased Charge Recovery | 42% increased Evasion Rating during Effect
+[Flask 2] Physician's Jade Flask of the Crystal | 19% chance to gain a Flask Charge when you deal a Critical Strike | 13% additional Elemental Resistances during Effect
+[Flask 1] Simmering Divine Life Flask of Allaying | 55% reduced Amount Recovered | 135% increased Recovery rate | 50% of Recovery applied Instantly | Grants Immunity to Bleeding for 12 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 12 seconds if used while affected by Corrupted Blood
+[Flask 3] Abundant Amethyst Flask of the Curlew | +28 to Maximum Charges | 50% reduced Effect of Curses on you during Effect
+[Belt] Honour Bind | Chain Belt | +18 to maximum Energy Shield | +114 to maximum Life | +25 to maximum Mana | +21% to Cold Resistance | 23% increased Flask Charges gained | +21% to Fire Resistance
+[Weapon 1] Havoc Thirst | Tornado Wand | Adds 3 to 74 Lightning Damage to Spells and Attacks | 59% increased Physical Damage | Adds 57 to 101 Fire Damage to Spells | 82% increased Spell Critical Strike Chance | 27% increased Critical Strike Chance | +30% to Global Critical Strike Multiplier | +133 to maximum Mana | +147 to Accuracy Rating
+[Amulet] Onslaught Medallion | Citrine Amulet | +20 to Strength and Dexterity | 18% increased Cold Damage | +18% to Global Critical Strike Multiplier | +118 to maximum Life | +47 to maximum Mana | Adds 3 to 45 Lightning Damage to Attacks
+[Helmet] Golem Visor | Deicide Mask | +36 to Intelligence | +49 to maximum Mana | +25% to Fire Resistance | +28% to Lightning Resistance | +52 to maximum Life
+[Weapon 2] Rapture Bastion | Splendid Round Shield | 120% increased Block Recovery | +1 to Level of Socketed Melee Gems | +24 to Armour | +11 to Evasion Rating | 48% increased Armour and Evasion | Regenerate 1.3 Life per second | 18% chance to Avoid Elemental Ailments | +25% to Lightning Resistance
+[Body Armour] Plague Keep | Crimson Raiment | +68 to Evasion Rating | +28 to maximum Energy Shield | +91 to maximum Life | +28% to Lightning Resistance | +15% to Chaos Resistance | 18% increased Stun and Block Recovery | +41 to maximum Mana
+[Gloves] Golem Hold | Silk Gloves | Adds 9 to 13 Cold Damage to Attacks | +96 to Accuracy Rating | +8 to maximum Energy Shield | 34% increased Energy Shield | +15 to maximum Mana | +17% to Fire Resistance | +24% to Lightning Resistance
+[Boots] Phoenix Slippers | Assassin's Boots | 47% increased Evasion and Energy Shield | +52 to maximum Life | +31% to Fire Resistance | +39% to Cold Resistance | +30% to Chaos Resistance | 20% increased Movement Speed
+[Ring 1] Damnation Loop | Amethyst Ring | +18% to Chaos Resistance | Adds 10 to 15 Fire Damage to Attacks | +13 to maximum Energy Shield | +45 to maximum Mana | +15% to all Elemental Resistances | +37% to Cold Resistance | Gain 25 Life per Enemy Killed
+[Ring 2] Armageddon Turn | Two-Stone Ring | +14% to Cold and Lightning Resistances | 20% increased Fire Damage | +72 to maximum Life | +54 to maximum Mana | 0.23% of Physical Attack Damage Leeched as Mana | 8% of Damage taken Recouped as Mana

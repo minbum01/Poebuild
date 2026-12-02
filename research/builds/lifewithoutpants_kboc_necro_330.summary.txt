@@ -1,0 +1,40 @@
+# lifewithoutpants_kboc_necro_330  (https://pobb.in/CsD-RQ1tO9tX)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Witch Necromancer 88
+  tree spec title: Endgame - Headhunter ; treeVersion 3_29
+  (skill set: Endgame - Headhunter; item set: 2; tree spec: 9)
+  SKILL - : Kinetic Blast of Clustering, Fork, Returning Projectiles, Increased Critical Damage, Sacred Wisps, Damage on Full Life
+  SKILL - : Spellslinger, Volatile Dead of Seething, Desecrate, Spell Cascade
+  SKILL - : Shield Charge, Faster Attacks, Blood Rage
+  SKILL - : Precision, Tempest Shield, Frostblink, Frenzy
+  SKILL - : Spellslinger, Tornado, Bone Offering
+  SKILL - : Assassin's Mark, Mark On Hit, Clarity
+  SKILL - : 
+  STATS {"CombinedDPS": 2130755.274992, "CritChance": 87.9942, "EnergyShield": 7076, "FullDPS": 2130755.274992, "Life": 1, "Mana": 6539, "ManaUnreserved": 483, "Speed": 6.7095945, "TotalDPS": 1440530.1623877, "TotalEHP": 76254.20440807}
+
+## Equipped items (active item set)
+[Weapon 1] New Item | Kinetic Wand | Cannot roll Caster Modifiers | 18% increased Attack Speed | 37% increased Critical Strike Chance | +37% to Global Critical Strike Multiplier | +159 to maximum Mana | Attacks with this Weapon Penetrate (14-16)% Chaos Resistance | (46-50)% increased Spell Damage | Gain 4% of Non-Chaos Damage as extra Chaos Damage
+[Weapon 2] New Item | Titanium Spirit Shield | 72% increased Chance to Block | 100% increased Spell Damage | 96% increased Energy Shield | (6-7)% chance to deal Double Damage
+[Helmet] New Item | Lich's Circlet | Searing Exarch Item | Eater of Worlds Item | 5% increased Damage per Power Charge | 7% of Physical Damage from Hits taken as Chaos Damage | +545 to Accuracy Rating | +54 to maximum Energy Shield | 96% increased Energy Shield | +70 to maximum Mana
+[Body Armour] New Item | Twilight Regalia | Searing Exarch Item | Eater of Worlds Item | +(24-25)% to Critical Strike Multiplier for Attack Damage | 11% of Physical Damage from Hits taken as Chaos Damage | +125 to maximum Energy Shield | 107% increased Energy Shield | +25 to maximum Mana | 6% increased Attributes
+[Gloves] New Item | Warlock Gloves | Searing Exarch Item | Eater of Worlds Item | Gain 1 Rage on Attack Hit | 3% increased Damage per 100 Intelligence | +43 to maximum Energy Shield | 95% increased Energy Shield | (17-18)% increased Attack Speed | (37-43)% increased Damage while Leeching
+[Boots] New Item | Warlock Boots | Searing Exarch Item | Eater of Worlds Item | 5% increased Action Speed | Gain 5% of Physical Damage as Extra Chaos Damage | 95% increased Energy Shield | +67 to maximum Mana | 10% increased Rarity of Items found | 35% increased Movement Speed | Has 1 Abyssal Socket
+[Boots Abyssal Socket 1] New Item | Searching Eye Jewel | +33 to maximum Mana | 3 to 42 Added Lightning Damage with Wand Attacks | 8% chance to gain Phasing for 4 seconds on Kill | 7% increased Attack Speed if you've dealt a Critical Strike Recently
+[Amulet] Whispers of Infinity | Seaglass Amulet | Allocates Force of Darkness | (10-15)% faster start of Energy Shield Recharge | (5-10) to (20-25) Added Attack Chaos Damage per 100 Maximum Mana | +(50-100) to maximum Energy Shield | (40-60)% reduced maximum Mana | Skills Cost Energy Shield instead of Mana or Life
+[Ring 2] Shavronne's Revelation | Moonstone Ring | (7-10)% increased Cast Speed | +(60-75) to Intelligence | Right ring slot: You cannot Regenerate Mana | Right ring slot: Regenerate 6% of Energy Shield per second | Right ring slot: +250 to maximum Mana | Left ring slot: You cannot Recharge or Regenerate Energy Shield | Left ring slot: Regenerate 40 Mana per Second | Left ring slot: +250 to maximum Energy Shield
+[Belt] Headhunter | Leather Belt | +(25-40) to maximum Life | +(40-55) to Strength | +(40-55) to Dexterity | +(50-60) to maximum Life | (20-30)% increased Damage with Hits against Rare monsters | When you Kill a Rare monster, you gain its Modifiers for 60 seconds
+[Flask 1] Rumi's Concoction | Granite Flask | Used when Charges reach full | +(8-12)% Chance to Block Attack Damage during Effect | +(4-6)% Chance to Block Spell Damage during Effect
+[Flask 2] Wine of the Prophet | Gold Flask | Used when Charges reach full | +60 to Maximum Charges | (20-100)% increased Charges per use | Grants a random Divination Buff for 20 seconds when Used
+[Flask 3] Cinderswallow Urn | Silver Flask | +(10-20) to Maximum Charges | Recharges 5 Charges when you Consume an Ignited corpse | Enemies Ignited by you during Effect have Malediction | Enemies Ignited by you during Effect take (7-10)% increased Damage | Recover (1-3)% of Energy Shield when you Kill an Enemy during Effect
+[Flask 4] Specialist's Diamond Flask of Incision | Used when Charges reach full | 28% chance to gain a Flask Charge when you deal a Critical Strike | 55% increased Critical Strike Chance during Effect
+[Flask 5] Surgeon's Quicksilver Flask of the Owl | Used when Charges reach full | 32% chance to gain a Flask Charge when you deal a Critical Strike | 61% reduced Effect of Curses on you during Effect
+[Tree jewel socket 6230] The Light of Meaning | Prismatic Jewel | Passive Skills in Radius also grant 3% increased Energy Shield
+[Tree jewel socket 9797] Watcher's Eye | Prismatic Jewel | (4-6)% increased maximum Energy Shield | (4-6)% increased maximum Life | (4-6)% increased maximum Mana | Gain (6-10)% of Maximum Mana as Extra Maximum Energy Shield while affected by Clarity | +(20-30)% to Critical Strike Multiplier while affected by Precision
+[Tree jewel socket 13170] New Item | Medium Cluster Jewel | Adds 4 Passive Skills | 1 Added Passive Skill is a Jewel Socket | Added Small Passive Skills grant: 15% increased Critical Strike Chance | Added Small Passive Skills also grant: +4 to All Attributes | Added Small Passive Skills also grant: +7 to Intelligence | 1 Added Passive Skill is Pressure Points | 1 Added Passive Skill is Quick Getaway
+[Tree jewel socket 21984] New Item | Large Cluster Jewel | Adds 12 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 10% increased Spell Damage | Added Small Passive Skills also grant: +4 to All Attributes | Added Small Passive Skills also grant: +8 to Intelligence | Added Small Passive Skills also grant: +10 to Maximum Mana | Added Small Passive Skills have 35% increased Effect
+[Tree jewel socket 36634] Elegant Hubris 31080; 5; Mind Over Matter | Timeless Jewel | Commissioned 31080 coins to commemorate Cadiro | Passives in radius are Conquered by the Eternal Empire | Historic
+[Tree jewel socket 41263] Replica Reckless Defence | Cobalt Jewel | +(2-6)% Chance to Block Attack Damage | +(2-6)% Chance to Block Spell Damage | +10% chance to be Frozen, Shocked and Ignited
+[Tree jewel socket 48768] Unnatural Instinct | Viridian Jewel | Corrupted Blood cannot be inflicted on you | Allocated Small Passive Skills in Radius grant nothing | Grants all bonuses of Unallocated Small Passive Skills in Radius | Corrupted
+[Tree jewel socket 59585] Impossible Escape | Viridian Jewel | Passive Skills in radius of Mind Over Matter can be allocated without being connected to your tree | Corrupted
+[Tree jewel socket 61419] Healthy Mind | Cobalt Jewel | (15-20)% increased maximum Mana | Increases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value | Corrupted
+[Tree jewel socket 61834] Thread of Hope | Crimson Jewel | Only affects Passives in Massive Ring | Passive Skills in Radius can be Allocated without being connected to your tree | Passage | -(20-10)% to all Elemental Resistances
+[Tree jewel socket 64583] New Item | Medium Cluster Jewel | Adds 4 Passive Skills | 1 Added Passive Skill is a Jewel Socket | Added Small Passive Skills grant: 15% increased Critical Strike Chance | Added Small Passive Skills also grant: +4 to All Attributes | Added Small Passive Skills also grant: +7 to Intelligence | 1 Added Passive Skill is Overwhelming Malice | 1 Added Passive Skill is Pressure Points
