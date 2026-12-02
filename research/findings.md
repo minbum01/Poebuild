@@ -97,3 +97,4 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - Allie 마나원: 지능 2,210 → 고정마나 +1,105, Eyes of the Greatwolf(목걸이 고정이라 불가), The Light of Meaning, Split Personality, Unnatural Instinct, Impossible Escape(Acrobatics), 대형 클러스터 3 + 금단(Radiant Faith), 희귀 Kinetic Wand(+139 마나).
 - 결과(홈 자동=최저비용 배치): Kinetic Wand EHP +11%(점수 10.948 최고), Unnatural Instinct/Split Personality 소폭+, Light of Meaning 손해.
 - 주얼은 배치 조건(거리/반경 내 노드)에 크게 좌우 → 주얼별 최적 홈 검색 필요(D2).
+- 사용자 결정(2026-12-02): 주력 스킬은 KBoC 만. Power Siphon of the Archmage 제외.
