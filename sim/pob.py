@@ -61,7 +61,18 @@ def main():
     c.add_argument("--save", help="(트리 변환된) 빌드를 이 경로에 XML로 저장")
     d = sub.add_parser("decode"); d.add_argument("src"); d.add_argument("-o")
     e = sub.add_parser("encode"); e.add_argument("xml")
+    b = sub.add_parser("build", help="스펙(.lua) -> 빌드 XML 생성 후 계산")
+    b.add_argument("spec"); b.add_argument("-o", required=True)
     a = ap.parse_args()
+    if a.cmd == "build":
+        out = pathlib.Path(a.o).resolve()
+        r = subprocess.run(["luajit", str(ROOT / "sim" / "build_from_spec.lua"), str(pathlib.Path(a.spec).resolve()), str(out)],
+                           cwd=POB_SRC, capture_output=True, text=True, errors="replace")
+        msgs = [l for l in r.stdout.splitlines() if l.startswith("@@")]
+        if not out.exists() or r.returncode:
+            sys.exit("빌드 생성 실패:\n" + r.stdout[-3000:] + r.stderr[-3000:])
+        print("\n".join(m.replace("@@BUILD@@", "생성:").replace("@@WARN@@", "  !") for m in msgs))
+        return
     if a.cmd == "decode":
         xml = load_xml(a.src)
         (pathlib.Path(a.o).write_text(xml, encoding="utf-8") if a.o else print(xml))

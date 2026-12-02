@@ -1,0 +1,34 @@
+# 확인 사항 정리 (PoB 3.30 데이터 기준, 2026-12-02)
+
+표기: [확인]=원문/코드로 확인, [PoB 한계]=PoB가 모델링 못함, [추론]=근거 부족, 검증 필요.
+
+## 아이템 원문 차이 (요청서와 다른 점)
+- [확인] Foulborn Mind of the Council: **"(20-30)% increased maximum Mana"가 빠지고** "30% of Physical Damage is taken from Mana before Life"가 들어감.
+  출처 `pob/src/Data/ModFoulbornMap.jsonc` → `"MaximumManaUnique___2": "MutatedUniqueHelmetInt11PhysicalDamageRemovedFromManaBeforeLife"`
+- [확인] Foulborn The Aylardex: "+(30-50) to maximum Life" 대신 **"Eldritch Battery"** → EB 키스톤 포인트 절약.
+  출처 같은 파일 `"IncreasedLifeUnique__15": "MutatedUniqueAmluet24EldritchBattery"`
+- [확인] Grace of the Goddess는 "물리를 원소 추가피해로"가 아니라 "Gain (10-50)% of Physical Damage as Extra Fire/Cold/Lightning Damage" (3개 각각). 출처 `Data/Uniques/wand.lua`
+- [확인] Bound by Destiny는 2개/4개/6개 조건 옵션이 **각 1개씩**. 원소→카오스("(5-10)% of Elemental Damage taken as Chaos Damage if 4 Hunter Items are Equipped")와
+  물리→번개("... if 4 Crusader Items ...")는 둘 다 4개 칸이라 **동시 불가**. 출처 `Data/Uniques/Special/BoundByDestiny.lua`, `Generated.lua:411-490`
+- [확인] Divine Flesh 원문: "All Damage taken bypasses Energy Shield / 50% of Elemental Damage taken as Chaos Damage / +5% to maximum Chaos Resistance" (`Data/TimelessJewelData/LegionPassives.lua`)
+- [확인] Nightgrip 3.30: "Gain Added Chaos Damage equal to 10% of Ward", "75% of Damage taken bypasses Ward" (`Data/Uniques/gloves.lua`)
+- [확인] Ralakesh's Impatience 3.30판: "-1 to Maximum Power Charges" + "Count as having maximum number of Power Charges" (`Data/Uniques/boots.lua` `{version:4}`)
+- [확인] Lightning Coil 흔적: "25% of Physical Damage from Hits taken as Lightning Damage" (`Data/ModItemExclusive.lua` DivergentPhysicalDamageTakenAsLightningPercentUniqueBodyStrDex2)
+
+## 마나로 받기(MoM) 공급원 전수 검색 결과 (`sim/lookup.py grep "taken from Mana before Life"`)
+MoM 40, Divine Guidance 10, Watcher's Eye Clarity 6-10, Aylardex 충전당 1, 투구 타락 3-5,
+Shaper/Elevated 몸통 5-15 (몸통 고유라 불가), Exarch 몸통 5-14 (불가), Focus 조건 11-22 (버튼 필요 → 제외),
+Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8%는 Ascendant 전용(템플러 불가).
+
+## 메커니즘
+- [확인/PoB] MoM 합계는 **100%에서 잘림**: `m_min(shared + typed, 100)` (`Modules/CalcDefence.lua:253,2380,2421`). PoB에선 100% 초과 여유분이 수치로 안 보임 → 충전 최소치 등 **최악 시나리오를 따로 계산**해야 함.
+- [확인] 생명력 1에서 MoM<100%면 남은 비율이 생명력으로 → 최대 피격 수십. (coil_A: 물리 95% → 최대 피격 62)
+- [PoB 한계] 피해 전환(taken as) 합이 100% 초과해도 **정규화 안 함** (`CalcDefence.lua:1878-1897`). 게임은 [추론] 비례 축소. PoB 결과는 보수적(피해를 더 크게 봄).
+- [PoB 한계] "Lose 3% of Mana when you use an Attack Skill" → PoB가 **해석 못함**(UNPARSED). 보고서에서 3%×최대마나×공속으로 별도 계산.
+  보호막이 아니라 마나에서 빠지는지 = **미확인** (poewiki 차단). 
+- [확인/PoB] Invert the Rules: PoB는 저주·노출이 반영된 적 저항을 반전 → 그 다음 관통 적용 (`Modules/CalcOffence.lua:3613-3640`). 게임 원문 확인은 미완.
+- [확인/PoB] 흔적(Vestige)은 획득처(Source) 표시 고유에 불가 → **Replica Kaom's Heart(Heist)에 Lightning Coil 흔적 불가** (`Modules/AddImplicitPopup.lua` "the source field should mean that the item comes from a specific mechanic, which usually means it is not in the core drop pool"). 게임 원문 확인 미완.
+- [확인] 장갑 "Socketed Gems are Supported by" 옵션은 **Shaper/Elder 장갑만** (공격용: Elder의 Faster Attacks / Faster Projectiles / Additional Accuracy). → 링크 장갑은 Elder+Hunter 이중 영향력.
+- [확인] Glorious Vanity 홈: 홈 36634 반경엔 MoM이 있어 MoM이 Divine Flesh로 **덮어써짐 → 금지**. 홈 33631(반경 내 키스톤 Eternal Youth뿐, 경로 8)이 최적.
+
+## 시뮬레이션 결과 요약 → research/results.md

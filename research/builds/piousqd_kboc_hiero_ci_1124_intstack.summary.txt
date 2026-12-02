@@ -1,0 +1,32 @@
+# piousqd_kboc_hiero_ci_1124_intstack  (https://pobb.in/WzCcHi7Y8UGP)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 99 tree 1
+  SKILL Weapon 1 : Frostblink
+  SKILL Weapon 1 : Shield Charge, Faster Attacks
+  SKILL Gloves : Arcane Cloak, Automation
+  SKILL Gloves : Mark On Hit, Sniper's Mark
+  SKILL Body Armour : Kinetic Blast of Clustering, Returning Projectiles, Awakened Vicious Projectiles, Increased Critical Damage, Sacred Wisps, Damage on Full Life
+  SKILL Weapon 2 : Tornado, Inspiration, Spellslinger
+  SKILL Helmet : Precision, Tempest Shield, Vaal Discipline, Enlighten
+  SKILL Boots : Vaal Clarity, Less Duration
+  SKILL Boots : Wall of Force, Second Wind
+  SKILL None : Summon Spectral Tiger
+  STATS {'CombinedDPS': '17416989.361121', 'TotalEHP': '98241.57454698', 'Life': '1', 'Mana': '10331', 'ManaUnreserved': '2841', 'EnergyShield': '14055', 'FullDPS': '173694963.16695'}
+
+## Equipped items (active item set)
+[Weapon 1] Grace of the Goddess | Prophecy Wand | 8% increased Explicit Physical Modifier magnitudes | 40% increased Spell Damage | 339% increased Physical Damage | Gain 38% of Physical Damage as Extra Fire Damage | Gain 42% of Physical Damage as Extra Cold Damage | Gain 47% of Physical Damage as Extra Lightning Damage | +1 to maximum number of Sacred Wisps | +1 to number of Sacred Wisps Summoned
+[Amulet] Eyes of the Greatwolf | Greatwolf Talisman | Allocates Split Shot | 32% increased Attributes | 44% increased maximum Mana | Implicit Modifier magnitudes are doubled | Corrupted
+[Helmet] Indigon | Hubris Circlet | Shaper Item | Elder Item | 175% increased Energy Shield | 9% increased maximum Mana | Recover 8% of Life when you use a Mana Flask | Non-instant Mana Recovery from Flasks is also Recovered as Life | 53% increased Cost of Skills for each 200 total Mana Spent Recently | 21% increased Spell Damage for each 200 total Mana you have Spent Recently, up to 2000%
+[Weapon 2] Loath Song | Titanium Spirit Shield | Shaper Item | 73% increased Chance to Block | +55 to Intelligence | 78% increased Energy Shield | +1% to maximum Lightning Resistance | Recover 3% of Energy Shield when you Block | +68 to maximum Energy Shield
+[Body Armour] Loath Jack | Twilight Regalia | Searing Exarch Item | Eater of Worlds Item | 11% of Physical Damage from Hits taken as Chaos Damage | +23% to Critical Strike Multiplier for Attack Damage | 106% increased Energy Shield | +53 to Intelligence | +91 to maximum Energy Shield | 41% increased Energy Shield | Regenerate 65.9 Life per second | 16% increased Stun and Block Recovery | 6% increased Attributes | Fractured Item
+[Gloves] Rune Talons | Warlock Gloves | Searing Exarch Item | Eater of Worlds Item | Inflict Lightning Exposure on Hit, applying -14% to Lightning Resistance | Gain 1 Rage on Attack Hit | +55 to Intelligence | +41 to maximum Energy Shield | 96% increased Energy Shield | +40 to maximum Mana | +45% to Fire Resistance | +32% to Cold Resistance | Fractured Item
+[Boots] Hypnotic Spark | Warlock Boots | Searing Exarch Item | Eater of Worlds Item | While a Unique Enemy is in your Presence, Gain 7% of Physical Damage as Extra Lightning Damage | 5% increased Action Speed | +52 to Intelligence | +45 to maximum Energy Shield | 73% increased Energy Shield | +30% to Lightning Resistance | 30% increased Movement Speed | +33% to Cold Resistance
+[Ring 2] Foulborn Kikazaru | Topaz Ring | 5% increased Dexterity | 6% increased Intelligence | +11 to all Attributes | 43% increased Mana Regeneration Rate | 60% reduced Effect of Curses on you | +2 Maximum Mana per Level | Corrupted
+[Graft 1] Shriveled Trance | Squalling Tulgraft | 15% increased Projectile Damage | Uses level 30 Dance in the White | 50% increased Cold Damage | 20% increased Graftblood gained | Skills used by this Graft deal 40% less Damage | Dance in the White used by this Graft creates an additional Tornado | Dance in the White used by this Graft has +1 to maximum Tornados
+[Flask 4] Alchemist's Diamond Flask of Bog Moss | 70% increased effect | Gains no Charges during Effect | Lasts 4.50 Seconds | Consumes 20 of 40 Charges on use | Currently has 0 Charges | 25% reduced Duration | 25% increased effect | 53% chance to Avoid being Shocked during Effect
+[Flask 2] Alchemist's Ruby Flask of Incision | 70% increased effect | Gains no Charges during Effect | Lasts 6.20 Seconds | Consumes 20 of 50 Charges on use | Currently has 50 Charges | 23% reduced Duration | 25% increased effect | 54% increased Critical Strike Chance during Effect
+[Flask 1] Dabbler's Topaz Flask of Tenaciousness | 70% increased effect | Gains no Charges during Effect | Lasts 5.80 Seconds | Consumes 20 of 50 Charges on use | Currently has 50 Charges | 28% reduced Duration | 25% increased effect | 53% Chance to Avoid being Stunned during Effect
+[Belt] Mageblood | Heavy Belt | +42 to Strength | +48 to Dexterity | +16% to Fire Resistance | +23% to Cold Resistance | Magic Utility Flasks cannot be Used | Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you | Magic Utility Flask Effects cannot be removed
+[Graft 2] Desiccated Knuckle | Jolting Eshgraft | 9% increased Global Critical Strike Chance | Uses level 30 Overcharged Sinews | Graftblood: 432/10639 | 11% increased maximum Mana | 105% increased chance to find Ancient Wombgifts | Jolt granted by this Graft grants 6% increased Critical Strike Chance | Jolt granted by this Graft grants +4% to Critical Strike Multiplier
+[Flask 3] Abecedarian's Sapphire Flask of Craft | 70% increased effect | Gains no Charges during Effect | Lasts 5.70 Seconds | Consumes 20 of 50 Charges on use | Currently has 50 Charges | 35% reduced Duration | 25% increased effect | 54% reduced Reflected Damage taken during Effect
+[Ring 1] Foulborn Kikazaru | Topaz Ring | Your Empowering Towers have 25% increased Range | +30% to Lightning Resistance | +14 to all Attributes | 36% increased Mana Regeneration Rate | 60% reduced Effect of Curses on you | +2 Maximum Mana per Level
+[Flask 5] Wine of the Prophet | Gold Flask | Used when Charges reach full | +60 to Maximum Charges | 37% increased Charges per use | Grants a random Divination Buff for 20 seconds when Used

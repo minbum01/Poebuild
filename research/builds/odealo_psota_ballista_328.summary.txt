@@ -1,0 +1,26 @@
+# odealo_psota_ballista_328  (https://pobb.in/8bTsKr5A6Hyh)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 100 tree 1
+  SKILL Body Armour : Power Siphon of the Archmage, Ballista Totem, Returning Projectiles, Increased Critical Damage, Lightning Penetration, Elemental Damage with Attacks
+  SKILL Helmet : Arcane Cloak, Arcane Surge, Automation, More Duration
+  SKILL Gloves : Sniper's Mark, Elemental Weakness, Conductivity, Arcanist Brand
+  SKILL Weapon 1 : Sigil of Power, Frenzy, More Duration
+  SKILL Boots : Precision, Vitality, Clarity, Arrogance
+  SKILL Weapon 2 : Wrath, Eternal Blessing
+  STATS {'CombinedDPS': '1540058.4960669', 'TotalEHP': '44680.30490365', 'Life': '2684', 'Mana': '7692', 'ManaUnreserved': '7692', 'EnergyShield': '5370', 'FullDPS': '10794694.610755'}
+
+## Equipped items (active item set)
+[Belt] New Item | Crystal Belt | Crafted: true | +(60-80) to maximum Energy Shield | +53 to Strength | +45 to maximum Energy Shield | +57 to maximum Mana | +43% to Fire Resistance | +43% to Cold Resistance | 44% increased Elemental Damage with Attack Skills
+[Weapon 1] Piscator's Vigil | Imbued Wand | Imbued Wand | Tornado Wand | (16-19)% increased Spell Damage | (35-39)% increased Spell Damage | (33-37)% increased Spell Damage | No Physical Damage | (10-18)% increased Attack Speed | (20-30)% increased Critical Strike Chance | +(340-400) to Accuracy Rating | Attacks with this Weapon have (100-115)% increased Elemental Damage | Damage with Weapons Penetrates 5% Elemental Resistances
+[Amulet] Atziri's Foible | Paua Amulet | Allocates Surveillance | (20-30)% increased Mana Regeneration Rate | +50 to maximum Mana | +100 to maximum Mana | (8-12)% increased maximum Mana | (16-24)% increased maximum Mana | (40-60)% increased Mana Regeneration Rate | (80-100)% increased Mana Regeneration Rate | Items and Gems have 25% reduced Attribute Requirements
+[Body Armour] New Item | Vaal Regalia | Searing Exarch Item | Eater of Worlds Item | Crafted: true | +(24-25)% to Critical Strike Multiplier for Attack Damage | 10% of Physical Damage from Hits taken as Cold Damage | +46 to Intelligence | +82 to maximum Energy Shield | 98% increased Energy Shield | +66 to maximum Mana | +35% to Fire Resistance | +17% to Chaos Resistance
+[Gloves] New Item | Fingerless Silk Gloves | Searing Exarch Item | Eater of Worlds Item | Crafted: true | (12-16)% increased Spell Damage | Gain 1 Rage on Attack Hit | Projectiles Pierce an additional Target | +46 to Intelligence | +41 to maximum Energy Shield | 93% increased Energy Shield | +67 to maximum Mana | +33% to Lightning Resistance | +17% to Chaos Resistance
+[Boots] New Item | Sorcerer Boots | Searing Exarch Item | Eater of Worlds Item | Crafted: true | +(12-13)% to Chaos Resistance | Enduring Cry has (15-17)% increased Cooldown Recovery Rate | +47 to Intelligence | 88% increased Energy Shield | +67 to maximum Mana | +44% to Fire Resistance | +17% to Chaos Resistance | 30% increased Movement Speed
+[Ring 1] Anathema | Moonstone Ring | +(15-25) to maximum Energy Shield | +(30-40) to Intelligence | (10-15)% increased Cast Speed | (10-20)% chance to gain a Power Charge when you Cast a Curse Spell | Your Curse Limit is equal to your maximum Power Charges
+[Flask 4] Quicksilver Flask of the Cheetah | Crafted: true | 14% increased Movement Speed during Effect
+[Flask 2] Silver Flask of the Dove | Crafted: true | 17% increased Attack Speed during Effect
+[Flask 3] Granite Flask of the Armadillo | Crafted: true | 60% increased Armour during Effect
+[Flask 5] Bottled Faith | Sulphur Flask | Creates Consecrated Ground on Use | (30-50)% increased Duration | (20-40)% increased Duration | (30-15)% reduced Duration | Consecrated Ground created by this Flask has Tripled Radius | +(1-2)% to Critical Strike Chance against Enemies on Consecrated Ground during Effect | Consecrated Ground created during Effect applies (7-10)% increased Damage taken to Enemies | (100-150)% increased Critical Strike Chance against Enemies on Consecrated Ground during Effect
+[Ring 2] New Item | Cerulean Ring | Crafted: true | (8-10)% increased maximum Mana | +47 to Dexterity | +71 to maximum Mana | +44% to Cold Resistance | +44% to Lightning Resistance | 34% increased Elemental Damage with Attack Skills
+[Weapon 2] New Item | Titanium Spirit Shield | Shaper Item | Crafted: true | +47 to Intelligence | +68 to maximum Energy Shield | +65 to maximum Mana | +34% to Cold Resistance | +18% to Chaos Resistance | +1 to maximum number of Summoned Totems
+[Helmet] Mind of the Council | Harlequin Mask | (230-260)% increased Evasion and Energy Shield | +(15-20) to maximum Energy Shield | (20-30)% increased maximum Mana | 10% chance to Shock | +20% chance to be Shocked | 30% of Lightning Damage is taken from Mana before Life | Recover 3% of Maximum Mana when you Shock an Enemy | Attack Skills have added Lightning Damage equal to 6% of maximum Mana | Lose 3% of Mana when you use an Attack Skill
+[Flask 1] Diamond Flask of Incision | Crafted: true | 55% increased Critical Strike Chance during Effect

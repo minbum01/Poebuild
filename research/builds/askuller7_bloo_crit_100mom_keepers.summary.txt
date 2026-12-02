@@ -1,0 +1,30 @@
+# askuller7_bloo_crit_100mom_keepers  (https://pobb.in/FPYtUvraynON)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 97 tree 1
+  SKILL Gloves : Sigil of Power, More Duration, Frost Shield, Efficacy
+  SKILL Boots : Lightning Warp, Swift Affliction, Less Duration, Faster Casting
+  SKILL Body Armour : Ball Lightning of Orbiting, Awakened Spell Echo, Slower Projectiles, Power Charge On Critical, Arcane Surge, Awakened Lightning Penetration
+  SKILL Weapon 1 : Arcane Cloak, More Duration, Efficacy
+  SKILL Helmet : Clarity, Eternal Blessing
+  SKILL Weapon 2 : Assassin's Mark, Conductivity, Arcanist Brand
+  SKILL None : , 
+  SKILL None : Purity of Lightning
+  STATS {'CombinedDPS': '17776943.174333', 'TotalEHP': '359197.92670716', 'Life': '1', 'Mana': '8406', 'ManaUnreserved': '8406', 'EnergyShield': '3330', 'FullDPS': '0'}
+
+## Equipped items (active item set)
+[Flask 3] Abecedarian's Granite Flask of the Armadillo | 69% increased effect | Gains no Charges during Effect | 38% reduced Duration | 25% increased effect | 59% increased Armour during Effect
+[Flask 4] Dabbler's Silver Flask of Tenaciousness | 70% increased effect | Gains no Charges during Effect | 29% reduced Duration | 25% increased effect | 52% Chance to Avoid being Stunned during Effect
+[Flask 1] Oriath's End | Bismuth Flask | Used when Charges reach full | 38% increased Charge Recovery | Enemies you Kill during Effect have a 27% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element
+[Flask 2] Abecedarian's Topaz Flask of Bog Moss | 70% increased effect | Gains no Charges during Effect | 35% reduced Duration | 25% increased effect | 52% chance to Avoid being Shocked during Effect
+[Weapon 1] Void Battery | Prophecy Wand | Grants 1% increased Area of Effect per 4% Quality | 40% increased Spell Damage | 80% reduced Spell Damage | 20% increased Cast Speed | 62% increased Global Critical Strike Chance | +40 to maximum Mana | +1 to Maximum Power Charges | 25% increased Spell Damage per Power Charge
+[Amulet] Foulborn The Aylardex | Agate Amulet | Allocates Heart of Thunder | You can apply an additional Curse | +76 to maximum Mana | +1 to Maximum Power Charges | 11% increased Mana Regeneration Rate per Power Charge | 80% increased Power Charge Duration | 1% of Damage is taken from Mana before Life per Power Charge | 40% reduced Critical Strike Chance per Power Charge | Eldritch Battery | Corrupted
+[Weapon 2] Font of Thunder | Mirrored Spiked Shield | You take 24% reduced Extra Damage from Critical Strikes | 445% increased Evasion and Energy Shield | 29% increased Mana Regeneration Rate | +50% chance to be Shocked | 40% of Cold Damage taken as Lightning Damage | 40% of Fire Damage taken as Lightning Damage | Corrupted
+[Body Armour] Foulborn Inpulsa's Broken Heart | Sadist Garb | +1 to Level of Socketed Gems | You take 50% reduced Extra Damage from Critical Strikes | Purity of Lightning has no Reservation | +77 to maximum Life | 16% increased Effect of Shock | Shocked Enemies you Kill Explode, dealing 5% of | their Life as Lightning Damage which cannot Shock | Unaffected by Shock | Corrupted
+[Boots] Ralakesh's Impatience | Riveted Boots | +15% to Cold Resistance | +22% to Chaos Resistance | 25% increased Movement Speed | Corrupted Blood cannot be inflicted on you | Count as having maximum number of Power Charges | simple ethos: why make the effort, when | you can simply mimic what others have?
+[Ring 2] Sol Gyre | Manifold Ring | +1 Prefix Modifier allowed | -2 Suffix Modifiers allowed | Implicit Modifiers Cannot Be Changed | 50% increased Prefix Modifier magnitudes | +46% to Global Critical Strike Multiplier | +16 to Evasion Rating | -88 to maximum Energy Shield | -164 to maximum Life | +243 to maximum Mana
+[Gloves] Maelstrom Knuckle | Paladin Gloves | Searing Exarch Item | Eater of Worlds Item | Inflict Lightning Exposure on Hit, applying -13% to Lightning Resistance | Shocks you inflict spread to other Enemies within 1.3 metres | +73 to maximum Mana | +53 to Intelligence | 110% increased Armour and Energy Shield | +46% to Lightning Resistance | 15% increased Stun and Block Recovery | +25 to Strength and Dexterity | Fractured Item
+[Graft 1] Rotting Skin | Aegis Tulgraft | Increases and Reductions to Light Radius also apply to Accuracy | Uses level 34 Preserving Stillness | Graftblood: 0/9899 | 10% chance to gain a Frenzy Charge when you Hit a Unique Enemy | 111% increased chance to find Growing Wombgifts | Skills used by this Graft have 31% increased Cooldown Recovery Rate | +4 to level of Skills used by this Graft | Corrupted
+[Flask 5] Abecedarian's Diamond Flask of Incision | 70% increased effect | Gains no Charges during Effect | 35% reduced Duration | 25% increased effect | 52% increased Critical Strike Chance during Effect
+[Helmet] Foulborn Mind of the Council | Harlequin Mask | +1 to Maximum Power Charges | 242% increased Evasion and Energy Shield | +16 to maximum Energy Shield | 10% chance to Shock | +20% chance to be Shocked | 30% of Lightning Damage is taken from Mana before Life | Attack Skills have Added Lightning Damage equal to 6% of maximum Mana | Lose 3% of Mana when you use an Attack Skill | 30% of Physical Damage is taken from Mana before Life | Corrupted
+[Ring 1] Demon Grip | Paua Ring | +30 to maximum Mana | +137 to Intelligence | -35 to maximum Energy Shield | +170 to maximum Mana | 150% increased Mana Regeneration Rate | -22% to Lightning Resistance
+[Graft 2] Shriveled Caress | Draining Eshgraft | Spell Skills have 10% increased Area of Effect | Uses level 30 Enervating Grasp | Graftblood: 0/9807 | 55% increased Lightning Damage | 24% increased Graftblood gained | Skills used by this Graft Gain 44% of Lightning Damage as Extra Chaos Damage
+[Belt] Foulborn Mageblood | Heavy Belt | +42 to Strength | +58 to Dexterity | +20% to Fire Resistance | +18% to Cold Resistance | Magic Utility Flasks cannot be Used | Magic Utility Flask Effects cannot be removed | Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you

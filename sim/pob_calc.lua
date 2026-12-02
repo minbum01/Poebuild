@@ -4,7 +4,7 @@ local xmlPath = arg[1]
 local f = assert(io.open(xmlPath, "rb"), "cannot open " .. tostring(xmlPath))
 local xmlText = f:read("*a"); f:close()
 
-dofile("HeadlessWrapper.lua")
+dofile((debug.getinfo(1, "S").source:sub(2):match("(.*/)") or "./") .. "headless.lua")
 loadBuildFromXML(xmlText, "sim")
 
 -- 기준 트리 버전 강제 (기본 3_30). POB_TREE=keep 이면 변환 안 함.

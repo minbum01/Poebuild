@@ -1,0 +1,27 @@
+# captainlance_vaal_flameblast_100mom_allflame  (https://pobb.in/i0ZevvIP02_v)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 95 tree 1
+  SKILL Helmet : Arcane Cloak, Automation, Cooldown Recovery, Convocation
+  SKILL Boots : Cooldown Recovery, Faster Casting, Pact of K'Tash, Frost Shield
+  SKILL Gloves : Elemental Army, Minion Life, Meat Shield, Raise Spectre
+  SKILL Body Armour : Vaal Flameblast of Celerity, Elemental Penetration, Increased Critical Damage, Vaal Sacrifice, Invert the Rules, Vaal Temptation
+  SKILL Weapon 1 : Faster Attacks, Shield Charge, Frostblink
+  SKILL Weapon 2 : Clarity, Eternal Blessing, Assassin's Mark
+  SKILL Boots : Approaching Flames
+  STATS {'TotalEHP': '325131.38578916', 'Life': '1', 'Mana': '7748', 'ManaUnreserved': '7748', 'EnergyShield': '2940', 'FullDPS': '0'}
+
+## Equipped items (active item set)
+[Flask 5] Abecedarian's Quicksilver Flask of Bog Moss | 70% increased effect | Gains no Charges during Effect | 36% reduced Duration | 25% increased effect | 54% chance to Avoid being Shocked during Effect
+[Weapon 1] Soul Weaver | Prophecy Wand | Shaper Item | Warlord Item | 8% increased Explicit Caster Damage Modifier magnitudes | 40% increased Spell Damage | 99% increased Spell Damage | 109% increased Spell Critical Strike Chance | +124 to maximum Mana | +1 to Level of all Spell Skill Gems | 20% chance to deal Double Damage while Focused | +30% Critical Strike Multiplier while a Rare or Unique Enemy is Nearby
+[Amulet] The Aylardex | Agate Amulet | Warlord Item | Hunter Item | Allocates Vigour | Allocates Ash, Frost and Storm | +24 to Strength and Intelligence | +60 to maximum Life | +82 to maximum Mana | +1 to Maximum Power Charges | 12% increased Mana Regeneration Rate per Power Charge | 100% increased Power Charge Duration | 1% of Damage is taken from Mana before Life per Power Charge | 40% reduced Critical Strike Chance per Power Charge
+[Helmet] Foulborn Mind of the Council | Harlequin Mask | 304% increased Evasion and Energy Shield | +21 to maximum Energy Shield | 11% chance to Shock | +16% chance to be Shocked | 37% of Lightning Damage is taken from Mana before Life | Attack Skills have Added Lightning Damage equal to 6% of maximum Mana | Lose 4% of Mana when you use an Attack Skill | 35% of Physical Damage is taken from Mana before Life | Corrupted
+[Weapon 2] Font of Thunder | Mirrored Spiked Shield | +5% chance to Suppress Spell Damage | 440% increased Evasion and Energy Shield | 41% increased Mana Regeneration Rate | +55% chance to be Shocked | 44% of Cold Damage taken as Lightning Damage | 42% of Fire Damage taken as Lightning Damage | Corrupted
+[Body Armour] Vortex Mantle | Sacred Chainmail | Shaper Item | Warlord Item | Grants +1 to Dexterity per 2% Quality | +1 to Level of Socketed Intelligence Gems | 12% increased Intelligence | +28 to maximum Energy Shield | +89 to maximum Mana | 8% additional Physical Damage Reduction | +1.88% to Spell Critical Strike Chance | 5% increased maximum Life | 8% increased maximum Mana
+[Gloves] Carrion Vise | Paladin Gloves | Warlord Item | Hunter Item | +60 to Intelligence | 12% increased Intelligence | +72 to maximum Mana | 16% increased Area of Effect | 20% increased Area Damage | Culling Strike | 25% increased Area of Effect if you've dealt a Culling Strike Recently | 60% increased Damage with Vaal Skills
+[Boots] Annihilation's Approach | Dragonscale Boots | +1 to Maximum Endurance Charges | Grants Level 20 Approaching Flames Skill | 90% increased Armour and Evasion | 30% increased Movement Speed | Cannot be Chilled | Cannot be Frozen | Take 6000 Fire Damage per Second while Flame-Touched | Gain Adrenaline when you become Flame-Touched | Lose Adrenaline when you cease to be Flame-Touched | Corrupted
+[Ring 1] Brimstone Knot | Cerulean Ring | Warlord Item | Hunter Item | 12% increased maximum Mana | +55 to Intelligence | +93 to maximum Mana | 18% increased maximum Mana | +1 to Minimum Endurance Charges | 15% increased Area of Effect | 3% chance to gain an Endurance Charge on Kill | 48% increased Mana Regeneration Rate
+[Ring 2] Kalandra's Touch | Ring | Reflects opposite Ring
+[Flask 3] Alchemist's Topaz Flask of Incision | 70% increased effect | Gains no Charges during Effect | 25% reduced Duration | 25% increased effect | 55% increased Critical Strike Chance during Effect
+[Flask 2] Abecedarian's Silver Flask of the Owl | 70% increased effect | Gains no Charges during Effect | 37% reduced Duration | 25% increased effect | 65% reduced Effect of Curses on you during Effect
+[Flask 1] Quartz Flask | Used when Charges reach full
+[Flask 4] Dabbler's Diamond Flask of Tenaciousness | 70% increased effect | Gains no Charges during Effect | 28% reduced Duration | 25% increased effect | 54% Chance to Avoid being Stunned during Effect
+[Belt] Mageblood | Heavy Belt | +42 to Strength | +60 to Dexterity | +21% to Fire Resistance | +17% to Cold Resistance | Magic Utility Flasks cannot be Used | Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you | Magic Utility Flask Effects cannot be removed | Foil Unique (Sunset)

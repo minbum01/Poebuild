@@ -1,5 +1,5 @@
 -- PoB 자체 테스트 빌드(spec/TestBuilds)를 계산해 저장된 기대값과 비교 (cwd = PoB/src)
-dofile("HeadlessWrapper.lua")
+dofile((debug.getinfo(1, "S").source:sub(2):match("(.*/)") or "./") .. "headless.lua")
 local lfs = require "lfs"
 local total, bad = 0, 0
 local function walk(path)
