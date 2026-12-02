@@ -284,3 +284,27 @@
 > Inspired Oppression [cluster/keystone] :: 20% increased Elemental Damage / 30% increased Mana Regeneration Rate if you have Frozen an Enemy Recently / 30% increased Mana Regeneration Rate if you have Shocked an Enemy Recently / 10% increased Effect of Non-Damaging Ailments
 > Mind Over Matter [cluster/keystone] :: 40% of Damage is taken from Mana before Life
 > Chaos Inoculation [cluster/keystone] :: Maximum Life becomes 1, Immune to Chaos Damage
+
+## Additional uniques seen in KBoC builds (poedb, verbatim; fetched 2026-12-02)
+### Whispers of Infinity (https://poedb.tw/us/Whispers_of_Infinity) — amulet in almost every KBoC Necromancer PoB
+> implicitMod: (20—30)% faster start of Energy Shield Recharge
+> explicitMod: (5—10) to (20—25) Added Attack Chaos Damage per 100 Maximum Mana
+> explicitMod: +(50—100) to maximum Energy Shield
+> explicitMod: (40—60)% reduced maximum Mana
+> explicitMod: Skills Cost Energy Shield instead of Mana or Life
+### Zana's Ingenuity (https://poedb.tw/us/Zanas_Ingenuity)
+> implicitMod: +(8—10)% to all Elemental Resistances
+> explicitMod: (5—15)% increased Attack Speed / 20% increased maximum Energy Shield / (-15—15)% to all Elemental Resistances / [Two random modifiers]
+### Memory Vault (https://poedb.tw/us/Memory_Vault)
+> explicitMod: +(130—160) to maximum Energy Shield / +(150—200) to maximum Mana / (30—40)% increased Mana Regeneration Rate / +(20—30)% to Fire Resistance / 20% reduced Reservation Efficiency of Skills / 1% increased Armour per 50 Reserved Mana
+### Grace of the Goddess (https://poedb.tw/us/Grace_of_the_Goddess)
+> implicitMod: (36—40)% increased Spell Damage
+> explicitMod: (300—350)% increased Physical Damage / Gain (10—50)% of Physical Damage as Extra Fire Damage / Gain (10—50)% of Physical Damage as Extra Cold Damage / Gain (10—50)% of Physical Damage as Extra Lightning Damage / +1 to maximum number of Sacred Wisps / +1 to number of Sacred Wisps Summoned
+### The Unblinking Eye (https://poedb.tw/us/The_Unblinking_Eye)
+> explicitMod: Increases and Reductions to your Evasion Rating also apply to your Spell Damage (divergent: "... at 50% of their value")
+
+## Foulborn/“mutated” and vestigial mods actually seen in 3.29 PoBs/pages (verbatim from the build pages)
+- Uberjager 3.29 (web/poebuilds_uberjager_kboc_mana_guardian_329.md): "Foulborn Cloak of Defiance … +143 to maximum Mana | Regenerate 1% of Mana per second | Mind Over Matter | Gain 20% of Maximum Mana as Extra Maximum Energy Shield mutated"
+- Uberjager helmet Memory Vault: "Increases and Reductions to your Evasion Rating also apply to your Spell Damage at 50% of their value vestigial"
+- Uberjager shield Lycosidae: "Recover Energy Shield equal to 1% of Armour when you Block vestigial"
+- SebK 3.29 weapon (builds/sebk_manastack_frostmage_329.summary.txt): The Golden Charlatan "+1 to maximum Mana per 2 Intelligence"
