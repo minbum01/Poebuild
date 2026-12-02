@@ -41,10 +41,49 @@ ops.toggle = function(o) local g = group(o.group); if g then g.enabled = o.enabl
 ops.gem = function(o)
   local g = group(o.group); if not g then return false end
   g.gemList[o.index] = { nameSpec = o.name, level = o.level or 20, quality = o.quality or 20, enabled = true, enableGlobal1 = true, enableGlobal2 = true, count = 1 }
-  return true
+  build.skillsTab:ProcessSocketGroup(g)
+  return g.gemList[o.index].gemData ~= nil
 end
 ops["node+"] = function(o) for _, n in pairs(build.spec.nodes) do if (n.dn == o.name or n.id == o.id) and n.path and not n.alloc then build.spec:AllocNode(n) return true end end return false end
 ops["node-"] = function(o) for _, n in pairs(build.spec.nodes) do if (n.dn == o.name or n.id == o.id) and n.alloc then build.spec:DeallocNode(n) return true end end return false end
+ops.jewel = function(o)  -- {op="jewel", match="Watcher's Eye"|node=id, raw}
+  local it, ps = build.itemsTab, build.spec
+  local node = o.node
+  if not node then for nid, iid in pairs(ps.jewels) do local item = it.items[iid]; if item and item.title and item.title:find(o.match, 1, true) then node = nid end end end
+  if not node then return false end
+  if not ps.nodes[node].alloc then ps:AllocNode(ps.nodes[node]) end
+  it:PopulateSlots()
+  if o.raw == "" then it.sockets[node]:SetSelItemId(0) return true end
+  it:CreateDisplayItemFromRaw(o.raw, true); local item = it.displayItem; if not item then return false end
+  it:AddDisplayItem(true); it.sockets[node]:SetSelItemId(item.id); return true
+end
+ops.addgroup = function(o)
+  local lines = { "Label: " .. o.label, o.slot and ("Slot: " .. o.slot) or "" }
+  for _, g in ipairs(o.gems) do lines[#lines + 1] = g .. " 20/20 1" end
+  build.skillsTab:PasteSocketGroup(table.concat(lines, "\n")); return true
+end
+ops.fill = function(o)  -- {op="fill", pattern="maximum mana"} 남는 포인트를 마나 notable(점수/경로비용)로
+  local ps = build.spec
+  local budget = (build.characterLevel or 95) - 1 + 23 - (o.reserve or 0)
+  local function val(t) local v = 0
+    for n in t:gmatch("(%d+)%% increased maximum Mana") do v = v + tonumber(n) end
+    for n in t:gmatch("%+(%d+) to maximum Mana") do v = v + tonumber(n) / 20 end
+    return v end
+  local added = 0
+  while true do
+    local used = ps:CountAllocNodes()
+    local best, bs
+    for _, n in pairs(ps.nodes) do
+      if (n.type == "Notable" or n.type == "Normal") and not n.ascendancyName and not n.alloc and n.path and used + #n.path <= budget then
+        local v = val(table.concat(n.sd or {}, " / "))
+        if v > 0 and (not bs or v / #n.path > bs) then best, bs = n, v / #n.path end
+      end
+    end
+    if not best then break end
+    ps:AllocNode(best); added = added + 1
+  end
+  return true
+end
 ops.config = function(o) build.configTab.input[o.key] = o.value; return true end
 
 local types = { "Physical", "Lightning", "Cold", "Fire", "Chaos" }

@@ -32,3 +32,10 @@
 - pobarchives snippet: "the point of getting 100% mind over matter is the ability to take both chaos inoculation ... and divine flesh for 50% ele to chaos conversion at the same time. Normally this wouldn't be possible because you have 1 life from CI and damage bypasses energy shield from divine flesh." Another: MoM breakdown "40% keystone, 21% body armour, 11% Aylardex, 10% Hierophant, 10% watch's eye, 5% helmet, 3% TWWT"; "biggest weakness is the lack of physical mitigation".
 - Forum 3317015 comments: Power Siphon of the Archmage "really bad added damage effectiveness from added lightning damage other than the base gem"; some recommend regular Power Siphon for crit builds.
 - 3.30 = "Covens of Umbra" league (Fates/Viscera/Wickerman mechanic; scarabs removed). 3.29 = Allflame (per poebuilds.cc / guide credits).
+
+## Update 2026-12-02 (second pass, mana-stack / KBoC survey)
+- reddit (old.reddit.com / www.reddit.com search.json): 403 — no reddit data.
+- poewiki.net: still Anubis "Access Denied" via WebFetch; poedb pages mirror the "Community Wiki" text (used instead).
+- poebuilds.cc listing filters work via curl: `/poe1?skill=<Skill+Name>&league=covens|allflame|mirage` (exact transfigured names like "Kinetic Blast of Clustering" return 0 cards — use base name "Kinetic Blast"), and `/poe1/<class>/<ascendancy>?league=…`.
+- Lead not fetched: pobarchives "[PoE 3.30] Kinetic Blast Hierophant Manastack" (SelfDestruct, ~24.5K EHP) https://pobarchives.com/build/dmcNBKm8 (403); mobalytics/poe-vault guides not fetched.
+- Lead (search snippet only): poebuilds.cc "[POE 3.27] Res/Mana stack Kinetic Blast of Clustering Hierophant: Week 1 Overview" https://www.poebuilds.cc/poe1/build/37Oq_ZluqD8 (SebK, 3.27 — not fetched; Piousqd 3.27 compilation already covers the 3.27 res-stack variant).

@@ -1,0 +1,104 @@
+{
+ "ops": [
+  {
+   "op": "gem",
+   "group": "Main",
+   "index": 2,
+   "name": "Awakened Vicious Projectiles"
+  },
+  {
+   "op": "gem",
+   "group": "Main",
+   "index": 4,
+   "name": "Awakened Added Fire Damage"
+  },
+  {
+   "op": "gem",
+   "group": "Main",
+   "index": 5,
+   "name": "Faster Attacks"
+  },
+  {
+   "op": "implicit",
+   "slot": "Amulet",
+   "line": "+1 to Minimum Frenzy Charges"
+  },
+  {
+   "op": "implicit",
+   "slot": "Belt",
+   "line": "6% increased Dexterity"
+  },
+  {
+   "op": "implicit",
+   "slot": "Belt",
+   "line": "6% increased Intelligence"
+  },
+  {
+   "op": "implicit",
+   "slot": "Boots",
+   "line": "6% increased Action Speed"
+  },
+  {
+   "op": "implicit",
+   "slot": "Gloves",
+   "line": "Curse Enemies with Enfeeble on Hit"
+  },
+  {
+   "op": "implicit",
+   "slot": "Helmet",
+   "line": "+2% to maximum Lightning Resistance"
+  },
+  {
+   "op": "implicit",
+   "slot": "Ring 1",
+   "line": "10% increased Attack Speed"
+  },
+  {
+   "op": "implicit",
+   "slot": "Weapon 1",
+   "line": "Damage Penetrates 10% Elemental Resistances"
+  },
+  {
+   "op": "implicit",
+   "slot": "Weapon 2",
+   "line": "+1 to Minimum Frenzy Charges"
+  },
+  {
+   "op": "anoint",
+   "line": "Allocates Fusillade"
+  }
+ ],
+ "log": [
+  "pass0 slot2 -> Awakened Vicious Projectiles: DPS 627,650",
+  "pass0 slot4 -> Awakened Added Fire Damage: DPS 675,124",
+  "pass0 slot5 -> Faster Attacks: DPS 956,355",
+  "corrupt Amulet: +1 to Minimum Frenzy Charges: DPS 1,017,144 EHP 36,602",
+  "corrupt Belt: 6% increased Dexterity / 6% increased Intelligence: DPS 1,028,565 EHP 37,089",
+  "corrupt Body Armour: 6% reduced Lightning Damage taken: DPS 1,028,565 EHP 37,675",
+  "corrupt Boots: 6% increased Action Speed: DPS 1,090,279 EHP 37,675",
+  "corrupt Gloves: Curse Enemies with Enfeeble on Hit: DPS 1,090,279 EHP 42,097",
+  "corrupt Helmet: +2% to maximum Lightning Resistance: DPS 1,090,279 EHP 42,861",
+  "corrupt Ring 1: 10% increased Attack Speed: DPS 1,146,184 EHP 42,861",
+  "corrupt Weapon 1: Damage Penetrates 10% Elemental Resistances: DPS 1,221,759 EHP 42,861",
+  "corrupt Weapon 2: +1 to Minimum Frenzy Charges: DPS 1,299,617 EHP 42,861",
+  "anoint 도유 Fusillade: DPS 1,567,945 EHP 42,861"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 9,
+   "Crit": 16.185,
+   "DPS": 1567945.3381037,
+   "EHP": 42861.375584954,
+   "Mana": 8230,
+   "ManaUnreserved": 7765,
+   "MoMraw": 103,
+   "Phys": 10187,
+   "leak": 0,
+   "minHit": 10187
+  },
+  "name": "FINAL",
+  "ok": true
+ },
+ "note": "몸통 타락 제거: 타락 고정옵션은 Exarch 고정옵션(MoM 14%)을 덮어씀. Helmet/Ring1 은 이중타락(고정옵션 2개) 전제."
+}

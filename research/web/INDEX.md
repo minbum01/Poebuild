@@ -30,3 +30,59 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | zorker_psota_ballista_327_archive | https://pobb.in/jwzG5DOy_sPj | forum_mom_crit_power_siphon_totem_zorker.md |
 | zorker_psota_ballista_327_day3 | https://pobb.in/B1wDJV1olbbo | forum_mom_crit_power_siphon_totem_zorker.md |
 | odealo_psota_ballista_328 | https://pobb.in/8bTsKr5A6Hyh | odealo_power_siphon_archmage_hierophant_328.md |
+
+## Added 2026-12-02 (mana-stack / KBoC survey — see ../manastack_kboc_survey.md)
+
+| File | Source URL | Content |
+|---|---|---|
+| poebuilds_allie_kboc_manastack_wander_hiero_328.md | https://www.poebuilds.cc/poe1/build/Yst0bX_9g1g | Allie "Mana Stacking Wander" KBoC Hierophant 3.28 (CI, ES 19.5k, Mana 9.4k, 38.4M "Full DPS"), full gear text, pobb RjSOOkPuyCkM |
+| poebuilds_primo_hcssf_kboc_hiero_328.md / _b.md | https://www.poebuilds.cc/poe1/build/_s0K9mccj9U , /gcnMfmIIZF8 | Primo Plays Poe HCSSF / Gauntlet KBoC Hierophant (low-budget, act/early sets) |
+| poebuilds_lifewithoutpants_kboc_necro_330.md | https://www.poebuilds.cc/poe1/build/X3tQg3Jg87w | 3.30 KBoC Necromancer league starter |
+| poebuilds_timenjoysgnocchis_kboc_330.md | https://www.poebuilds.cc/poe1/build/MS-FJCFHv_g | 3.30 KBoC Necromancer (Aegis Aurora, Whispers of Infinity) |
+| poebuilds_kingyx_kboc_necro_329.md | https://www.poebuilds.cc/poe1/build/izbDiHte8CA | 3.29 KBoC Necromancer |
+| poebuilds_dapperdd_kboc_scion_329.md | https://www.poebuilds.cc/poe1/build/sxdLKjRQduE | 3.29 KBoC Reliquarian (Unblinking Eye) |
+| poebuilds_raychich_kboc_breach_328.md | https://www.poebuilds.cc/poe1/build/9gEf0lx76LU | 3.28 KBoC Necro "200% rarity" breach farmer |
+| poebuilds_ben_kboc_necro_328.md | https://www.poebuilds.cc/poe1/build/JA_O1iWaO1w | Ben_PoE 3.28 KBoC Necro |
+| poebuilds_lokati_kboc_necro_328.md / poebuilds_lokati_kboc_gladiator_328.md | https://www.poebuilds.cc/poe1/build/nriJiRg1xwE , /pTSxfuEvPHo | Lokati 3.28 KBoC Necro (27.3M Full) / Gladiator (10.6M Full) |
+| poebuilds_k2gaming_kinetic_occultist_329.md | https://www.poebuilds.cc/poe1/build/6f7fIK8yrWQ | K2Gaming Kinetic Bolt/Blast Occultist "80M DPS, 10k ES" |
+| poebuilds_uberjager_kboc_mana_guardian_329.md | https://www.poebuilds.cc/poe1/build/1zDC1e9I218 | Uberjager 3.29 KBoC Mana Guardian (Mana 13.6k, ES 11.4k, eHP 207k, 2.7M hit DPS); gear verbatim incl. Foulborn Cloak of Defiance + vestigial mods; poe.ninja only (no pobb) |
+| poebuilds_mas0ny1_kboc_inquisitor_fanaticism_329.md | https://www.poebuilds.cc/poe1/build/uUfmhwrvJVs | mas0ny1 3.29 KBoC Inquisitor (Grace of the Goddess + Indigon) |
+| poebuilds_sebk_manastack_frostmage_329.md | https://www.poebuilds.cc/poe1/build/MWfLg7-n-kI | SebK 3.29 "Mana Stack Charlatan Frostmage" Hierophant (Mana 18.2k, ES 17.5k, 128M hit DPS; The Golden Charlatan, Indigon) |
+| poebuilds_mas0ny1_manastack_ragevortex_hiero_328.md | https://www.poebuilds.cc/poe1/build/0GRHy5lBRvQ | mas0ny1 3.28 Mana Stack Rage Vortex Hierophant (Foulborn MotC, Mana 9.9k) |
+| poebuilds_dapperdd_shocknova_archmage_hiero_328.md / poebuilds_dapperdd_cracklinglance_archmage_hiero_330.md | https://www.poebuilds.cc/poe1/build/TmfDAwCsEA4 , /vYTrCTsUxm0 | DapperDD Archmage Hierophant Shock Nova (3.28) / Crackling Lance (3.30) — life + MoM mana stack |
+| poebuilds_kingdomtwelve_shocknova_manastack_328.md, poebuilds_buffalobaron_manaman_shocknova_328.md, poebuilds_dslily_shocknova_archmage_hiero_328.md, poebuilds_conner_mjolner_archmage_hiero_328.md, poebuilds_bigducks_spark_archmage_hiero_329.md | https://www.poebuilds.cc/poe1/build/VGW8xkRQXFw , /jY843iVmmKc , /OCNfwnd8Glk , /cBEE1nObKeU , /DpHXNVNeH88 | Other Archmage/mana-stack Hierophants (several PoBs are early/leveling sets) |
+| poedb_vestigial_uniques.md | https://poedb.tw/us/Vestigial (+Version_3.29.0, 3.29.2, Variant_Rarity) | Vestigial unique list (source mod → vestigial mod), patch-note text on Enshrouded/Crystal of Permutation; Replica Kaom's Heart = SOURCE "+500 to maximum Mana" → vestigial "+150 to maximum Mana" |
+| poedb_kinetic_blast_base_overlap.md | https://poedb.tw/us/Kinetic_Blast | Base Kinetic Blast gem + version history + Community Wiki on explosion overlap ("only one projectile per attack can contact any enemy at a time", walls, AoE doesn't raise overlap) |
+| forum_kboc_feedback_3499377.md | https://www.pathofexile.com/forum/view-thread/3499377 | Player feedback thread (2024) on KBoC overlap / single target |
+| poedb_eldritch_battery_mana_loss.md | https://poedb.tw/us/Eldritch_Battery , https://www.pathofexile.com/forum/view-thread/3811740 | EB keystone + wiki mechanics; forum: "Mana burn is not damage, it is loss" / "not a cost" |
+| invert_the_rules_order_u4n_pob.md | https://www.u4n.com/news/poe-invert-the-rules-support-exceptional-gem-build-328.html + local PoB CalcOffence.lua | "Inversion is calculated before penetration"; PoB code order (curses/exposure → invert → penetration) |
+| poedb_mana_stacking_items_notables.md | https://poedb.tw/us/<item> (many) + local PoB tree data | Verbatim mods: Indigon, (Foulborn) Choir of the Storm, Eyes of the Greatwolf, The Golden Charlatan, Healthy Mind, Mindspiral, Omeyocan, Dream Fragments, Shavronne's Revelation/Wrappings, Replica Kaom's Heart, Cloak of Defiance, Whispers of Infinity, Memory Vault, Unnatural Instinct, Thread of Hope, Megalomaniac, timeless jewels, Arcane Cloak, Transfiguration of Mind; Hierophant/Inquisitor/Elementalist & mana notables; cluster mana notables |
+
+## research/builds added 2026-12-02 (each: .txt raw code, .xml decoded, .calc.json = `sim/pob.py calc --tree keep --json`, .summary.txt; some also .mana_sources.txt = PoB modDB tabulation of Mana/Int sources)
+
+| Slug | pobb.in | Found in |
+|---|---|---|
+| allie_kboc_manastack_wander_hiero_328 | https://pobb.in/RjSOOkPuyCkM | poebuilds_allie_kboc_manastack_wander_hiero_328.md |
+| primo_hcssf_kboc_hiero_328 | https://pobb.in/-3MSLwr1vZUN | poebuilds_primo_hcssf_kboc_hiero_328.md |
+| primo_hcssf_kboc_hiero_328_b | https://pobb.in/uuxk_WxwGXZ7 | poebuilds_primo_hcssf_kboc_hiero_328_b.md |
+| lifewithoutpants_kboc_necro_330 | https://pobb.in/CsD-RQ1tO9tX | poebuilds_lifewithoutpants_kboc_necro_330.md |
+| timenjoysgnocchis_kboc_330 | https://pobb.in/mKBO1UbFLlKF | poebuilds_timenjoysgnocchis_kboc_330.md |
+| kingyx_kboc_necro_329 | https://pobb.in/nJCQ4tg_sqZP | poebuilds_kingyx_kboc_necro_329.md |
+| dapperdd_kboc_scion_329 | https://pobb.in/FFVQ5s4IZTgS | poebuilds_dapperdd_kboc_scion_329.md |
+| raychich_kboc_breach_328 | https://pobb.in/6Fm3RG5U_fFE | poebuilds_raychich_kboc_breach_328.md |
+| ben_kboc_necro_328 | https://pobb.in/CRUm8mjyJeRL | poebuilds_ben_kboc_necro_328.md |
+| lokati_kboc_necro_328 | https://pobb.in/daO1-0izdWZu | poebuilds_lokati_kboc_necro_328.md |
+| lokati_kboc_gladiator_328 | https://pobb.in/DT2RYBVL0DqD | poebuilds_lokati_kboc_gladiator_328.md |
+| k2gaming_kinetic_occultist_329 | https://pobb.in/25Z2i0mLUbXQ | poebuilds_k2gaming_kinetic_occultist_329.md |
+| mas0ny1_kboc_inquisitor_fanaticism_329 | https://pobb.in/oEXj5hRfhFIt | poebuilds_mas0ny1_kboc_inquisitor_fanaticism_329.md |
+| sebk_manastack_frostmage_329 | https://pobb.in/HbzcA91xoUbG | poebuilds_sebk_manastack_frostmage_329.md |
+| mas0ny1_manastack_ragevortex_hiero_328 | https://pobb.in/Yto0vKfgD7Cq | poebuilds_mas0ny1_manastack_ragevortex_hiero_328.md |
+| dapperdd_shocknova_archmage_hiero_328 | https://pobb.in/rl89qktsF_uk | poebuilds_dapperdd_shocknova_archmage_hiero_328.md |
+| dapperdd_cracklinglance_archmage_hiero_330 | https://pobb.in/NwvZ7eWTSqqJ | poebuilds_dapperdd_cracklinglance_archmage_hiero_330.md |
+| kingdomtwelve_shocknova_manastack_328 | https://pobb.in/Tp1Eo7kBGN9I | poebuilds_kingdomtwelve_shocknova_manastack_328.md |
+| buffalobaron_manaman_shocknova_328 | https://pobb.in/3fizVOC0XET9 | poebuilds_buffalobaron_manaman_shocknova_328.md |
+| dslily_shocknova_archmage_hiero_328 | https://pobb.in/odToShUjixtW | poebuilds_dslily_shocknova_archmage_hiero_328.md |
+| conner_mjolner_archmage_hiero_328 | https://pobb.in/2IlgEgPLfNXo | poebuilds_conner_mjolner_archmage_hiero_328.md |
+| bigducks_spark_archmage_hiero_329 | https://pobb.in/oLWVUO1gqaMo | poebuilds_bigducks_spark_archmage_hiero_329.md |
+| (existing) piousqd_*, askuller7_*, zorker_* | — | `.mana_sources.txt` added for piousqd ×3, askuller7, zorker_endgame100 |
+| piousqd_kboc_hiero_ci_1221 / 1213 .variant_nofix(.choir25).xml | (derived) | piousqd_variants_README.txt — author's '#POB fix' removed; Foulborn Choir 3.28 nerf emulated |
