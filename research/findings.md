@@ -16,8 +16,8 @@
 - [확인] Lightning Coil 흔적: "25% of Physical Damage from Hits taken as Lightning Damage" (`Data/ModItemExclusive.lua` DivergentPhysicalDamageTakenAsLightningPercentUniqueBodyStrDex2)
 
 ## 마나로 받기(MoM) 공급원 전수 검색 결과 (`sim/lookup.py grep "taken from Mana before Life"`)
-MoM 40, Divine Guidance 10, Watcher's Eye Clarity 6-10, Aylardex 충전당 1, 투구 타락 3-5,
-Shaper/Elevated 몸통 5-15 (몸통 고유라 불가), Exarch 몸통 5-14 (불가), Focus 조건 11-22 (버튼 필요 → 제외),
+MoM 40, Divine Guidance 10, Watcher's Eye Clarity 6-10, Aylardex 충전당 1,
+**[정정 2026-12-02] 가중치 0 = 3.30 획득 불가 추정:** 투구 타락 3-5 (`ModCorrupted.lua` weightVal {0,0}), Shaper/Elevated 몸통 5-15 (`ModExplicit.lua:1962,3813` body_armour_shaper weight 0, 삭제된 반사 옵션들과 같이 0), Exarch 몸통 5-14 (weight 0). Focus 조건 11-22 (버튼 필요 → 제외),
 Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8%는 Ascendant 전용(템플러 불가).
 
 ## 메커니즘
