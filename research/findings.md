@@ -69,3 +69,9 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - 새 홈 2개: 전 후보 손해(경로비용으로 DPS -18%). Bastion of Hope EHP 168k, Augury of Penitence DPS 1.39M.
 - GS(원소피해·격분) 자리 대체: 최소 권능 8 → 충전 최소 시 누수 2% → 탈락. Bastion of Hope 는 EHP 179k(+24%).
 - 결론: 주얼 홈이 MoM 유지/마나에 묶여 현재 자리 없음. 최소 권능 +2 를 다른 곳에서 확보하면 재검토.
+
+## Glorious Vanity 시드 검색 + Impossible Escape (2026-12-02, 사용자 아이디어)
+- 도구: sim/gv_seed_search.lua — PoB LUT(`data.readLUT`) 조회로 시드 100~8000 전체(7,901개) 반경 노드 변화 점수화, 24초. (PoB "Find Timeless Jewel" 와 같은 방식)
+- 상위: seed 483 (Ritual of Memory 마나 +19/22/21%), 4428, 7376, 3954 등. "Ritual of Memory: (17-23)% increased maximum Mana / (15-22)% increased Mana Regeneration Rate"
+- Impossible Escape(Eternal Youth) 반경 Small(960): 후보 마나 notable 대부분 1000~2100 거리 → 반경 밖. IE 효과 작음. → Thread of Hope 검토 필요.
+- 현재 트리는 seed 1000 에 맞춰짐(예: Thaumaturgical Protection 은 seed 1000 의 정복 노드) → 시드 교체 시 트리 재최적화 필요. gv_seed_full.sh 로 비교 중.
