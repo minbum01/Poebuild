@@ -35,6 +35,17 @@ local function addLine(slot, line, extra)
   return setItem(slot, item:BuildRaw())
 end
 ops.implicit = function(o) return addLine(o.slot, o.line) end
+-- 타락 = 고정옵션 전체 교체 (최대 2줄, 이중 타락). 고유의 원래 고정옵션도 사라짐.
+ops.implicits = function(o)
+  local raw = slotRaw(o.slot); if not raw then return false end
+  if #o.lines > 2 then return false end
+  local item = new("Item"):Item(raw)
+  item.implicitModLines = {}
+  for _, l in ipairs(o.lines) do table.insert(item.implicitModLines, { line = l }) end
+  item.corrupted = true
+  item:BuildAndParseRaw()
+  return setItem(o.slot, item:BuildRaw())
+end
 ops.anoint = function(o) return addLine("Amulet", o.line, { crafted = true }) end
 ops.item = function(o) return setItem(o.slot, o.raw) end
 ops.toggle = function(o) local g = group(o.group); if g then g.enabled = o.enabled end return g ~= nil end

@@ -1,0 +1,96 @@
+{
+ "ops": [
+  {
+   "op": "gem",
+   "group": "Main",
+   "index": 4,
+   "name": "Awakened Elemental Focus"
+  },
+  {
+   "op": "implicit",
+   "slot": "Amulet",
+   "line": "10% increased Attack Speed"
+  },
+  {
+   "op": "implicit",
+   "slot": "Belt",
+   "line": "12% increased Attack Speed during any Flask Effect"
+  },
+  {
+   "op": "implicit",
+   "slot": "Body Armour",
+   "line": "50% increased Damage"
+  },
+  {
+   "op": "implicit",
+   "slot": "Boots",
+   "line": "6% increased Action Speed"
+  },
+  {
+   "op": "implicit",
+   "slot": "Gloves",
+   "line": "10% increased Attack Speed"
+  },
+  {
+   "op": "implicit",
+   "slot": "Helmet",
+   "line": "+2% to maximum Lightning Resistance"
+  },
+  {
+   "op": "implicit",
+   "slot": "Ring 1",
+   "line": "25% increased Damage"
+  },
+  {
+   "op": "implicit",
+   "slot": "Weapon 1",
+   "line": "Damage Penetrates 10% Elemental Resistances"
+  },
+  {
+   "op": "implicit",
+   "slot": "Weapon 2",
+   "line": "30% increased Chance to Block"
+  },
+  {
+   "op": "anoint",
+   "line": "Allocates Elder Power"
+  }
+ ],
+ "log": [
+  "pass0 slot4 -> Awakened Elemental Focus: DPS 1,465,066",
+  "corrupt Amulet: 10% increased Attack Speed: DPS 1,513,995 EHP 102,828",
+  "corrupt Belt: 12% increased Attack Speed during any Flask Effect: DPS 1,572,711 EHP 102,828",
+  "corrupt Body Armour: 50% increased Damage: DPS 1,675,625 EHP 102,828",
+  "corrupt Boots: 6% increased Action Speed: DPS 1,770,471 EHP 102,828",
+  "corrupt Gloves: 10% increased Attack Speed: DPS 1,825,553 EHP 102,828",
+  "corrupt Helmet: +2% to maximum Lightning Resistance: DPS 1,825,553 EHP 105,991",
+  "corrupt Ring 1: 25% increased Damage: DPS 1,881,598 EHP 105,991",
+  "corrupt Weapon 1: Damage Penetrates 10% Elemental Resistances: DPS 2,020,710 EHP 105,991",
+  "corrupt Weapon 2: 30% increased Chance to Block: DPS 2,020,710 EHP 110,630",
+  "anoint 도유 Elder Power: DPS 2,309,647 EHP 110,630"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 12,
+   "Crit": 24.19,
+   "DPS": 2309647.3981,
+   "EHP": 110629.95027225,
+   "EHPmin": 110629.95027225,
+   "Leech": 0,
+   "Mana": 8544,
+   "ManaUnreserved": 8079,
+   "Manual": 1069.008192,
+   "MoMraw": 72,
+   "Net": 232.091808,
+   "Phys": 11520,
+   "Regen": 1301.1,
+   "Speed": 8.3412,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 11520
+  },
+  "name": "FINAL",
+  "ok": true
+ }
+}
