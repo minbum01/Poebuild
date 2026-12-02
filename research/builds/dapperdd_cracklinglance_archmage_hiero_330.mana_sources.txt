@@ -1,0 +1,37 @@
+# PoB mana/int source breakdown for dapperdd_cracklinglance_archmage_hiero_330 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=6966 Int=285 ES=4667
+Mana BASE    616.0  Base | Mana
+Mana BASE    172.0  Item:34:New Item, Profane Wand | Mana
+Mana BASE    142.0  Intelligence | Mana
+Mana BASE    114.0  Item:26:Mindspiral, Aventail Helmet | Mana
+Mana BASE    101.0  Item:31:Skyforth, Sorcerer Boots | Mana
+Mana BASE     80.0  Item:13:Enthralling Sight, Hypnotic Eye Jewel | Mana
+Mana BASE     71.0  Item:38:New Item, Jade Amulet | Mana
+Mana BASE     70.0  Item:11:Foe Hand, Conjurer Gloves | Mana
+Mana BASE     70.0  Item:16:New Item, Ghastly Eye Jewel | Mana
+Mana BASE     64.0  Item:20:Entropy Veil, Twilight Regalia | Mana
+Mana BASE     45.0  Tree:Mana | Mana
+Mana BASE     40.0  Item:35:Berek's Respite, Two-Stone Ring | Mana
+Mana BASE     21.0  Item:10:Soul Spiral, Amethyst Ring | Mana
+Mana BASE     14.0  Tree:Damage and Mana | Mana
+Mana INC     60.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Divine Guidance | Mana
+Mana INC     24.0  Tree:Mana Regeneration, Mana | Mana
+Mana INC     22.0  Tree:Righteous Decree | Mana
+Mana INC     20.0  Tree:Prodigal Perfection | Mana
+Mana INC     20.0  Tree:Deep Thoughts | Mana
+Mana INC     20.0  Tree:Scintillating Idea | Mana
+Mana INC     20.0  Tree:Mana and Mana Cost Efficiency | Mana
+Mana INC     18.0  Tree:Energy Shield and Mana | Mana
+Mana INC     18.0  Tree:Dynamo | Mana
+Mana INC     16.0  Tree:Mana and Arcane Surge Effect | Mana
+Mana INC     16.0  Tree:Insightfulness | Mana
+Mana INC     15.0  Tree:Arcane Capacitor | Mana
+Mana INC     15.0  Tree:Battle Rouse | Mana
+Mana INC     10.0  Tree:Mana and Guard Skill Cooldown Recovery | Mana
+Mana INC      6.0  Item:37:Watcher's Eye, Prismatic Jewel | Mana
+Int BASE    190.0  Tree:Intelligence | Int
+Int BASE     42.0  Item:20:Entropy Veil, Twilight Regalia | Int
+Int BASE     23.0  Base | Int
+Int BASE     20.0  Tree:Deep Thoughts | Int
+Int BASE     10.0  Tree:Retribution | Int

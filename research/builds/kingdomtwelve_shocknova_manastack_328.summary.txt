@@ -1,0 +1,32 @@
+# kingdomtwelve_shocknova_manastack_328  (https://pobb.in/Tp1Eo7kBGN9I)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 87
+  tree spec title: None ; treeVersion 3_27
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Boots : Frost Shield, More Duration, Sigil of Power, Increased Area of Effect
+  SKILL Helmet : Haste, Eternal Blessing
+  SKILL Helmet : Clarity, Arrogance
+  SKILL Weapon 2 : Arcanist Brand, Conductivity, Elemental Weakness
+  SKILL Body Armour : Archmage, Faster Casting, Spell Echo, Arcane Surge, Lightning Penetration
+  SKILL Gloves : Automation, More Duration, Arcane Surge, Arcane Cloak
+  SKILL Weapon 1 : Frostblink of Wintry Blast, Archmage, Spell Echo
+  STATS {"CombinedDPS": 419889.02246767, "CritChance": 9.3, "EnergyShield": 3077, "FullDPS": 0, "Life": 2225, "Mana": 6616, "ManaUnreserved": 6616, "Speed": 4.6588235294118, "TotalDPS": 419440.06973647, "TotalEHP": 24919.542886797}
+
+## Equipped items (active item set)
+[Flask 2] Quicksilver Flask of Tree Moss | Used when Charges reach full | 34% chance to Avoid being Shocked during Effect
+[Weapon 1] Tempest Edge | Tornado Wand | Adds 3 to 79 Lightning Damage to Spells and Attacks | 76% increased Spell Damage | Adds 25 to 57 Fire Damage to Spells | 20% increased Global Accuracy Rating | 27% increased Cast Speed | +33 to maximum Mana | 35% increased Mana Regeneration Rate | 15% increased Light Radius
+[Amulet] Atziri's Foible | Paua Amulet | Allocates Mind Drinker | 28% increased Mana Regeneration Rate | +100 to maximum Mana | 21% increased maximum Mana | 97% increased Mana Regeneration Rate | Items and Gems have 25% reduced Attribute Requirements
+[Helmet] Mindspiral | Aventail Helmet | +118 to maximum Mana | Gain 13% of Maximum Mana as Extra Maximum Energy Shield | Enemies Cannot Leech Mana From you | 10% of Damage taken Recouped as Mana | Cannot Leech Mana
+[Weapon 2] Sorrow Scratch | Tornado Wand | Adds 5 to 70 Lightning Damage to Spells and Attacks | 55% increased Spell Damage | 18% increased Lightning Damage | 28% increased Cast Speed | 13% increased Spell Critical Strike Chance | +39 to maximum Mana | Adds 6 to 74 Lightning Damage to Spells
+[Body Armour] Vengeance Shroud | Spidersilk Robe | Searing Exarch Item | Eater of Worlds Item | 5% Chance to Block Spell Damage | +1% to maximum Fire Resistance | +12 to maximum Energy Shield | 38% increased Energy Shield | Regenerate 21.4 Life per second | +46 to maximum Mana | +31% to Lightning Resistance | +14% to Fire and Chaos Resistances
+[Gloves] Bramble Knuckle | Sorcerer Gloves | Searing Exarch Item | Eater of Worlds Item | Withered you Inflict expires 10% slower | 21% increased Critical Strike Chance for Attacks | +46 to maximum Energy Shield | 34% increased Energy Shield | +54 to maximum Mana | +43% to Fire Resistance | +24% to Chaos Resistance | Gain 31 Mana per Enemy Killed | 15% increased Stun and Block Recovery
+[Boots] Sol March | Arcanist Slippers | Searing Exarch Item | Eater of Worlds Item | 7% increased Life Regeneration rate | 34% chance to Avoid being Shocked | +11 to maximum Energy Shield | +86 to maximum Mana | +30% to Cold Resistance | +29% to Lightning Resistance | 30% increased Movement Speed | 5% increased Movement Speed if you haven't been Hit Recently
+[Ring 1] Valako's Sign | Topaz Ring | +29% to Lightning Resistance | 40% increased Damage with Hits against Shocked Enemies | 20% increased Lightning Damage | +40 to maximum Mana | 1% of Damage Leeched as Life against Shocked Enemies | 25% chance to Shock
+[Ring 2] Sorrow Finger | Two-Stone Ring | +13% to Cold and Lightning Resistances | +44 to Dexterity | Adds 11 to 24 Fire Damage to Attacks | 13% increased Lightning Damage | +60 to Evasion Rating | +16% to all Elemental Resistances | +48 to maximum Mana
+[Flask 4] Medic's Quartz Flask of Persistence | Used when you Use a Travel Skill | 14% chance to gain a Flask Charge when you deal a Critical Strike | 43% Chance to Avoid being Stunned during Effect
+[Flask 5] Transgressor's Hallowed Mana Flask of Earthing | Gain 1 Charge when you are Hit by an Enemy | Grants Immunity to Shock for 8 seconds if used while Shocked
+[Flask 3] Abecedarian's Silver Flask | Used when you Use a Travel Skill | 38% reduced Duration | 25% increased effect
+[Flask 1] Wide Hallowed Life Flask of Alleviation | +18 to Maximum Charges | Grants Immunity to Bleeding for 10 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 10 seconds if used while affected by Corrupted Blood
+[Belt] Oblivion Clasp | Cloth Belt | 20% increased Stun and Block Recovery | +19 to maximum Energy Shield | +39 to maximum Mana | +30% to Chaos Resistance | 32% increased Stun Duration on Enemies | 12% reduced Flask Charges used | +50 to maximum Life
+[Tree jewel socket 36634] Vivid Star | Cobalt Jewel | 7% increased Attack Speed with Wands | 5% faster start of Energy Shield Recharge | +12% to Chaos Resistance
+[Tree jewel socket 6230] Chimeric Sliver | Cobalt Jewel | 14% increased Lightning Damage | 11% increased Spell Critical Strike Chance | 9% increased maximum Mana
+[Tree jewel socket 31683] Plague Eye | Cobalt Jewel | 14% increased Lightning Damage | 10% increased maximum Mana | 6% of Damage taken Recouped as Life

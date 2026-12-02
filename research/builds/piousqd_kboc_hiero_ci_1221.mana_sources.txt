@@ -1,0 +1,42 @@
+# PoB mana/int source breakdown for piousqd_kboc_hiero_ci_1221 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=30825 Int=1435 ES=17662
+Mana BASE    717.0  Intelligence | Mana
+Mana BASE    634.0  Base | Mana
+Mana BASE    279.0  Tree:Lightning Resistance | Mana
+Mana BASE     77.0  Item:60:Demon Hold, Warlock Gloves | Mana
+Mana BASE     73.0  Item:26:Onslaught Shell, Twilight Regalia | Mana
+Mana BASE     68.0  Item:73:Vengeance Sole, Warlock Boots | Mana
+Mana BASE     57.0  Item:31:Split Personality, Crimson Jewel | Mana
+Mana BASE     56.0  Item:22:Split Personality, Crimson Jewel | Mana
+Mana BASE     29.0  Item:70:Grim Glare, Hypnotic Eye Jewel | Mana
+Mana INC    631.0  Item:24:Foulborn Choir of the Storm, Lapis Amulet | Mana
+Mana INC    561.0  Custom:Default | Mana
+Mana INC     64.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Divine Guidance | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     24.0  Tree:Mana Regeneration, Mana | Mana
+Mana INC     22.0  Tree:Righteous Decree | Mana
+Mana INC     20.0  Tree:Deep Thoughts | Mana
+Mana INC     20.0  Tree:Mind Drinker | Mana
+Mana INC     18.0  Tree:Dynamo | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC      8.0  Item:79:Indigon, Hubris Circlet | Mana
+Mana INC      6.0  Item:90:Watcher's Eye, Prismatic Jewel | Mana
+Mana INC      5.0  Tree:Mana and Reduced Mana Cost | Mana
+Int BASE    372.0  Tree:Lightning Resistance | Int
+Int BASE    260.0  Tree:Intelligence | Int
+Int BASE    154.0  Item:56:Kalandra's Touch, Ring | Int
+Int BASE    154.0  Item:101:Armageddon Grip, Helical Ring | Int
+Int BASE     57.0  Item:31:Split Personality, Crimson Jewel | Int
+Int BASE     56.0  Item:22:Split Personality, Crimson Jewel | Int
+Int BASE     53.0  Item:60:Demon Hold, Warlock Gloves | Int
+Int BASE     53.0  Item:73:Vengeance Sole, Warlock Boots | Int
+Int BASE     40.0  Tree:Utmost Intellect | Int
+Int BASE     23.0  Base | Int
+Int BASE     20.0  Tree:Deep Thoughts | Int
+Int BASE     10.0  Tree:Sanctity | Int
+Int BASE      8.0  Item:70:Grim Glare, Hypnotic Eye Jewel | Int
+Int BASE      5.0  Tree:Mana Regeneration and Intelligence | Int
+Int BASE      5.0  Tree:Spell Damage and Intelligence | Int
+Int INC      8.0  Tree:Utmost Intellect | Int
+Int INC      5.0  Tree:Attributes Mastery | Int

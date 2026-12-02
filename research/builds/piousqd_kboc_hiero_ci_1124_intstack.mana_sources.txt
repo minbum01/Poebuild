@@ -1,0 +1,55 @@
+# PoB mana/int source breakdown for piousqd_kboc_hiero_ci_1124_intstack (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=10331 Int=1208 ES=10419
+Mana BASE    628.0  Base | Mana
+Mana BASE    604.0  Intelligence | Mana
+Mana BASE    198.0  Item:60:Foulborn Kikazaru, Topaz Ring | Mana
+Mana BASE    198.0  Item:50:Foulborn Kikazaru, Topaz Ring | Mana
+Mana BASE    175.0  Tree:Basic Jewel Socket | Mana
+Mana BASE     40.0  Item:26:Rune Talons, Warlock Gloves | Mana
+Mana BASE     40.0  Item:31:Split Personality, Crimson Jewel | Mana
+Mana BASE     36.0  Item:22:Split Personality, Crimson Jewel | Mana
+Mana BASE     20.0  Tree:Mana | Mana
+Mana BASE     14.0  Tree:Damage and Mana | Mana
+Mana INC     66.0  Tree:Mana | Mana
+Mana INC     44.0  Item:53:Eyes of the Greatwolf, Greatwolf Talisman | Mana
+Mana INC     30.0  Tree:Arcane Will | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     30.0  Tree:Divine Guidance | Mana
+Mana INC     24.0  Tree:Mana Regeneration, Mana | Mana
+Mana INC     20.0  Tree:Prodigal Perfection | Mana
+Mana INC     20.0  Tree:Scintillating Idea | Mana
+Mana INC     20.0  Tree:Mind Drinker | Mana
+Mana INC     18.0  Tree:Energy Shield and Mana | Mana
+Mana INC     18.0  Tree:Dynamo | Mana
+Mana INC     16.0  Tree:Insightfulness | Mana
+Mana INC     16.0  Tree:Thrill Killer | Mana
+Mana INC     11.0  Item:70:Desiccated Knuckle, Jolting Eshgraft | Mana
+Mana INC     10.0  Tree:Mana and Mana on Kill | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC     10.0  Tree:Mana and Guard Skill Cooldown Recovery | Mana
+Mana INC      9.0  Item:43:Indigon, Hubris Circlet | Mana
+Mana INC      9.0  Item:33:Plague Wisdom, Cobalt Jewel | Mana
+Mana INC      8.0  Tree:Mana and Mana Regeneration | Mana
+Mana INC      5.0  Item:55:Watcher's Eye, Prismatic Jewel | Mana
+Mana INC      5.0  Tree:Mana and Spell Damage | Mana
+Int BASE    320.0  Tree:Intelligence | Int
+Int BASE     55.0  Item:39:Loath Song, Titanium Spirit Shield | Int
+Int BASE     55.0  Item:26:Rune Talons, Warlock Gloves | Int
+Int BASE     53.0  Item:34:Loath Jack, Twilight Regalia | Int
+Int BASE     52.0  Item:56:Hypnotic Spark, Warlock Boots | Int
+Int BASE     50.0  Tree:Attributes Mastery | Int
+Int BASE     40.0  Tree:Utmost Intellect | Int
+Int BASE     40.0  Item:31:Split Personality, Crimson Jewel | Int
+Int BASE     36.0  Item:22:Split Personality, Crimson Jewel | Int
+Int BASE     23.0  Base | Int
+Int BASE     20.0  Tree:Disintegration | Int
+Int BASE     14.0  Item:50:Foulborn Kikazaru, Topaz Ring | Int
+Int BASE     11.0  Item:60:Foulborn Kikazaru, Topaz Ring | Int
+Int BASE     10.0  Tree:Arcane Will | Int
+Int BASE      6.0  Tree:Lightning Damage | Int
+Int BASE      5.0  Tree:Mana Regeneration and Intelligence | Int
+Int BASE      5.0  Tree:Spell Damage and Intelligence | Int
+Int INC     32.0  Item:53:Eyes of the Greatwolf, Greatwolf Talisman | Int
+Int INC      8.0  Tree:Utmost Intellect | Int
+Int INC      6.0  Item:34:Loath Jack, Twilight Regalia | Int
+Int INC      6.0  Item:60:Foulborn Kikazaru, Topaz Ring | Int

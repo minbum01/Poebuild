@@ -1,0 +1,42 @@
+# PoB mana/int source breakdown for k2gaming_kinetic_occultist_329 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=5839 Int=566 ES=10423
+Mana BASE    634.0  Base | Mana
+Mana BASE    295.0  Item:12:Shavronne's Revelation, Moonstone Ring | Mana
+Mana BASE    283.0  Intelligence | Mana
+Mana BASE    156.0  Item:17:Demon Scratch, Kinetic Wand | Mana
+Mana BASE     68.0  Item:19:Grim Trail, Sorcerer Boots | Mana
+Mana BASE     62.0  Item:28:Rapture Clutches, Warlock Gloves | Mana
+Mana BASE     57.0  Item:22:Dragon Leash, Stygian Vise | Mana
+Mana BASE     31.0  Item:21:Morbid Vision, Searching Eye Jewel | Mana
+Mana BASE     20.0  Tree:Mana | Mana
+Mana BASE     16.0  Tree:Spell Damage and Mana | Mana
+Mana INC     50.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     30.0  Tree:Arcane Will | Mana
+Mana INC     24.0  Tree:Life | Mana
+Mana INC     21.0  Item:18:Crown of the Inward Eye, Prophet Crown | Mana
+Mana INC     20.0  Tree:Deep Thoughts | Mana
+Mana INC     20.0  Item:25:Zana's Ingenuity, Prismatic Ring | Mana
+Mana INC     20.0  Tree:Prodigal Perfection | Mana
+Mana INC     20.0  Tree:Cruel Preparation | Mana
+Mana INC     19.0  Item:3:Healthy Mind, Cobalt Jewel | Mana
+Mana INC     16.0  Tree:Eldritch Inspiration | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC      8.0  Tree:Mana and Mana Regeneration | Mana
+Mana INC      6.0  Item:4:Watcher's Eye, Prismatic Jewel | Mana
+Mana INC      5.0  Tree:Mana and Spell Block | Mana
+Mana INC      5.0  Tree:Mana and Spell Damage | Mana
+Mana INC    -44.0  Item:13:Whispers of Infinity, Seaglass Amulet | Mana
+Int BASE    260.0  Tree:Intelligence | Int
+Int BASE     65.0  Item:12:Shavronne's Revelation, Moonstone Ring | Int
+Int BASE     55.0  Item:19:Grim Trail, Sorcerer Boots | Int
+Int BASE     32.0  Base | Int
+Int BASE     32.0  Item:14:Pandemonium Spell, Thorium Spirit Shield | Int
+Int BASE     20.0  Tree:Disintegration | Int
+Int BASE     20.0  Tree:Arcanist's Dominion | Int
+Int BASE     20.0  Tree:Deep Thoughts | Int
+Int BASE     10.0  Tree:Arcane Focus | Int
+Int BASE     10.0  Tree:Arcane Will | Int
+Int BASE      5.0  Tree:Mana Regeneration and Intelligence | Int
+Int BASE      5.0  Tree:Spell Damage and Intelligence | Int
+Int INC      6.0  Item:23:Havoc Veil, Twilight Regalia | Int

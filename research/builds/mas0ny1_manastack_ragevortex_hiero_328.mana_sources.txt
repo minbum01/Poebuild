@@ -1,0 +1,61 @@
+# PoB mana/int source breakdown for mas0ny1_manastack_ragevortex_hiero_328 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=9942 Int=327 ES=2855
+Mana BASE    616.0  Base | Mana
+Mana BASE    194.0  Item:26:Foulborn Kikazaru, Topaz Ring | Mana
+Mana BASE    194.0  Item:14:Foulborn Kikazaru, Topaz Ring | Mana
+Mana BASE    163.0  Intelligence | Mana
+Mana BASE     99.0  Item:21:Manastorm, Lacewood Spirit Shield | Mana
+Mana BASE     73.0  Item:16:Agony Claw, Infiltrator Mitts | Mana
+Mana BASE     72.0  Item:13:Apocalypse Sole, Murder Boots | Mana
+Mana BASE     70.0  Item:20:Sol Wrap, Sanguine Raiment | Mana
+Mana BASE     68.0  Item:12:Woe Strap, Stygian Vise | Mana
+Mana BASE     45.0  Tree:Mana | Mana
+Mana BASE     38.0  Item:11:Grim Orb, Hypnotic Eye Jewel | Mana
+Mana BASE     33.0  Item:1:Enthralling Iridescence, Ghastly Eye Jewel | Mana
+Mana BASE     33.0  Item:4:Hollow Oculus, Ghastly Eye Jewel | Mana
+Mana BASE     32.0  Item:6:Morbid Orb, Murderous Eye Jewel | Mana
+Mana BASE     25.0  Tree:Revelry | Mana
+Mana BASE     14.0  Tree:Damage and Mana | Mana
+Mana INC     84.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     30.0  Tree:Divine Guidance | Mana
+Mana INC     24.0  Tree:Mana Regeneration, Mana | Mana
+Mana INC     22.0  Tree:Righteous Decree | Mana
+Mana INC     20.0  Tree:Scintillating Idea | Mana
+Mana INC     20.0  Tree:Primal Spirit | Mana
+Mana INC     20.0  Tree:Prodigal Perfection | Mana
+Mana INC     20.0  Tree:Deep Thoughts | Mana
+Mana INC     20.0  Tree:Druidic Rite | Mana
+Mana INC     18.0  Tree:Dynamo | Mana
+Mana INC     16.0  Tree:Mana Flows | Mana
+Mana INC     15.0  Tree:Battle Rouse | Mana
+Mana INC     15.0  Tree:Arcane Chemistry | Mana
+Mana INC     15.0  Tree:Revelry | Mana
+Mana INC     12.0  Tree:Heart and Soul | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC     10.0  Tree:Mana and Guard Skill Cooldown Recovery | Mana
+Mana INC      8.0  Tree:Mana and Life | Mana
+Mana INC      8.0  Tree:Mana and Flask Charges Gained | Mana
+Mana INC      8.0  Tree:Mana and Aura Area of Effect | Mana
+Mana INC      8.0  Tree:Mana and Mana Regeneration | Mana
+Mana INC      8.0  Tree:Mana and Flask Effect | Mana
+Mana INC      6.0  Item:5:Watcher's Eye, Prismatic Jewel | Mana
+Mana INC      5.0  Tree:Mana and Reduced Mana Cost | Mana
+Mana INC      5.0  Tree:Mana and Spell Block | Mana
+Mana INC      5.0  Tree:Mana and Spell Damage | Mana
+Int BASE    120.0  Tree:Intelligence | Int
+Int BASE     23.0  Base | Int
+Int BASE     23.0  Item:9:Marylene's Fallacy, Lapis Amulet | Int
+Int BASE     20.0  Tree:Arcanist's Dominion | Int
+Int BASE     20.0  Tree:Mana Flows | Int
+Int BASE     20.0  Tree:Deep Thoughts | Int
+Int BASE     20.0  Tree:Primal Spirit | Int
+Int BASE     13.0  Item:14:Foulborn Kikazaru, Topaz Ring | Int
+Int BASE     12.0  Item:6:Morbid Orb, Murderous Eye Jewel | Int
+Int BASE     10.0  Item:26:Foulborn Kikazaru, Topaz Ring | Int
+Int BASE     10.0  Item:11:Grim Orb, Hypnotic Eye Jewel | Int
+Int BASE     10.0  Tree:Retribution | Int
+Int BASE      9.0  Item:1:Enthralling Iridescence, Ghastly Eye Jewel | Int
+Int BASE      7.0  Item:4:Hollow Oculus, Ghastly Eye Jewel | Int
+Int BASE      5.0  Tree:Spell Damage and Intelligence | Int
+Int BASE      5.0  Tree:Mana Regeneration and Intelligence | Int

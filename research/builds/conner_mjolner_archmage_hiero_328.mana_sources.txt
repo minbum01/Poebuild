@@ -1,0 +1,56 @@
+# PoB mana/int source breakdown for conner_mjolner_archmage_hiero_328 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=8654 Int=549 ES=7689
+Mana BASE    550.0  Base | Mana
+Mana BASE    274.0  Intelligence | Mana
+Mana BASE    111.0  Item:11:Mindspiral, Aventail Helmet | Mana
+Mana BASE    105.0  Item:10:Shaper's Touch, Crusader Gloves | Mana
+Mana BASE     89.0  Item:6:The Ivory Tower, Saint's Hauberk | Mana
+Mana BASE     84.0  Item:1:Brimstone Nail, Paua Ring | Mana
+Mana BASE     72.0  Item:9:Brimstone Whorl, Topaz Ring | Mana
+Mana BASE     68.0  Item:2:Horror Clasp, Chain Belt | Mana
+Mana BASE     61.0  Item:7:Hypnotic Stride, Arcanist Slippers | Mana
+Mana BASE     50.0  Item:5:Morbid Pendant, Lapis Amulet | Mana
+Mana BASE     45.0  Tree:Mana | Mana
+Mana BASE     20.0  Tree:Deep Wisdom | Mana
+Mana INC     68.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Arcane Will | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     30.0  Tree:Divine Guidance | Mana
+Mana INC     24.0  Tree:Mana Regeneration, Mana | Mana
+Mana INC     22.0  Tree:Righteous Decree | Mana
+Mana INC     20.0  Tree:Primal Spirit | Mana
+Mana INC     20.0  Tree:Prodigal Perfection | Mana
+Mana INC     18.0  Tree:Energy Shield and Mana | Mana
+Mana INC     18.0  Tree:Dynamo | Mana
+Mana INC     16.0  Tree:Mana and Mana Regeneration | Mana
+Mana INC     16.0  Tree:Thrill Killer | Mana
+Mana INC     16.0  Tree:Insightfulness | Mana
+Mana INC     16.0  Tree:Mana and Life | Mana
+Mana INC     16.0  Tree:Mana and Arcane Surge Effect | Mana
+Mana INC     15.0  Tree:Battle Rouse | Mana
+Mana INC     15.0  Tree:Arcane Capacitor | Mana
+Mana INC     12.0  Tree:Heart and Soul | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC     10.0  Item:17:Plague Bliss, Viridian Jewel | Mana
+Mana INC     10.0  Tree:Mana and Guard Skill Cooldown Recovery | Mana
+Mana INC      8.0  Item:18:Dusk Stone, Cobalt Jewel | Mana
+Mana INC      8.0  Item:20:Apocalypse Dew, Cobalt Jewel | Mana
+Mana INC      8.0  Item:21:Plague Shine, Crimson Jewel | Mana
+Mana INC      5.0  Tree:Mana and Spell Damage | Mana
+Mana INC      5.0  Tree:Mana and Reduced Mana Cost | Mana
+Int BASE    150.0  Tree:Intelligence | Int
+Int BASE    100.0  Item:5:Morbid Pendant, Lapis Amulet | Int
+Int BASE     69.0  Item:6:The Ivory Tower, Saint's Hauberk | Int
+Int BASE     39.0  Item:7:Hypnotic Stride, Arcanist Slippers | Int
+Int BASE     28.0  Item:1:Brimstone Nail, Paua Ring | Int
+Int BASE     23.0  Base | Int
+Int BASE     20.0  Tree:Primal Spirit | Int
+Int BASE     20.0  Tree:Deep Wisdom | Int
+Int BASE     20.0  Tree:Arcanist's Dominion | Int
+Int BASE     15.0  Item:19:Armageddon Scar, Crimson Jewel | Int
+Int BASE     15.0  Item:17:Plague Bliss, Viridian Jewel | Int
+Int BASE     10.0  Tree:Retribution | Int
+Int BASE     10.0  Tree:Light of Divinity | Int
+Int BASE     10.0  Tree:Sanctity | Int
+Int BASE     10.0  Tree:Arcane Focus | Int
+Int BASE     10.0  Tree:Arcane Will | Int

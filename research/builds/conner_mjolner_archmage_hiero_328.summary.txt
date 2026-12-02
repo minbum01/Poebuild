@@ -1,0 +1,36 @@
+# conner_mjolner_archmage_hiero_328  (https://pobb.in/2IlgEgPLfNXo)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 86
+  tree spec title: None ; treeVersion 3_27
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Weapon 1 : Ball Lightning of Orbiting, Archmage, Lightning Penetration
+  SKILL Body Armour : Frostblink
+  SKILL Body Armour : Cast while Channelling, Cyclone, Less Duration, Lightning Warp
+  SKILL Body Armour : Summon Flame Golem
+  SKILL Boots : Portal
+  SKILL Weapon 2 : Wrath, Flesh and Stone, Discipline
+  SKILL Gloves : Grace, Eternal Blessing
+  SKILL Helmet : Arcane Cloak, More Duration
+  SKILL Helmet : Arrogance, Precision
+  STATS {"CombinedDPS": 1290568.2416317, "CritChance": 21.55, "EnergyShield": 7689, "FullDPS": 0, "Life": 3368, "Mana": 8654, "ManaUnreserved": 8654, "Speed": 3.2215096703076, "TotalDPS": 1290568.2416317, "TotalEHP": 81949.636199509}
+
+## Equipped items (active item set)
+[Belt] Horror Clasp | Chain Belt | +20 to maximum Energy Shield | +46 to Strength | +85 to maximum Life | +68 to maximum Mana | +26% to Fire Resistance | +26% to Lightning Resistance | +371 to Armour and Evasion Rating
+[Flask 1] Bountiful Divine Life Flask of Thermodynamics | +27 to Maximum Charges | Grants Immunity to Chill for 11 seconds if used while Chilled | Grants Immunity to Freeze for 11 seconds if used while Frozen
+[Flask 3] Abundant Quicksilver Flask of Piercing | Used when you Use a Guard Skill | +29 to Maximum Charges | 33% increased Critical Strike Chance during Effect
+[Flask 5] Sanctified Life Flask of Quashing | Grants Immunity to Ignite for 9 seconds if used while Ignited | Removes all Burning when used
+[Weapon 1] Foulborn Mjolner | Gavel | 15% reduced Enemy Stun Threshold | Trigger a Socketed Lightning Spell on Hit, with a 0.25 second Cooldown | Socketed Lightning Spells have no Cost if Triggered | +300 Intelligence Requirement | +200 Strength Requirement | 90% increased Physical Damage | 92% increased Lightning Damage
+[Helmet] Mindspiral | Aventail Helmet | +111 to maximum Mana | Gain 15% of Maximum Mana as Extra Maximum Energy Shield | Enemies Cannot Leech Mana From you | 15% of Damage taken Recouped as Mana | Cannot Leech Mana
+[Weapon 2] Prism Guardian | Archon Kite Shield | +12% to all Elemental Resistances | +2 to Level of Socketed Aura Gems | Socketed Gems Cost and Reserve Life instead of Mana | Socketed Gems have 30% increased Reservation Efficiency | +28 to Dexterity | +25% to all Elemental Resistances
+[Gloves] Shaper's Touch | Crusader Gloves | Shaper Item | 118% increased Armour and Energy Shield | +4 Accuracy Rating per 2 Intelligence | +1 Life per 4 Dexterity | +1 Mana per 4 Strength | 1% increased Energy Shield per 10 Strength | 2% increased Evasion Rating per 10 Intelligence | 2% increased Melee Physical Damage per 10 Dexterity
+[Ring 1] Brimstone Nail | Paua Ring | +22 to maximum Mana | +28 to Intelligence | +108 to maximum Life | +62 to maximum Mana | +43% to Fire Resistance | +44% to Lightning Resistance | +21 to maximum Energy Shield
+[Ring 2] Brimstone Whorl | Topaz Ring | +27% to Lightning Resistance | +48 to Strength | +88 to maximum Life | +72 to maximum Mana | 52% increased Mana Regeneration Rate | +44% to Fire Resistance | +24 to maximum Energy Shield
+[Amulet] Morbid Pendant | Lapis Amulet | Allocates Primal Spirit | +26 to Intelligence | +24 to all Attributes | +50 to Intelligence | +25 to maximum Energy Shield | +97 to maximum Life | +50 to maximum Mana | +15% to all Elemental Resistances
+[Flask 4] Physician's Granite Flask of the Sandpiper | 20% chance to gain a Flask Charge when you deal a Critical Strike | 44% reduced Effect of Shock on you during Effect
+[Flask 2] Foreboding Divine Mana Flask of Grounding | 66% increased Amount Recovered | Mana Recovery occurs instantly at the end of Effect | Grants Immunity to Shock for 11 seconds if used while Shocked
+[Boots] Hypnotic Stride | Arcanist Slippers | Regenerate 0.2% of Life per second per Endurance Charge | 5% increased Movement Speed | 30% increased Movement Speed | +39 to Intelligence | +123 to maximum Life | +61 to maximum Mana | +41% to Cold Resistance | +19 to Strength
+[Body Armour] The Ivory Tower | Saint's Hauberk | +69 to Intelligence | +30 to maximum Energy Shield per 100 Reserved Life | +89 to maximum Mana | Regenerate 2% of Energy Shield per second | Chaos Damage is taken from Mana before Life
+[Tree jewel socket 36634] Armageddon Scar | Crimson Jewel | +12 to Strength | +15 to Intelligence | 5% increased Attack Speed with One Handed Melee Weapons
+[Tree jewel socket 33631] Plague Shine | Crimson Jewel | +14 to Strength | 8% increased maximum Mana | +12% to Fire Resistance
+[Tree jewel socket 26196] Apocalypse Dew | Cobalt Jewel | +14 to Strength | 3% increased Cast Speed with Lightning Skills | 8% increased maximum Mana | +15% to Cold Resistance
+[Tree jewel socket 6230] Plague Bliss | Viridian Jewel | +15 to Intelligence | 10% increased maximum Mana | +12% to Cold Resistance
+[Tree jewel socket 41263] Dusk Stone | Cobalt Jewel | 14% increased Spell Damage while holding a Shield | 8% increased maximum Mana | +10% to Cold and Lightning Resistances

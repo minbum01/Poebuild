@@ -1,0 +1,51 @@
+# PoB mana/int source breakdown for mas0ny1_kboc_inquisitor_fanaticism_329 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=8006 Int=994 ES=7377
+Mana BASE    598.0  Base | Mana
+Mana BASE    497.0  Intelligence | Mana
+Mana BASE    229.0  Item:19:Shaper's Touch, Crusader Gloves | Mana
+Mana BASE     69.0  Item:12:Gale Spark, Sorcerer Boots | Mana
+Mana BASE     63.0  Item:24:Victory Lock, Stygian Vise | Mana
+Mana BASE     55.0  Item:1:Split Personality, Crimson Jewel | Mana
+Mana BASE     55.0  Item:7:Split Personality, Crimson Jewel | Mana
+Mana BASE     40.0  Item:20:Honour Loop, Cogwork Ring | Mana
+Mana BASE     40.0  Item:14:Sorrow Knuckle, Cogwork Ring | Mana
+Mana BASE     39.0  Item:25:Storm Locket, Great Maw Talisman | Mana
+Mana BASE     28.0  Item:23:Grim Portent, Murderous Eye Jewel | Mana
+Mana BASE     20.0  Tree:Deep Wisdom | Mana
+Mana INC     64.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Arcane Will | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     24.0  Tree:Life | Mana
+Mana INC     22.0  Tree:Righteous Decree | Mana
+Mana INC     20.0  Tree:Deep Thoughts | Mana
+Mana INC     20.0  Tree:Mind Drinker | Mana
+Mana INC     20.0  Tree:Prodigal Perfection | Mana
+Mana INC     20.0  Tree:Scintillating Idea | Mana
+Mana INC     20.0  Tree:Cruel Preparation | Mana
+Mana INC     18.0  Tree:Dynamo | Mana
+Mana INC     17.0  Item:9:Healthy Mind, Cobalt Jewel | Mana
+Mana INC     16.0  Tree:Thrill Killer | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC      8.0  Tree:Mana and Mana Regeneration | Mana
+Mana INC      8.0  Item:13:Indigon, Hubris Circlet | Mana
+Mana INC      6.0  Tree:Mana and Mana Cost Efficiency | Mana
+Mana INC      5.0  Tree:Mana and Spell Damage | Mana
+Mana INC      4.0  Item:11:Watcher's Eye, Prismatic Jewel | Mana
+Int BASE    220.0  Tree:Intelligence | Int
+Int BASE     78.0  Item:14:Sorrow Knuckle, Cogwork Ring | Int
+Int BASE     66.0  Item:24:Victory Lock, Stygian Vise | Int
+Int BASE     63.0  Item:20:Honour Loop, Cogwork Ring | Int
+Int BASE     55.0  Item:12:Gale Spark, Sorcerer Boots | Int
+Int BASE     50.0  Tree:Righteous Providence | Int
+Int BASE     48.0  Item:21:Tempest Suit, Vaal Regalia | Int
+Int BASE     23.0  Base | Int
+Int BASE     20.0  Tree:Deep Wisdom | Int
+Int BASE     20.0  Tree:Disintegration | Int
+Int BASE     20.0  Tree:Deep Thoughts | Int
+Int BASE     13.0  Item:4:Apocalypse Star, Crimson Jewel | Int
+Int BASE     10.0  Tree:Sanctity | Int
+Int BASE     10.0  Tree:Arcane Will | Int
+Int BASE      9.0  Item:10:Pandemonium Ruin, Crimson Jewel | Int
+Int INC     23.0  Item:25:Storm Locket, Great Maw Talisman | Int
+Int INC     12.0  Item:24:Victory Lock, Stygian Vise | Int
+Int INC      6.0  Item:21:Tempest Suit, Vaal Regalia | Int

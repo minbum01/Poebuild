@@ -1,0 +1,32 @@
+# primo_hcssf_kboc_hiero_328_b  (https://pobb.in/uuxk_WxwGXZ7)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 93
+  tree spec title: None ; treeVersion 3_27
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Helmet : Arcane Cloak, More Duration, Sigil of Power
+  SKILL Weapon 2 : Assassin's Mark, Mark On Hit
+  SKILL Weapon 1 : Spellslinger, Tornado
+  SKILL Weapon 1 : Frostblink
+  SKILL Body Armour : Kinetic Blast of Clustering, Returning Projectiles, Increased Critical Damage, Fork, Physical to Lightning, Lightning Penetration
+  SKILL Gloves : Wall of Force, Faster Casting, Increased Critical Strikes, Second Wind
+  SKILL Boots : Shield Charge, Faster Attacks, Momentum, Precision
+  STATS {"CombinedDPS": 113049.70833108, "CritChance": 61.5079, "EnergyShield": 2322, "FullDPS": 0, "Life": 3772, "Mana": 4928, "ManaUnreserved": 3756, "Speed": 2.99874, "TotalDPS": 113013.84604687, "TotalEHP": 43836.699758918}
+
+## Equipped items (active item set)
+[Weapon 1 Swap] Sabre of Ease | 40% increased Global Accuracy Rating | 9% increased Attack Speed
+[Flask 2] Endless Amethyst Flask of the Catfish | 29% increased Charge Recovery | 49% chance to Avoid being Ignited during Effect
+[Flask 1] Simmering Divine Life Flask of Alleviation | 53% reduced Amount Recovered | 135% increased Recovery rate | 50% of Recovery applied Instantly | Grants Immunity to Bleeding for 9 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 9 seconds if used while affected by Corrupted Blood
+[Belt] Morbid Buckle | Heavy Belt | +32 to Strength | +45 to Strength | +8 to Armour | +127 to maximum Life | +45 to maximum Mana | +11% to Cold and Chaos Resistances
+[Weapon 2 Swap] Heated Whalebone Rapier of Success | +25% to Global Critical Strike Multiplier | Adds 2 to 4 Fire Damage | Gain 7 Life per Enemy Killed
+[Weapon 1] Kraken Bane | Prophecy Wand | 38% increased Spell Damage | 83% increased Spell Damage | +22% to Physical Damage over Time Multiplier | 6% increased Attack Speed | +17 to maximum Mana | 38% increased Elemental Damage with Attack Skills | 18% increased Critical Strike Chance
+[Helmet] Dragon Visor | Vaal Mask | Searing Exarch Item | Eater of Worlds Item | 16% increased Attack Damage | Adds 11 to 21 Fire Damage to Spells | +50 to Dexterity | 65% increased Evasion and Energy Shield | +140 to maximum Life | +64 to maximum Mana | +36% to Fire Resistance | +24% to Cold Resistance
+[Weapon 2] Rune Charm | Jingling Spirit Shield | 12% increased Spell Damage | +53 to maximum Mana | +35% to Fire Resistance | +29% to Chaos Resistance | 22% chance to Avoid Elemental Ailments | +34 to maximum Life
+[Body Armour] Agony Shell | Sadist Garb | Searing Exarch Item | Eater of Worlds Item | 10% of Physical Damage from Hits taken as Lightning Damage | 15% increased Lightning Damage | +43 to Strength | +280 to Evasion Rating | +66 to maximum Energy Shield | +50 to maximum Mana | +37% to Lightning Resistance | 25% increased Stun and Block Recovery | 74% increased Evasion and Energy Shield
+[Gloves] Agony Grasp | Murder Mitts | Searing Exarch Item | Eater of Worlds Item | 3% increased Damage per 100 Intelligence | 4% increased Damage per Frenzy Charge | 32% reduced Attribute Requirements | 80% increased Evasion and Energy Shield | +97 to maximum Life | +58 to maximum Mana | +43% to Cold Resistance | +14% to Fire and Chaos Resistances
+[Boots] Miracle Goad | Carnal Boots | +96 to maximum Life | +62 to maximum Mana | +42% to Fire Resistance | +42% to Lightning Resistance | 21% increased Movement Speed
+[Ring 1] Oblivion Gyre | Two-Stone Ring | +15% to Cold and Lightning Resistances | +25 to maximum Energy Shield | +63 to maximum Life | +52 to maximum Mana | Regenerate 5.3 Mana per second | +35% to Cold Resistance | +11% to Lightning and Chaos Resistances
+[Ring 2] Foulborn Kikazaru | Topaz Ring | +22% to Lightning Resistance | +11 to all Attributes | 27% increased Mana Regeneration Rate | 60% reduced Effect of Curses on you | +2 Maximum Mana per Level
+[Amulet] Corruption Clasp | Onyx Amulet | +14 to all Attributes | Adds 6 to 13 Fire Damage to Attacks | Adds 4 to 59 Lightning Damage to Attacks | 34% increased Global Critical Strike Chance | +13% to all Elemental Resistances | +26% to Lightning Resistance | +48 to maximum Mana
+[Flask 5] Abecedarian's Quicksilver Flask of Stinging | 37% reduced Duration | 25% increased effect | 31% increased Critical Strike Chance during Effect
+[Flask 4] Clinician's Jade Flask of the Gazelle | 34% increased Duration | 41% increased Evasion Rating during Effect
+[Flask 3] Provisioned Quartz Flask of the Catfish | 43% increased Charge Recovery | 25% reduced effect | 47% chance to Avoid being Ignited during Effect
+[Tree jewel socket 61834] Cobalt Jewel | +13 to Intelligence | 8% increased Damage | 6% increased Attack Speed with Wands | 6% increased maximum Energy Shield

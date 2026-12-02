@@ -23,6 +23,10 @@ for _, e in ipairs(exps) do
   end
   for _, nm in ipairs(e.nodesAdd or {}) do for _, n in pairs(ps.nodes) do if n.dn == nm and n.path and not n.alloc then ps:AllocNode(n) break end end end
   for _, nm in ipairs(e.nodesRemove or {}) do for _, n in pairs(ps.nodes) do if n.dn == nm and n.alloc then ps:DeallocNode(n) end end end
+  if e.level then build.characterLevelAutoMode = false; build.characterLevel = e.level end
+  if e.disableGroup then
+    for _, sg in ipairs(build.skillsTab.socketGroupList) do if sg.label == e.disableGroup then sg.enabled = false end end
+  end
   for k, v in pairs(e.config or {}) do build.configTab.input[k] = v end
   build.configTab:BuildModList(); build.buildFlag = true; runCallback("OnFrame")
   if e.save then local sf = io.open(e.save, "wb"); sf:write(build:SaveDB("code")); sf:close() end

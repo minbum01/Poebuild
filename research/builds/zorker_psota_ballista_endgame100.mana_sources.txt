@@ -1,0 +1,51 @@
+# PoB mana/int source breakdown for zorker_psota_ballista_endgame100 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=9273 Int=388 ES=2716
+Mana BASE    634.0  Base | Mana
+Mana BASE    200.0  Item:23:Foulborn Kikazaru, Topaz Ring | Mana
+Mana BASE    200.0  Item:14:Foulborn Kikazaru, Topaz Ring | Mana
+Mana BASE    194.0  Intelligence | Mana
+Mana BASE    134.0  Item:30:Behemoth Charm, Omen Wand | Mana
+Mana BASE     72.0  Item:16:Miracle March, Warlock Boots | Mana
+Mana BASE     60.0  Item:8:Onslaught Leash, Stygian Vise | Mana
+Mana BASE     60.0  Item:15:Soul Cloak, Saintly Chainmail | Mana
+Mana BASE     45.0  Tree:Mana | Mana
+Mana BASE     39.0  Item:28:Grim Vision, Searching Eye Jewel | Mana
+Mana BASE     31.0  Item:25:Breathstealer, Hydrascale Gauntlets | Mana
+Mana BASE     14.0  Tree:Damage and Mana | Mana
+Mana INC     76.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Divine Guidance | Mana
+Mana INC     30.0  Tree:Arcane Will | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     24.0  Tree:Mana Regeneration, Mana | Mana
+Mana INC     24.0  Tree:Life | Mana
+Mana INC     22.0  Tree:Righteous Decree | Mana
+Mana INC     20.0  Tree:Cruel Preparation | Mana
+Mana INC     20.0  Item:2:Healthy Mind, Cobalt Jewel | Mana
+Mana INC     20.0  Tree:Deep Thoughts | Mana
+Mana INC     20.0  Tree:Prodigal Perfection | Mana
+Mana INC     20.0  Tree:Scintillating Idea | Mana
+Mana INC     18.0  Tree:Dynamo | Mana
+Mana INC     16.0  Tree:Mana and Life | Mana
+Mana INC     15.0  Tree:Battle Rouse | Mana
+Mana INC     12.0  Tree:Heart and Soul | Mana
+Mana INC     10.0  Item:15:Soul Cloak, Saintly Chainmail | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC     10.0  Tree:Mana and Guard Skill Cooldown Recovery | Mana
+Mana INC      8.0  Tree:Mana and Mana Regeneration | Mana
+Mana INC      6.0  Item:3:Watcher's Eye, Prismatic Jewel | Mana
+Mana INC      5.0  Tree:Mana and Spell Damage | Mana
+Mana INC      5.0  Tree:Mana and Reduced Mana Cost | Mana
+Int BASE    190.0  Tree:Intelligence | Int
+Int BASE     28.0  Item:18:Fury Valve, Turquoise Amulet | Int
+Int BASE     23.0  Base | Int
+Int BASE     20.0  Tree:Arcanist's Dominion | Int
+Int BASE     20.0  Tree:Disintegration | Int
+Int BASE     20.0  Tree:Deep Thoughts | Int
+Int BASE     17.0  Item:10:Rotting Epiphany, Jolting Eshgraft | Int
+Int BASE     14.0  Item:23:Foulborn Kikazaru, Topaz Ring | Int
+Int BASE     13.0  Item:14:Foulborn Kikazaru, Topaz Ring | Int
+Int BASE     10.0  Tree:Arcane Will | Int
+Int BASE     10.0  Tree:Light of Divinity | Int
+Int BASE     10.0  Tree:Retribution | Int
+Int BASE     10.0  Tree:Sanctity | Int
+Int BASE      3.0  Tree:Lightning Damage | Int

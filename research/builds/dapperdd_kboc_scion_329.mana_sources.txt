@@ -1,0 +1,38 @@
+# PoB mana/int source breakdown for dapperdd_kboc_scion_329 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=5206 Int=1117 ES=6590
+Mana BASE    604.0  Base | Mana
+Mana BASE    558.0  Intelligence | Mana
+Mana BASE    300.0  Item:22:Shavronne's Revelation, Moonstone Ring | Mana
+Mana BASE    141.0  Item:27:Pain Chant, Kinetic Wand | Mana
+Mana BASE     70.0  Item:30:Blight Call, Harmonic Spirit Shield | Mana
+Mana BASE     63.0  Item:24:Oblivion Nail, Helical Ring | Mana
+Mana BASE     55.0  Item:6:Split Personality, Crimson Jewel | Mana
+Mana BASE     52.0  Item:16:Shaper's Touch, Crusader Gloves | Mana
+Mana BASE     50.0  Item:3:Split Personality, Crimson Jewel | Mana
+Mana INC     66.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     20.0  Tree:Mind Drinker | Mana
+Mana INC     20.0  Tree:Deep Thoughts | Mana
+Mana INC     20.0  Item:26:Omeyocan, Carnal Boots | Mana
+Mana INC     18.0  Tree:Energy Shield and Mana | Mana
+Mana INC     16.0  Tree:Insightfulness | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC      9.0  Item:5:Carrion Prism, Cobalt Jewel | Mana
+Mana INC      6.0  Item:15:Watcher's Eye, Prismatic Jewel | Mana
+Mana INC    -40.0  Item:29:Whispers of Infinity, Seaglass Amulet | Mana
+Int BASE    274.0  Tree:Intelligence | Int
+Int BASE    210.0  Tree:Spell Damage | Int
+Int BASE    118.0  Item:24:Oblivion Nail, Helical Ring | Int
+Int BASE     64.0  Item:22:Shavronne's Revelation, Moonstone Ring | Int
+Int BASE     55.0  Item:6:Split Personality, Crimson Jewel | Int
+Int BASE     52.0  Item:19:Sol Coat, Necrotic Armour | Int
+Int BASE     50.0  Item:3:Split Personality, Crimson Jewel | Int
+Int BASE     40.0  Tree:Utmost Intellect | Int
+Int BASE     20.0  Tree:Disintegration | Int
+Int BASE     20.0  Tree:Deep Thoughts | Int
+Int BASE     20.0  Base | Int
+Int BASE      8.0  Tree:Mana Regeneration and Intelligence | Int
+Int BASE      8.0  Tree:Spell Damage and Intelligence | Int
+Int INC      8.0  Tree:Utmost Intellect | Int
+Int INC      6.0  Item:19:Sol Coat, Necrotic Armour | Int
+Int INC      5.0  Tree:Attributes Mastery | Int

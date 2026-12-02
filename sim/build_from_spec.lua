@@ -127,6 +127,7 @@ for i, grp in ipairs(spec.skills or {}) do
   local sg = sk.socketGroupList[#sk.socketGroupList]
   if sg and grp.enabled == false then sg.enabled = false end
   if grp.main then build.mainSocketGroup = #sk.socketGroupList end
+  if sg and grp.skillPart then sg.gemList[1].skillPart = grp.skillPart; sg.gemList[1].skillPartCalcs = grp.skillPart end
 end
 
 -- 5) 설정

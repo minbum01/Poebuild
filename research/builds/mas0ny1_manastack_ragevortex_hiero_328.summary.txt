@@ -1,0 +1,45 @@
+# mas0ny1_manastack_ragevortex_hiero_328  (https://pobb.in/Yto0vKfgD7Cq)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 97
+  tree spec title: None ; treeVersion 3_28
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Boots : Shield Charge, Inspiration, Faster Attacks, Flame Dash
+  SKILL Gloves : Purity of Elements, Eternal Blessing
+  SKILL - : Rage Vortex of Berserking, Volatility, Pulverise, Increased Area of Effect, Invert the Rules, Fortify, Faster Attacks, Elemental Damage with Attacks, Close Combat
+  SKILL Body Armour : Ambush, Lifetap, Enhance
+  SKILL Body Armour : Arcane Cloak, More Duration, Automation
+  SKILL Weapon 2 : Phase Run, Lifetap
+  SKILL Helmet : Blood and Sand, Arrogance, Precision, Enlighten
+  SKILL Weapon 1 : Warlord's Mark, Mark On Hit
+  SKILL Weapon 1 : Berserk
+  SKILL - : Summon Spectral Tiger
+  SKILL Weapon 1 : Blood Rage
+  SKILL On Kill Monster Explosion : 
+  STATS {"CombinedDPS": 58568630.985736, "CritChance": 97, "EnergyShield": 2855, "FullDPS": 58757605.416278, "Life": 3559, "Mana": 9942, "ManaUnreserved": 9942, "Speed": 10.66555, "TotalDPS": 52711588.819513, "TotalEHP": 76126.080402123}
+
+## Equipped items (active item set)
+[Flask 1] Oriath's End | Bismuth Flask | Used when Charges reach full | 22% increased Charge Recovery | Enemies you Kill during Effect have a 25% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element
+[Belt] Woe Strap | Stygian Vise | Has 1 Abyssal Socket | +124 to maximum Life | Regenerate 4.4 Life per second | +68 to maximum Mana | +35% to Chaos Resistance | 26% increased Stun and Block Recovery | 27% increased Elemental Damage with Attack Skills
+[Weapon 1 Swap] Bramble Fang | Jewelled Foil | Shaper Item | +25% to Global Critical Strike Multiplier | Socketed Gems are Supported by Level 20 Faster Attacks | Socketed Gems are supported by Level 20 Elemental Damage with Attacks | Socketed Skills deal 40% more Attack Damage | +27 to Dexterity | 20% increased Attack Speed | +513 to Accuracy Rating | 34% increased Elemental Damage with Attack Skills | Hits can't be Evaded
+[Weapon 2 Swap] The Squire | Elegant Round Shield | 120% increased Block Recovery | Has 3 Sockets | All Sockets are White | +5% to Quality of Socketed Support Gems | Socketed Support Gems can also Support Skills from your Main Hand | 147% increased Armour and Evasion | +3% Chance to Block
+[Belt Abyssal Socket 1] Grim Orb | Hypnotic Eye Jewel | +10 to Strength and Intelligence | +32 to maximum Life | +38 to maximum Mana | 37% chance to Avoid being Poisoned | Fractured Item
+[Weapon 1] Paradoxica | Vaal Rapier | +25% to Global Critical Strike Multiplier | 15% chance to Trigger Level 1 Blood Rage when you Kill an Enemy | 19% increased Attack Speed | Attacks with this Weapon Penetrate 15% Elemental Resistances | Attacks with this Weapon deal Double Damage
+[Amulet] Marylene's Fallacy | Lapis Amulet | Allocates Battle Trance | +23 to Intelligence | +118 to Accuracy Rating | +286% to Global Critical Strike Multiplier | +86 to Evasion Rating | 10% increased Light Radius | 48% less Critical Strike Chance | Critical Strikes have Culling Strike
+[Helmet] Foulborn Mind of the Council | Harlequin Mask | 257% increased Evasion and Energy Shield | +16 to maximum Energy Shield | 10% chance to Shock | +20% chance to be Shocked | 30% of Lightning Damage is taken from Mana before Life | Attack Skills have Added Lightning Damage equal to 6% of maximum Mana | Lose 3% of Mana when you use an Attack Skill | 30% of Physical Damage is taken from Mana before Life
+[Weapon 2] Manastorm | Lacewood Spirit Shield | 7% increased Spell Damage | +99 to maximum Mana | 96% increased Mana Regeneration Rate | Gain 43 Mana per Enemy Killed | 4% increased Mana Recovery from Flasks | When you Cast a Spell, Sacrifice all Mana to gain Added Maximum Lightning Damage | equal to 50% of Sacrificed Mana for 4 seconds
+[Body Armour] Sol Wrap | Sanguine Raiment | +293 to Evasion Rating | +62 to maximum Energy Shield | +151 to maximum Life | +70 to maximum Mana | +44% to Fire Resistance | +35% to Chaos Resistance | 25% increased Stun and Block Recovery
+[Gloves] Agony Claw | Infiltrator Mitts | Adds 8 to 16 Fire Damage to Attacks | 6% increased Attack Speed | +571 to Accuracy Rating | +73 to maximum Mana | +26% to Chaos Resistance | +68 to maximum Life
+[Boots] Apocalypse Sole | Murder Boots | +104 to maximum Life | Regenerate 73.3 Life per second | +72 to maximum Mana | +43% to Cold Resistance | +30% to Chaos Resistance | 20% increased Movement Speed | 10% chance to gain Onslaught for 4 seconds on Kill
+[Ring 1] Foulborn Kikazaru | Topaz Ring | +23% to Lightning Resistance | +13 to all Attributes | 40% increased Mana Regeneration Rate | 60% reduced Effect of Curses on you | +2 Maximum Mana per Level
+[Ring 2] Foulborn Kikazaru | Topaz Ring | +26% to Lightning Resistance | +10 to all Attributes | 38% increased Mana Regeneration Rate | 60% reduced Effect of Curses on you | +2 Maximum Mana per Level
+[Flask 2] Concentrated Prismatic Tincture of Mastery | 160% increased Elemental Damage with Melee Weapons | 35% increased effect | 68% increased Mana Burn rate | 45% increased Melee Weapon Attack Speed
+[Flask 5] Flagellant's Quicksilver Flask of the Cheetah | Used when Charges reach full | Gain 3 Charges when you are Hit by an Enemy | 14% increased Movement Speed during Effect
+[Flask 4] Flagellant's Jade Flask of Tenaciousness | Used when Charges reach full | Gain 3 Charges when you are Hit by an Enemy | 53% Chance to Avoid being Stunned during Effect
+[Flask 3] The Writhing Jar | Hallowed Hybrid Flask | (-10--20)% increased Charges per use | (75-65)% reduced Amount Recovered | Instant Recovery | 2 Enemy Writhing Worms escape the Flask when used | Writhing Worms are destroyed when Hit
+[Tree jewel socket 22994] Hollow Oculus | Ghastly Eye Jewel | +7 to all Attributes | +35 to maximum Life | +33 to maximum Mana | 39% chance to Avoid being Poisoned
+[Tree jewel socket 36634] Watcher's Eye | Prismatic Jewel | 5% increased maximum Energy Shield | 6% increased maximum Life | 6% increased maximum Mana | Cannot be Blinded while affected by Precision | Gain a Flask Charge when you deal a Critical Strike while affected by Precision | Unaffected by Elemental Weakness while affected by Purity of Elements
+[Tree jewel socket 6230] Unnatural Instinct | Viridian Jewel | Allocated Small Passive Skills in Radius grant nothing | Grants all bonuses of Unallocated Small Passive Skills in Radius
+[Tree jewel socket 46393] Enthralling Iridescence | Ghastly Eye Jewel | +9 to Strength and Intelligence | +40 to maximum Life | +33 to maximum Mana | 46% chance to Avoid being Poisoned
+[Tree jewel socket 31683] The Light of Meaning | Prismatic Jewel | Passive Skills in Radius also grant 6% increased Lightning Damage
+[Tree jewel socket 46882] Vivid Scar | Large Cluster Jewel | Adds 8 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 12% increased Lightning Damage | Added Small Passive Skills also grant: +3% to Chaos Resistance | 1 Added Passive Skill is Scintillating Idea | 1 Added Passive Skill is Storm Drinker | 1 Added Passive Skill is Widespread Destruction
+[Tree jewel socket 61419] Morbid Orb | Murderous Eye Jewel | Damage Penetrates 1% Elemental Resistances | Corrupted Blood cannot be inflicted on you | +12 to Intelligence | +32 to maximum Mana | 7% chance to Taunt Enemies on Hit with Attacks | Corrupted
+[Tree jewel socket 34483] Lethal Pride | Timeless Jewel | Commanded leadership over 10809 warriors under Akoya | Passives in radius are Conquered by the Karui | Historic

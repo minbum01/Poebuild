@@ -1,0 +1,35 @@
+# dslily_shocknova_archmage_hiero_328  (https://pobb.in/odToShUjixtW)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 95
+  tree spec title: None ; treeVersion 3_27
+  (skill set: None; item set: 1; tree spec: 1)
+  SKILL Weapon 2 : Vaal Haste, Punishment
+  SKILL Weapon 1 : Clarity, Frost Shield, Arrogance
+  SKILL Weapon 1 Swap : Archmage
+  SKILL Weapon 2 Swap : Archmage
+  SKILL Body Armour : Spell Echo, Archmage, Lightning Penetration, Arcane Surge, Shock Nova
+  SKILL Boots : Grace, Eternal Blessing, Flame Dash
+  SKILL Helmet : Arcane Cloak, More Duration, Sigil of Power
+  SKILL Gloves : Frostblink of Wintry Blast, Spell Echo, Archmage, Lightning Penetration
+  STATS {"CombinedDPS": 1458030.2108666, "CritChance": 18, "EnergyShield": 3346, "FullDPS": 0, "Life": 3360, "Mana": 7534, "ManaUnreserved": 7534, "Speed": 6.7833333333333, "TotalDPS": 1458014.5099667, "TotalEHP": 58709.040765593}
+
+## Equipped items (active item set)
+[Flask 5] Masochist's Quicksilver Flask of the Kakapo | Gain 2 Charges when you are Hit by an Enemy | 56% reduced Effect of Curses on you during Effect
+[Weapon 1 Swap] Eagle Cry | Spiraled Wand | Adds 2 to 11 Lightning Damage to Spells and Attacks | 15% increased Spell Damage | 32% increased Fire Damage | +58 to maximum Mana | 22% increased Mana Regeneration Rate | 15% increased Projectile Speed | 17% increased Stun Duration on Enemies
+[Amulet] Atziri's Foible | Paua Amulet | Allocates Mind Drinker | 26% increased Mana Regeneration Rate | +100 to maximum Mana | 22% increased maximum Mana | 81% increased Mana Regeneration Rate | Items and Gems have 25% reduced Attribute Requirements
+[Helmet] Mindspiral | Aventail Helmet | +116 to maximum Mana | Gain 12% of Maximum Mana as Extra Maximum Energy Shield | Enemies Cannot Leech Mana From you | 16% of Damage taken Recouped as Mana | Cannot Leech Mana
+[Weapon 2] Soul Song | Royal Sceptre | 24% increased Elemental Damage | 106% increased Spell Damage | 15% increased Attack Speed | 29% increased Cast Speed | +31 to maximum Mana | 68% increased Mana Regeneration Rate | +69 to maximum Mana
+[Body Armour] Death Shroud | Torturer Garb | Searing Exarch Item | Eater of Worlds Item | 10% of Physical Damage from Hits taken as Cold Damage | 17% increased Lightning Damage | +16% chance to Suppress Spell Damage | 27% increased Evasion and Energy Shield | +106 to maximum Life | +60 to maximum Mana | +24% to Cold Resistance | +43% to Lightning Resistance | 13% increased Stun and Block Recovery
+[Gloves] Blight Palm | Sorcerer Gloves | Searing Exarch Item | Eater of Worlds Item | Inflict Lightning Exposure on Hit, applying -11% to Lightning Resistance | 15% chance to Unnerve Enemies for 4 seconds on Hit | Adds 6 to 10 Cold Damage to Attacks | +67 to maximum Mana | +22% to Fire Resistance | +37% to Cold Resistance | +29% to Chaos Resistance | +69 to maximum Life
+[Boots] Dusk Spark | Carnal Boots | Searing Exarch Item | Eater of Worlds Item | 17% chance to Avoid Elemental Ailments | 34% chance to Avoid being Shocked | +75 to maximum Life | +50 to maximum Mana | +34% to Fire Resistance | +47% to Lightning Resistance | 20% increased Movement Speed | +15% to Cold and Chaos Resistances
+[Ring 1] Viper Twirl | Topaz Ring | +26% to Lightning Resistance | +24 to Intelligence | 22% increased Lightning Damage | +42 to maximum Energy Shield | +94 to maximum Life | +66 to maximum Mana | +40% to Fire Resistance
+[Flask 1] Ebullient Divine Life Flask of Sealing | 48% reduced Amount Recovered | 135% increased Recovery rate | 50% of Recovery applied Instantly | Grants Immunity to Bleeding for 8 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 8 seconds if used while affected by Corrupted Blood
+[Flask 2] Physician's Quartz Flask of Ballast | 19% chance to gain a Flask Charge when you deal a Critical Strike | 65% increased Block and Stun Recovery during Effect
+[Flask 3] Lavianga's Spirit | Sanctified Mana Flask | 46% increased Amount Recovered | 100% increased Recovery rate | Skills Cost no Mana during Effect
+[Flask 4] Specialist's Jade Flask of the Ibex | 27% chance to gain a Flask Charge when you deal a Critical Strike | 54% increased Evasion Rating during Effect
+[Belt] Ghoul Shackle | Stygian Vise | Has 1 Abyssal Socket | +25 to Strength | +115 to maximum Life | +46 to maximum Mana | +26% to Cold Resistance | 17% reduced Flask Charges used | 14% increased Damage
+[Weapon 1] Blood Call | Opal Sceptre | 40% increased Elemental Damage | 66% increased Spell Damage | Adds 1 to 3 Fire Damage to Spells | 23% increased Attack Speed | 24% increased Cast Speed | 30% chance to Shock | +68 to maximum Mana
+[Weapon 2 Swap] Vengeance Spire | Faun's Horn | Adds 10 to 13 Fire Damage to Spells and Attacks | 20% increased Spell Damage | 10% increased Fire Damage | Adds 12 to 22 Fire Damage to Spells | 13% increased Stun Duration on Enemies | +41 to maximum Mana
+[Ring 2] Valako's Sign | Topaz Ring | +25% to Lightning Resistance | 40% increased Damage with Hits against Shocked Enemies | 20% increased Lightning Damage | +33 to maximum Mana | 1% of Damage Leeched as Life against Shocked Enemies | 25% chance to Shock
+[Belt Abyssal Socket 1] Foul Oculus | Ghastly Eye Jewel | +35 to maximum Energy Shield | +32 to maximum Mana | 41% chance to Avoid being Shocked | 37% chance to Avoid Bleeding
+[Tree jewel socket 36634] Fulgent Bliss | Cobalt Jewel | +8 to Strength and Intelligence | 5% increased Cast Speed while Dual Wielding | 10% increased maximum Mana | 7% increased Poison Duration | 4% chance to Poison on Hit
+[Tree jewel socket 61419] Grim Iridescence | Ghastly Eye Jewel | 4% increased Cast Speed | +28 to maximum Energy Shield | 31% chance to Avoid being Shocked | Minions deal 2 to 7 additional Chaos Damage

@@ -1,0 +1,44 @@
+# dapperdd_cracklinglance_archmage_hiero_330  (https://pobb.in/NwvZ7eWTSqqJ)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 97
+  tree spec title: None ; treeVersion 3_29
+  (skill set: None; item set: 1; tree spec: 3)
+  SKILL Gloves : Frostblink of Wintry Blast, Faster Casting, Archmage, Arcane Surge
+  SKILL Boots : Flame Dash, Frost Shield, Eternal Blessing, Wrath
+  SKILL Weapon 2 : Arcane Cloak, More Duration, Automation
+  SKILL Body Armour : Greater Spell Echo, Archmage, Intensify, Overloaded Intensity, Arcane Surge, Shock Nova of Procession, Crackling Lance
+  SKILL Weapon 1 : Sigil of Power, Arrogance, Clarity
+  SKILL Helmet : Conductivity, Arcanist Brand, Elemental Weakness
+  SKILL On Kill Monster Explosion : 
+  STATS {"CombinedDPS": 45099055.009539, "CritChance": 100, "EnergyShield": 4667, "FullDPS": 0, "Life": 3178, "Mana": 6966, "ManaUnreserved": 6966, "Speed": 6.84, "TotalDPS": 45097079.896581, "TotalEHP": 206927.12871549}
+
+## Equipped items (active item set)
+[Weapon 1] New Item | Profane Wand | 14% increased Cast Speed | 109% increased Spell Damage | 30% increased Cast Speed | +172 to maximum Mana | (4-5)% chance to deal Double Damage
+[Weapon 1 Swap] Doom Spell | Prophecy Wand | 37% increased Spell Damage | Adds 1 to 5 Lightning Damage to Spells | +33% to Global Critical Strike Multiplier | 28% increased Projectile Speed | 34% increased Stun Duration on Enemies
+[Weapon 2] Empyrean Chant | Titanium Spirit Shield | Shaper Item | 74% increased Chance to Block | 11% Chance to Block Spell Damage | +103 to maximum Life | +10% to all Elemental Resistances | +28% to Fire Resistance | Recover 5% of Energy Shield when you Block
+[Helmet] Mindspiral | Aventail Helmet | +2 to Level of Socketed AoE Gems | +1 to Maximum Power Charges | +114 to maximum Mana | Gain 14% of Maximum Mana as Extra Maximum Energy Shield | Enemies Cannot Leech Mana From you | 12% of Damage taken Recouped as Mana | Cannot Leech Mana | Corrupted
+[Body Armour] Entropy Veil | Twilight Regalia | Searing Exarch Item | Eater of Worlds Item | 5% Chance to Block Attack Damage | +22% to Critical Strike Multiplier for Spell Damage | +186 to maximum Life | +42 to Intelligence | 109% increased Energy Shield | +64 to maximum Mana | +14% to Fire and Chaos Resistances | Fractured Item
+[Gloves] Foe Hand | Conjurer Gloves | Searing Exarch Item | Eater of Worlds Item | Inflict Lightning Exposure on Hit, applying -11% to Lightning Resistance | 15% chance to Unnerve Enemies for 4 seconds on Hit | +432 to Accuracy Rating | 89% increased Energy Shield | +117 to maximum Life | +70 to maximum Mana | +33% to Cold Resistance | +36% to Lightning Resistance
+[Boots] Skyforth | Sorcerer Boots | +(60-120) to maximum Mana | 30% increased Movement Speed | 25% chance to gain a Power Charge on Critical Strike | 12% increased Reservation Efficiency of Skills | You have no Life Regeneration | Stun Threshold is based on 500% of your Mana instead of Life
+[Amulet] New Item | Jade Amulet | Allocates Whispers of Doom | +(20-30) to Dexterity | +102 to maximum Life | +71 to maximum Mana | +18% to all Elemental Resistances | (37-43)% increased Damage while Leeching | +(35-41)% to Global Critical Strike Multiplier
+[Ring 1] Soul Spiral | Amethyst Ring | +27% to Chaos Resistance | +53 to Strength | Adds 14 to 29 Cold Damage to Attacks | +101 to maximum Life | +21 to maximum Mana | +40% to Chaos Resistance | +1 to Minimum Endurance Charges | Fractured Item
+[Ring 2] Berek's Respite | Two-Stone Ring | +(12-16)% to Fire and Lightning Resistances | Adds (20-25) to (30-50) Fire Damage to Spells and Attacks | (25-30)% increased Lightning Damage | +(30-40) to maximum Mana | When you Kill a Shocked Enemy, inflict an equivalent Shock on each nearby Enemy | When you Kill an Ignited Enemy, inflict an equivalent Ignite on each nearby Enemy
+[Belt] Darkness Enthroned | Stygian Vise | Has 1 Abyssal Socket | Has 1 Abyssal Socket | 100% increased Effect of Socketed Abyss Jewels
+[Belt Abyssal Socket 1] New Item | Ghastly Eye Jewel | +35 to maximum Mana | +10% to all Elemental Resistances | 50% chance to Avoid being Shocked
+[Belt Abyssal Socket 2] Enthralling Sight | Hypnotic Eye Jewel | +40 to maximum Mana | +10% to Chaos Resistance | 1 to 30 Added Spell Lightning Damage while Dual Wielding | 8% chance to Avoid Elemental Ailments while you have Elusive | 14% increased Effect of Lightning Ailments | Corrupted
+[Graft 1] Memory Reach | Draining Eshgraft | Spell Skills have 10% increased Area of Effect | Uses level 30 Enervating Grasp | 14% increased maximum Mana | 83% increased Graftblood stored | Skills used by this Graft have 185% increased Critical Strike Chance | Skills used by this Graft have +36% to Critical Strike Multiplier | Enervating Grasp used by this Graft creates 3 additional Hands
+[Graft 2] Memory Husk | Storming Eshgraft | Adds 4 to 18 Lightning Damage | Uses level 30 Wreathed in Light | 14% increased maximum Mana | 12% increased Graftblood stored | Skills used by this Graft have 193% increased Critical Strike Chance | Skills used by this Graft have +37% to Critical Strike Multiplier | Skills used by this Graft deal 19% increased Damage
+[Flask 1] Bottled Faith | Sulphur Flask | Creates Consecrated Ground on Use | 19% reduced Duration | Consecrated Ground created by this Flask has Tripled Radius | Consecrated Ground created during Effect applies 8% increased Damage taken to Enemies | 127% increased Critical Strike Chance against Enemies on Consecrated Ground during Effect
+[Flask 2] Oriath's End | Bismuth Flask | Reused at the end of this Flask's effect | 21% increased Charge Recovery | Enemies you Kill during Effect have a 27% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element
+[Flask 3] Experimenter's Quicksilver Flask of the Owl | Used when Charges reach full | 39% increased Duration | 65% reduced Effect of Curses on you during Effect
+[Flask 4] Experimenter's Silver Flask of Incision | Used when Charges reach full | 38% increased Duration | 53% increased Critical Strike Chance during Effect
+[Flask 5] Experimenter's Diamond Flask of Craft | Used when Charges reach full | 39% increased Duration | 50% Chance to Avoid being Stunned during Effect
+[Tree jewel socket 6230] Militant Faith | Timeless Jewel | Carved to glorify 5352 new faithful converted by High Templar Dominus | Passives in radius are Conquered by the Templars | 4% increased Elemental Damage per 10 Devotion | 1% reduced Mana Cost of Skills per 10 Devotion | Historic
+[Tree jewel socket 7960] Ghoul Ornament | Large Cluster Jewel | Adds 8 Passive Skills | 2 Added Passive Skills are Jewel Sockets | Added Small Passive Skills grant: 12% increased Lightning Damage | 1 Added Passive Skill is Doryani's Lesson | 1 Added Passive Skill is Scintillating Idea | 1 Added Passive Skill is Storm Drinker
+[Tree jewel socket 9408] Apex Mode | Cobalt Jewel | (20-25)% increased Spell Damage | Spells have 10% reduced Critical Strike Chance per Intensity | Spells which have gained Intensity Recently gain 1 Intensity every 0.5 Seconds
+[Tree jewel socket 12613] Loath Scar | Cobalt Jewel | +15% to Critical Strike Multiplier with Elemental Skills | 10% increased maximum Mana | +(2-3)% Chance to Block Attack Damage while holding a Shield
+[Tree jewel socket 26196] Replica Reckless Defence | Cobalt Jewel | +6% Chance to Block Spell Damage | +6% Chance to Block Attack Damage | +10% chance to be Frozen, Shocked and Ignited | Corrupted
+[Tree jewel socket 28475] Stormshroud | Viridian Jewel | +(10-15)% to Lightning Resistance | Modifiers to Chance to Avoid being Shocked apply to all Elemental Ailments
+[Tree jewel socket 29712] Nadir Mode | Cobalt Jewel | (20-25)% increased Spell Damage | Spells have (30-50)% increased Critical Strike Chance per Intensity | Spells which have gained Intensity Recently lose 1 Intensity every 0.5 Seconds
+[Tree jewel socket 31683] Unnatural Instinct | Viridian Jewel | Damage Penetrates 1% Lightning Resistance | You cannot be Maimed | Allocated Small Passive Skills in Radius grant nothing | Grants all bonuses of Unallocated Small Passive Skills in Radius | Corrupted
+[Tree jewel socket 36634] Watcher's Eye | Prismatic Jewel | (4-6)% increased maximum Energy Shield | (4-6)% increased maximum Life | (4-6)% increased maximum Mana | (10-15)% chance to Recover 10% of Mana when you use a Skill while affected by Clarity | Damage Penetrates (10-15)% Lightning Resistance while affected by Wrath
+[Tree jewel socket 61419] Intuitive Leap | Viridian Jewel | Passive Skills in Radius can be Allocated without being connected to your tree | Passage | Corrupted

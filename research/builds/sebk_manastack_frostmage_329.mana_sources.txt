@@ -1,0 +1,45 @@
+# PoB mana/int source breakdown for sebk_manastack_frostmage_329 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=18237 Int=2210 ES=17527
+Mana BASE   1105.0  Item:66:The Golden Charlatan, Lion Sword | Mana
+Mana BASE   1105.0  Intelligence | Mana
+Mana BASE    622.0  Base | Mana
+Mana BASE    192.0  Tree:Mana | Mana
+Mana BASE    171.0  Tree:Spell Damage | Mana
+Mana BASE     70.0  Item:22:Viper Jack, Twilight Regalia | Mana
+Mana BASE     63.0  Item:30:Glyph Fist, Warlock Gloves | Mana
+Mana BASE     56.0  Item:59:Brimstone Nail, Helical Ring | Mana
+Mana BASE     56.0  Item:33:Kalandra's Touch, Ring | Mana
+Mana BASE     14.0  Tree:Damage and Mana | Mana
+Mana INC    152.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Divine Guidance | Mana
+Mana INC     30.0  Tree:Forethought | Mana
+Mana INC     24.0  Tree:Life | Mana
+Mana INC     24.0  Tree:Mana Regeneration, Mana | Mana
+Mana INC     20.0  Tree:Mind Drinker | Mana
+Mana INC     20.0  Tree:Deep Thoughts | Mana
+Mana INC     20.0  Item:51:Healthy Mind, Cobalt Jewel | Mana
+Mana INC     20.0  Tree:Cruel Preparation | Mana
+Mana INC     18.0  Tree:Energy Shield and Mana | Mana
+Mana INC     16.0  Tree:Insightfulness | Mana
+Mana INC     15.0  Item:22:Viper Jack, Twilight Regalia | Mana
+Mana INC     15.0  Tree:Arcane Capacitor | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC      9.0  Item:31:Indigon, Hubris Circlet | Mana
+Mana INC      5.0  Item:56:Watcher's Eye, Prismatic Jewel | Mana
+Int BASE    309.0  Tree:Mana | Int
+Int BASE    270.0  Tree:Intelligence | Int
+Int BASE    160.0  Tree:Spell Damage | Int
+Int BASE     90.0  Item:33:Kalandra's Touch, Ring | Int
+Int BASE     90.0  Item:59:Brimstone Nail, Helical Ring | Int
+Int BASE     52.0  Item:22:Viper Jack, Twilight Regalia | Int
+Int BASE     52.0  Item:30:Glyph Fist, Warlock Gloves | Int
+Int BASE     40.0  Tree:Utmost Intellect | Int
+Int BASE     23.0  Base | Int
+Int BASE     20.0  Tree:Deep Thoughts | Int
+Int BASE     10.0  Tree:Retribution | Int
+Int INC     45.0  Item:6:Vengeance Clasp, Simplex Amulet | Int
+Int INC     18.0  Item:22:Viper Jack, Twilight Regalia | Int
+Int INC     15.0  Item:38:Bound By Destiny, Prismatic Jewel | Int
+Int INC      8.0  Tree:Utmost Intellect | Int
+Int INC      7.0  Item:1:Headhunter, Leather Belt | Int
+Int INC      5.0  Tree:Attributes Mastery | Int

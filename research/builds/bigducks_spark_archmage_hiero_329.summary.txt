@@ -1,0 +1,28 @@
+# bigducks_spark_archmage_hiero_329  (https://pobb.in/oLWVUO1gqaMo)  -- auto-extracted from PoB XML, item text verbatim from PoB
+===== Templar Hierophant 73
+  tree spec title: Ball Lightning of Orbiting ; treeVersion 3_28
+  (skill set: Ball Lightning of Orbiting; item set: 16; tree spec: 15)
+  SKILL Helmet : Ball Lightning of Orbiting, Arcane Surge, Slower Projectiles, Archmage
+  SKILL Gloves : Shield Charge, Momentum, Faster Attacks
+  SKILL Weapon 1 : Flame Dash
+  SKILL Boots : Arcane Cloak, More Duration, Automation
+  SKILL Body Armour : Frost Shield, Sigil of Power, Punishment, Arcanist Brand
+  SKILL Weapon 2 : Grace, Eternal Blessing
+  STATS {"CombinedDPS": 124044.11084027, "CritChance": 16.92, "EnergyShield": 1170, "FullDPS": 0, "Life": 3226, "Mana": 3044, "ManaUnreserved": 3044, "Speed": 4.5552, "TotalDPS": 123945.7894272, "TotalEHP": 41769.781676221}
+
+## Equipped items (active item set)
+[Flask 2] Transgressor's Jade Flask of Composure | Used when Charges reach full | Gain 1 Charge when you are Hit by an Enemy | 34% Chance to Avoid being Stunned during Effect
+[Flask 4] Seething Divine Life Flask of Alleviation | 66% reduced Amount Recovered | Instant Recovery | Grants Immunity to Bleeding for 9 seconds if used while Bleeding | Grants Immunity to Corrupted Blood for 9 seconds if used while affected by Corrupted Blood
+[Weapon 1] Rune Star | Crystal Sceptre | 30% increased Elemental Damage | +15% to Damage over Time Multiplier | 28% increased Fire Damage | +12% to Global Critical Strike Multiplier | +106 to maximum Mana | 5% increased Damage per Endurance Charge | Adds 22 to 48 Fire Damage to Spells
+[Amulet] Onslaught Collar | Jade Amulet | +22 to Dexterity | +14 to maximum Energy Shield | 3% increased maximum Energy Shield | +18 to maximum Mana | +6% to all Elemental Resistances | +11% to Cold Resistance | +13% to Lightning Resistance
+[Helmet] Skull Veil | Harlequin Mask | Searing Exarch Item | Eater of Worlds Item | 6% increased Effect of Arcane Surge on you | 4% increased Damage per Power Charge | +37 to Intelligence | +77 to maximum Life | +42 to maximum Mana | +33% to Fire Resistance | +19% to Cold Resistance | 43% increased Evasion and Energy Shield
+[Weapon 2] Foe Span | Polished Spiked Shield | +5% chance to Suppress Spell Damage | +228 to Accuracy Rating | +74 to maximum Life | Regenerate 21.5 Life per second | +32% to Cold Resistance | 48% increased Evasion and Energy Shield
+[Gloves] Kraken Talons | Eelskin Gloves | +22 to Strength | Adds 2 to 4 Physical Damage to Attacks | 49% increased Evasion Rating | +111 to maximum Life | +15% to Fire and Cold Resistances
+[Boots] Victory Spur | Ambush Boots | Searing Exarch Item | Eater of Worlds Item | 5% increased Cooldown Recovery Rate | 4% increased Action Speed | +25 to Dexterity | +10 to maximum Energy Shield | +23 to maximum Life | +44% to Lightning Resistance | 30% increased Movement Speed | +46 to maximum Life
+[Ring 1] Soul Coil | Coral Ring | +22 to maximum Life | +71 to maximum Life | Regenerate 33.3 Life per second | +57 to maximum Mana | +29% to Lightning Resistance | Gain 2 Life per Enemy Hit with Attacks | +13% to Fire and Cold Resistances
+[Ring 2] Bramble Coil | Two-Stone Ring | +13% to Fire and Lightning Resistances | +12 to all Attributes | Adds 3 to 42 Lightning Damage to Attacks | 10% increased Cast Speed | +20 to maximum Energy Shield | +28% to Lightning Resistance
+[Belt] Domination Shackle | Leather Belt | +26 to maximum Life | +48 to maximum Life | +24% to Chaos Resistance | 26% increased Flask Charges gained | 8% increased Flask Life Recovery rate | +15 to Strength
+[Flask 1] Wide Quicksilver Flask of Stiffness | +18 to Maximum Charges | 56% increased Block and Stun Recovery during Effect
+[Flask 5] Viscous Eternal Mana Flask of Entropy | 56% increased Recovery rate | Grants Immunity to Chill for 13 seconds if used while Chilled | Grants Immunity to Freeze for 13 seconds if used while Frozen
+[Body Armour] Demon Shelter | Sadist Garb | 63% increased Evasion and Energy Shield | +130 to maximum Life | +38% to Fire Resistance | 13% increased Stun and Block Recovery | +14% to Cold and Lightning Resistances
+[Flask 3] Abundant Quartz Flask of Tree Moss | +29 to Maximum Charges | 33% chance to Avoid being Shocked during Effect

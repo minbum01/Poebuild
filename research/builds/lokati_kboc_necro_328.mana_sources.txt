@@ -1,0 +1,39 @@
+# PoB mana/int source breakdown for lokati_kboc_necro_328 (modDB:Tabulate, aggregated by source; generated 2026-12-02 with local PoB, tree kept)
+@@ Mana=4631 Int=623 ES=8498
+Mana BASE    610.0  Base | Mana
+Mana BASE    311.0  Intelligence | Mana
+Mana BASE    300.0  Item:35:Shavronne's Revelation, Moonstone Ring | Mana
+Mana BASE    159.0  Item:15:New Item, Prophecy Wand | Mana
+Mana BASE     54.0  Item:62:New Item, Cerulean Ring | Mana
+Mana BASE     20.0  Tree:Mana | Mana
+Mana BASE     16.0  Tree:Energy Shield and Mana | Mana
+Mana INC     50.0  Tree:Mana | Mana
+Mana INC     30.0  Tree:Arcane Will | Mana
+Mana INC     24.0  Tree:Life | Mana
+Mana INC     20.0  Tree:Cruel Preparation | Mana
+Mana INC     20.0  Tree:Prodigal Perfection | Mana
+Mana INC     20.0  Item:10:Healthy Mind, Cobalt Jewel | Mana
+Mana INC     18.0  Tree:Energy Shield and Mana | Mana
+Mana INC     16.0  Tree:Insightfulness | Mana
+Mana INC     16.0  Tree:Thrill Killer | Mana
+Mana INC     10.0  Tree:Mana and Increased Mana Cost | Mana
+Mana INC     10.0  Item:62:New Item, Cerulean Ring | Mana
+Mana INC      8.0  Tree:Mana and Mana Regeneration | Mana
+Mana INC      5.0  Tree:Mana and Spell Damage | Mana
+Mana INC      5.0  Item:61:Watcher's Eye, Prismatic Jewel | Mana
+Mana INC      5.0  Tree:Mana and Spell Block | Mana
+Mana INC    -42.0  Item:57:Whispers of Infinity, Seaglass Amulet | Mana
+Int BASE    300.0  Tree:Intelligence | Int
+Int BASE     71.0  Item:35:Shavronne's Revelation, Moonstone Ring | Int
+Int BASE     57.0  Item:46:New Item, Lich's Circlet | Int
+Int BASE     56.0  Item:62:New Item, Cerulean Ring | Int
+Int BASE     45.0  Item:1:Split Personality, Crimson Jewel | Int
+Int BASE     45.0  Item:2:Split Personality, Crimson Jewel | Int
+Int BASE     41.0  Item:25:New Item, Warlock Boots | Int
+Int BASE     32.0  Base | Int
+Int BASE     20.0  Tree:Disintegration | Int
+Int BASE     10.0  Tree:Arcane Will | Int
+Int BASE      5.0  Tree:Armour | Int
+Int BASE      5.0  Tree:Mana Regeneration and Intelligence | Int
+Int BASE      5.0  Tree:Spell Damage and Intelligence | Int
+Int INC    -10.0  Tree:Runegraft of the Fortress | Int
