@@ -17,7 +17,7 @@ anoints = [a for a in cand["anoints"] if not IRRELEVANT.search(a["text"])
 stages = {
   "supports": [{"name": f"+{g}", "ops": [{"op": "gem", "group": "Main", "index": 7, "name": g}]} for g in cand["supports"]],
   "anoints": [{"name": f"도유 {a['name']}", "ops": [{"op": "anoint", "line": f"Allocates {a['name']}"}]} for a in anoints],
-  "corrupted": [{"name": f"{slot}: {t.replace(chr(10), ' / ')}", "ops": [{"op": "implicit", "slot": slot, "line": l} for l in t.split("\n")]}
+  "corrupted": [{"name": f"{slot}: {t.replace(chr(10), ' / ')}", "ops": [{"op": "implicits", "slot": slot, "lines": t.split("\n")[:2]}]}
                 for slot, ts in cand["corrupted"].items() if slot != "Ring 2" for t in ts],
   "toggles": [{"name": f"{g} 끔", "ops": [{"op": "toggle", "group": g, "enabled": False}]} for g in ("Precision",)] + [{"name": "Spellslinger+Tornado 켬", "ops": [{"op": "addgroup", "label": "Spellslinger", "gems": ["Spellslinger", "Tornado"]}]}],
 }

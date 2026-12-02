@@ -38,3 +38,8 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - [PoB] Watcher's Eye 3줄(Clarity MoM + Precision 공속 15% + Precision 공격피해 60%) → DPS +7.8%.
 - [확인] Hunter 4개 구성(max4): 반지 2 + 장갑 + 몸통 Cloak(H). Ralakesh 는 비영향.
 - 클러스터(SebK식) 손해: research/opt/cluster_test.md
+
+## 정정 (2026-12-02): 타락 고정옵션 누적 버그
+- optimize_b/combine_b 가 타락을 '추가'로 처리 → pso3~pso9 에 고정옵션 3~4줄·중복(예: 투구 "+1 to Maximum Power Charges" x3) 누적. 게임상 불가(이중 타락 최대 2, 타락은 고정옵션 교체).
+- 정리 후 권능 충전 12→8, MoM 72→68%(물리 98%, 누수 2%) → 트리 Overcharge/Instability/Infused 로 충전 10 → 물리 100% 회복 (pso11).
+- Aylardex 제거 시: 공통 MoM 60%(40+10+10), 물리/번개 90% → 10% 부족. 대체 공급원 없음(3.30 가중치 0) → Aylardex 필수.

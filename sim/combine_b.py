@@ -42,7 +42,7 @@ stage2 = []
 cands = json.load(open(ROOT / f"experiments/cand_{TAG}.json"))
 def cor_ops(r):
     slot, txt = r["name"].split(": ", 1)
-    return [{"op": "implicit", "slot": slot, "line": l} for l in txt.split(" / ")]
+    return [{"op": "implicits", "slot": slot, "lines": txt.split(" / ")[:2]}]   # 타락 = 고정옵션 교체(추가 아님)
 # 타락: 부위별 후보 상위 3개씩 순차 적용 (좌표하강)
 for slot in sorted(by_slot):
     rs = sorted([r for r in cor if r["name"].startswith(slot + ":")], key=lambda r: score(r["m"]), reverse=True)[:3]
