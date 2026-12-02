@@ -18,6 +18,9 @@ do local s = build.itemsTab.slots["Amulet"]; local it = s and build.itemsTab.ite
     for _, m in ipairs(it.enchantModLines or {}) do if m.line:find("Allocates ") then c = c + 1 end end
     for _, m in ipairs(it.explicitModLines) do if m.line:find("^Allocates ") and m.crafted then c = c + 1 end end
     if c > 1 then bad[#bad + 1] = "도유 " .. c .. "개" end end end
+-- 젬 레벨 <= naturalMaxLevel
+for _, g in ipairs(build.skillsTab.socketGroupList) do for _, gi in ipairs(g.gemList) do
+  if gi.gemData and gi.gemData.naturalMaxLevel and gi.level > gi.gemData.naturalMaxLevel then bad[#bad + 1] = ("젬 %s 레벨 %d > %d"):format(gi.nameSpec, gi.level, gi.gemData.naturalMaxLevel) end end end
 local used = build.spec:CountAllocNodes(); local budget = build.characterLevel - 1 + 23
 if used > budget then bad[#bad + 1] = ("포인트 %d/%d"):format(used, budget) end
 print(#bad == 0 and "@@AUDIT@@OK" or ("@@AUDIT@@FAIL " .. table.concat(bad, " | ")))
