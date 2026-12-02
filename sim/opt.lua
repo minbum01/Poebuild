@@ -53,6 +53,9 @@ ops.gem = function(o)
   local g = group(o.group); if not g then return false end
   g.gemList[o.index] = { nameSpec = o.name, level = o.level or 20, quality = o.quality or 20, enabled = true, enableGlobal1 = true, enableGlobal2 = true, count = 1 }
   build.skillsTab:ProcessSocketGroup(g)
+  -- 레벨은 젬의 실제 최대치(naturalMaxLevel)를 넘지 않게 (각성 젬 5, Enhance 4 등)
+  local gi = g.gemList[o.index]
+  if gi.gemData and gi.gemData.naturalMaxLevel and gi.level > gi.gemData.naturalMaxLevel then gi.level = gi.gemData.naturalMaxLevel; build.skillsTab:ProcessSocketGroup(g) end
   return g.gemList[o.index].gemData ~= nil
 end
 ops["node+"] = function(o) for _, n in pairs(build.spec.nodes) do if (n.dn == o.name or n.id == o.id) and n.path and not n.alloc then build.spec:AllocNode(n) return true end end return false end
@@ -189,6 +192,15 @@ ops.influence = function(o)  -- {op="influence", slot, name="Hunter"}: 현재 �
   local raw = slotRaw(o.slot); if not raw then return false end
   local a, b, c, rest = raw:match("^([^\n]*)\n([^\n]*)\n([^\n]*)\n(.*)$")
   return setItem(o.slot, a .. "\n" .. b .. "\n" .. c .. "\n" .. o.name .. " Item\n" .. rest)
+end
+ops.fixgems = function(o)  -- 모든 젬 레벨을 naturalMaxLevel 이하로
+  for _, g in ipairs(build.skillsTab.socketGroupList) do
+    for _, gi in ipairs(g.gemList) do
+      if gi.gemData and gi.gemData.naturalMaxLevel and gi.level > gi.gemData.naturalMaxLevel then gi.level = gi.gemData.naturalMaxLevel end
+    end
+    build.skillsTab:ProcessSocketGroup(g)
+  end
+  return true
 end
 ops.config = function(o) build.configTab.input[o.key] = o.value; return true end
 

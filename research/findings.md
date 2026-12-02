@@ -51,3 +51,8 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - Grand Spectrum 색 조합 비교(pso13g 기준): Cobalt×2 유지가 최선(점수 11.372). 3.30 현재 판엔 마나/ES 없음(마나는 Pre 3.10). 3번째 GS는 홈 비용으로 EHP 136k→121k. Cobalt+Viridian(2개)은 최소 9 → 충전 최소 시 누수 1%.
 - GS 1 Cobalt(최소권능) + 2 Viridian(원소피해 15%/GS) + 반지·장갑 재최적화 → DPS 1.92M EHP 126k 점수 11.383 (pso13h). 최소 충전 10=최대 미만이지만 10에서 물리 100%라 누수 0.
 - 최소 격분: GS Viridian 격분판 1개(+3) → 격분 3(최대). 방패/목걸이 '+1 min frenzy' 타락을 막기확률로 교체 → DPS 1.86M EHP 141k 점수 11.418 (pso13i). 최소 인내는 Conviction(+4)으로 이미 최대 4라 무효.
+
+## 정정 (2026-12-02): 젬 레벨 오류
+- 최적화 도구의 젬 추가 기본값이 레벨 20 → 각성 젬/특수 젬이 최대치 초과로 계산됨: Awakened Enhance 20(실제 최대 4), Invert the Rules 15(3), Awakened Elemental Focus 20(5), Awakened EDwA 20(5).
+- pso13i 정정: DPS 1,863,447 → 969,149 (EHP 140,568 동일). 이전 DPS 보고 전부 과대.
+- 수정: gem op 에 naturalMaxLevel 상한, fixgems op 추가. 보조젬 탐색 재실행.
