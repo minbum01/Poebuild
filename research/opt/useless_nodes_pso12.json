@@ -1,0 +1,80 @@
+[
+ {
+  "id": 15405,
+  "name": "Damage Over Time",
+  "self": -0.0,
+  "path": 74.79028434585875
+ },
+ {
+  "id": 15064,
+  "name": "Strength",
+  "self": -0.0,
+  "path": 101.50594526256916
+ },
+ {
+  "id": 20228,
+  "name": "Energy Shield",
+  "self": -0.0,
+  "path": 143.3182635014583
+ },
+ {
+  "id": 31931,
+  "name": "Strength",
+  "self": -0.0,
+  "path": 106.98031439595795
+ },
+ {
+  "id": 28330,
+  "name": "Strength",
+  "self": -0.0,
+  "path": 62.094627475587586
+ },
+ {
+  "id": 33740,
+  "name": "Life",
+  "self": -0.0,
+  "path": 74.79028434585875
+ },
+ {
+  "id": 62970,
+  "name": "Shield Cast Speed",
+  "self": -0.0,
+  "path": 9.32449786112485
+ },
+ {
+  "id": 46578,
+  "name": "Strength",
+  "self": -0.0,
+  "path": 74.79028434585875
+ },
+ {
+  "id": 22315,
+  "name": "Mana Regeneration",
+  "self": -0.0,
+  "path": 14.248794977403739
+ },
+ {
+  "id": 2913,
+  "name": "Avoid Elemental Ailments",
+  "self": -0.0,
+  "path": 129.45250300346132
+ },
+ {
+  "id": 46910,
+  "name": "Strength",
+  "self": -0.0,
+  "path": 74.79028434585875
+ },
+ {
+  "id": 35556,
+  "name": "Cold Damage",
+  "self": 0.012144718236255531,
+  "path": 142.42007075081452
+ },
+ {
+  "id": 50862,
+  "name": "Physical Damage",
+  "self": 0.04828607811235471,
+  "path": 129.45250300346132
+ }
+]
