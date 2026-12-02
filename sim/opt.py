@@ -24,6 +24,7 @@ def evaluate(base_xml, cands, chunk=40):
 def score(m):
     """누수 있으면 탈락. 목표 대비 로그 점수(둘 다 목표 넘으면 넘친 만큼 작게 가산)."""
     if m["leak"] > 1e-6 or m.get("leakMin", 0) > 1e-6: return -1e9
+    if m.get("Net", 0) < 0: return -1e8 + m.get("Net", 0)   # 마나 유지 불가 = 탈락 (적자 작을수록 덜 나쁨)
     # 최대치 추구: DPS 와 EHP 를 같은 비중의 로그합으로 (목표치 넘어도 계속 올림)
     return math.log10(max(m["DPS"], 1)) + math.log10(max(m["EHP"], 1))
 

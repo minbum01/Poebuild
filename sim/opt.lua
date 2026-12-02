@@ -182,6 +182,17 @@ end
 ops.config = function(o) build.configTab.input[o.key] = o.value; return true end
 
 local types = { "Physical", "Lightning", "Cold", "Fire", "Chaos" }
+-- PoB 미반영 마나 회복: "X% chance to Recover Y% of Mana when you use a Skill" (Watcher's Eye 등) → 기대값 X*Y*마나*공속
+local function manualRecover(o)
+  local tot = 0
+  for _, it in pairs(build.itemsTab.items) do
+    for _, ml in ipairs(it.explicitModLines or {}) do
+      local c, p = ml.line:match("(%d+)%% chance to Recover (%d+)%% of Mana when you use a Skill")
+      if c then tot = tot + tonumber(c) / 100 * tonumber(p) / 100 * (o.Mana or 0) * (o.Speed or 0) end
+    end
+  end
+  return tot
+end
 local function metrics()
   local o = build.calcsTab.mainOutput
   local shift = build.calcsTab.mainEnv.player.damageShiftTable
@@ -201,7 +212,12 @@ local function metrics()
   for _, t in ipairs(types) do local h = o[t .. "MaximumHitTaken"]; if h and h < minHit then minHit = h end end
   return { DPS = o.CombinedDPS, EHP = o.TotalEHP, leak = leak, Mana = o.Mana, ManaUnreserved = o.ManaUnreserved,
     MoMraw = build.calcsTab.mainEnv.player.modDB:Sum("BASE", nil, "DamageTakenFromManaBeforeLife"), minHit = minHit,
-    Phys = o.PhysicalMaximumHitTaken, Crit = o.CritChance, Charges = o.PowerCharges }
+    Phys = o.PhysicalMaximumHitTaken, Crit = o.CritChance, Charges = o.PowerCharges,
+    Regen = o.ManaRegenRecovery or 0, Leech = o.ManaLeechGainRate or 0, Speed = o.Speed or 0,
+    -- 마나 순수지: 재생+흡수 - (Mind of the Council "Lose 3% of Mana when you use an Attack Skill", PoB 미반영)
+    Manual = manualRecover(o),
+    Net = (o.ManaRegenRecovery or 0) + (o.ManaLeechGainRate or 0) + manualRecover(o)
+          - ((build.calcsTab.mainEnv.player.itemList and (function() for _, it in pairs(build.itemsTab.items) do if it.title and it.title:find("Mind of the Council") then return 0.03 end end return 0 end)()) or 0) * (o.Mana or 0) * (o.Speed or 0) }
 end
 local function clean(v) if v == math.huge then return 1e15 end return v end
 local best
