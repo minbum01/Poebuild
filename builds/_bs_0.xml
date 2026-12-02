@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PathOfBuilding>
 	<Build ascendClassName="Hierophant" bandit="None" characterLevelAutoMode="false" className="Templar" level="95" mainSocketGroup="1" pantheonMajorGod="None" pantheonMinorGod="None" targetVersion="3_0" viewMode="CALCS">
-		<PlayerStat stat="AverageDamage" value="108994.86"/>
-		<PlayerStat stat="AverageBurstDamage" value="108994.86"/>
+		<PlayerStat stat="AverageDamage" value="112995.68"/>
+		<PlayerStat stat="AverageBurstDamage" value="112995.68"/>
 		<PlayerStat stat="Speed" value="7.863186"/>
 		<PlayerStat stat="PreEffectiveCritChance" value="22.45"/>
 		<PlayerStat stat="CritChance" value="22.45"/>
 		<PlayerStat stat="CritMultiplier" value="1"/>
 		<PlayerStat stat="HitChance" value="100"/>
-		<PlayerStat stat="TotalDPS" value="857046.85722396"/>
+		<PlayerStat stat="TotalDPS" value="888506.04903648"/>
 		<PlayerStat stat="TotalDot" value="0"/>
-		<PlayerStat stat="WithBleedDPS" value="857046.85722396"/>
-		<PlayerStat stat="WithIgniteDPS" value="857046.85722396"/>
-		<PlayerStat stat="WithPoisonDPS" value="857046.85722396"/>
+		<PlayerStat stat="WithBleedDPS" value="888506.04903648"/>
+		<PlayerStat stat="WithIgniteDPS" value="888506.04903648"/>
+		<PlayerStat stat="WithPoisonDPS" value="888506.04903648"/>
 		<PlayerStat stat="TotalDotDPS" value="0"/>
-		<PlayerStat stat="MirageDPS" value="631937.89541637"/>
-		<PlayerStat stat="CullingDPS" value="165442.75029337"/>
+		<PlayerStat stat="MirageDPS" value="655142.47748226"/>
+		<PlayerStat stat="CullingDPS" value="171516.50294653"/>
 		<PlayerStat stat="ReservationDPS" value="0"/>
-		<PlayerStat stat="CombinedDPS" value="1654427.5029337"/>
+		<PlayerStat stat="CombinedDPS" value="1715165.0294653"/>
 		<PlayerStat stat="ManaCost" value="30"/>
 		<PlayerStat stat="ManaPercentCost" value="0"/>
 		<PlayerStat stat="ManaPerSecondCost" value="0"/>
@@ -35,31 +35,31 @@
 		<PlayerStat stat="ReqStr" value="98"/>
 		<PlayerStat stat="Dex" value="99"/>
 		<PlayerStat stat="ReqDex" value="156"/>
-		<PlayerStat stat="Int" value="392"/>
+		<PlayerStat stat="Int" value="413"/>
 		<PlayerStat stat="ReqInt" value="245"/>
 		<PlayerStat stat="Devotion" value="0"/>
-		<PlayerStat stat="TotalEHP" value="113762.79491829"/>
-		<PlayerStat stat="PhysicalMaximumHitTaken" value="10466"/>
-		<PlayerStat stat="LightningMaximumHitTaken" value="126646"/>
-		<PlayerStat stat="FireMaximumHitTaken" value="126646"/>
-		<PlayerStat stat="ColdMaximumHitTaken" value="126646"/>
+		<PlayerStat stat="TotalEHP" value="118202.02366927"/>
+		<PlayerStat stat="PhysicalMaximumHitTaken" value="10841"/>
+		<PlayerStat stat="LightningMaximumHitTaken" value="131587"/>
+		<PlayerStat stat="FireMaximumHitTaken" value="131587"/>
+		<PlayerStat stat="ColdMaximumHitTaken" value="131587"/>
 		<PlayerStat stat="ChaosMaximumHitTaken" value="inf"/>
 		<PlayerStat stat="MainHandAccuracy" value="3807"/>
 		<PlayerStat stat="Life" value="1"/>
-		<PlayerStat stat="Spec:LifeInc" value="4"/>
+		<PlayerStat stat="Spec:LifeInc" value="9"/>
 		<PlayerStat stat="LifeUnreserved" value="1"/>
 		<PlayerStat stat="LifeRecoverable" value="1"/>
 		<PlayerStat stat="LifeUnreservedPercent" value="100"/>
 		<PlayerStat stat="LifeRegenRecovery" value="0"/>
 		<PlayerStat stat="LifeLeechGainRate" value="0"/>
-		<PlayerStat stat="Mana" value="7744"/>
-		<PlayerStat stat="Spec:ManaInc" value="452"/>
-		<PlayerStat stat="ManaUnreserved" value="7279"/>
-		<PlayerStat stat="ManaUnreservedPercent" value="93.995351239669"/>
-		<PlayerStat stat="ManaRegenRecovery" value="1215.2"/>
+		<PlayerStat stat="Mana" value="8028"/>
+		<PlayerStat stat="Spec:ManaInc" value="460"/>
+		<PlayerStat stat="ManaUnreserved" value="7563"/>
+		<PlayerStat stat="ManaUnreservedPercent" value="94.207772795217"/>
+		<PlayerStat stat="ManaRegenRecovery" value="1254.6"/>
 		<PlayerStat stat="ManaLeechGainRate" value="0"/>
-		<PlayerStat stat="EnergyShield" value="3411"/>
-		<PlayerStat stat="EnergyShieldRecoveryCap" value="3411"/>
+		<PlayerStat stat="EnergyShield" value="3531"/>
+		<PlayerStat stat="EnergyShieldRecoveryCap" value="3531"/>
 		<PlayerStat stat="Spec:EnergyShieldInc" value="30"/>
 		<PlayerStat stat="EnergyShieldRegenRecovery" value="0"/>
 		<PlayerStat stat="EnergyShieldLeechGainRate" value="0"/>
@@ -2434,9 +2434,9 @@ Corrupted
 		</SkillSet>
 	</Skills>
 	<Tree activeSpec="1">
-		<Spec ascendClassId="2" classId="5" clusterHashFormatVersion="2" masteryEffects="" nodes="922,2913,4367,5289,5296,7388,8948,10115,10490,10829,11046,11455,11551,11689,12250,12913,13009,13714,14151,15064,15073,15405,16167,17546,17735,18174,18182,18767,19144,19501,19939,20228,20528,20844,21634,21650,22061,22088,22315,22637,22972,23122,24362,25411,25651,25714,26196,26866,26960,27163,27564,27656,28330,29026,29199,29781,29994,30940,31683,31931,32091,33310,33631,33740,34173,35556,36634,36678,36858,37999,38176,38516,38701,39841,39916,41967,42760,42804,43000,43162,44103,44184,44908,45680,46340,46578,46904,46910,47251,48298,48514,49254,49605,49651,50472,50826,50862,53456,55332,55485,56066,56158,56295,57061,58210,60398,60440,61525,61834,62021,62217,62303,62970,63067,63228,63447,63944,63965,65034,65167" secondaryAscendClassId="0" treeVersion="3_30">
+		<Spec ascendClassId="2" classId="5" clusterHashFormatVersion="2" masteryEffects="" nodes="922,2292,2913,4367,5289,5296,7388,8948,10115,10490,10829,11046,11455,11551,11689,12250,12913,13009,13714,14151,15064,15073,15405,16167,17546,17735,18174,18182,18767,19144,19501,19939,20228,20528,20844,21634,21650,22061,22088,22315,22637,22972,23122,24362,25411,25651,25714,26196,26866,26960,27163,27564,27656,27929,28330,29026,29199,29781,29994,30940,31683,31931,32091,33310,33631,33740,34173,35556,36634,36678,36858,37999,38176,38516,38701,39841,39916,41967,42760,42804,43000,43162,44103,44184,44908,45680,46340,46578,46904,46910,47251,48298,48514,49254,49605,49651,50472,50826,50862,53456,55332,55485,56066,56158,56295,57061,58210,60398,60440,61525,61834,62021,62217,62303,62970,63067,63228,63447,63944,63965,65034,65167" secondaryAscendClassId="0" treeVersion="3_30">
 			<URL>
-				https://www.pathofexile.com/passive-skill-tree/AAAABgUCdgOaC2ERDxSpFLAc3CL0J4Mo-ipNKyYsvy0fLakv2jJxMtE1kjdHOtg64TwtPydEikVHRv5HBklPSshMLU3jTwRQMFFsVIJUklYtVkhXK1htWbxaUl8qY0NkM2RyZlRo8mlQahtrrGwIbqpxYnIPdFV1KnvDfLt9W4Ieg1-DzIV9iuSPGo9Gj_qUb5UglnSXLZuhm-yj76cIpzSn-KiarEesmK9ssnC1BLXytzi3PriTvKq9gsBmwcXB88UoxorGrtDQ2CTYvdsC217b597l42Lr7uwY8YryRfMJ81_1-vZb9vz31_nI-d3-Cv6PAAA=
+				https://www.pathofexile.com/passive-skill-tree/AAAABgUCeAOaCPQLYREPFKkUsBzcIvQngyj6Kk0rJiy_LR8tqS_aMnEy0TWSN0c62DrhPC0_J0SKRUdG_kcGSU9KyEwtTeNPBFAwUWxUglSSVi1WSFcrWG1ZvFpSXypjQ2QzZHJmVGjyaVBqG2usbAhtGW6qcWJyD3RVdSp7w3y7fVuCHoNfg8yFfYrkjxqPRo_6lG-VIJZ0ly2boZvso--nCKc0p_iomqxHrJivbLJwtQS18rc4tz64k7yqvYLAZsHFwfPFKMaKxq7Q0Ngk2L3bAtte2-fe5eNi6-7sGPGK8kXzCfNf9fr2W_b899f5yPnd_gr-jwAA
 			</URL>
 			<Sockets>
 				<Socket itemId="13" nodeId="26196"/>
