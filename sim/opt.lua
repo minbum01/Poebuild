@@ -244,12 +244,34 @@ local function metrics()
 end
 local function clean(v) if v == math.huge then return 1e15 end return v end
 local best
+-- 감전 효과 자동: 주스킬이 감전 가능하면 PoB 보스 공식(CalcOffence.lua:5384-5404)으로 효과 계산해 설정, 불가면 0
+local function autoShock()
+  local env = build.calcsTab.mainEnv; local o = build.calcsTab.mainOutput; local mh = o.MainHand or o
+  local chance = (mh.ShockChanceOnHit or 0) + (mh.ShockChanceOnCrit or 0)
+  local eff = 0
+  if chance > 0 then
+    local L = env.enemyLevel; local isBoss = (env.configInput.enemyIsBoss or "Pinnacle") ~= "None"
+    local thr = data.monsterAilmentThresholdTable[L] * (isBoss and 7.68 or 1)
+      * (L >= 66 and (isBoss and data.mapLevelBossLifeMult[L] or data.mapLevelLifeMult[L]) or 1)
+      * (L >= 66 and isBoss and data.mapLevelBossAilmentMult[L] or 1)
+      * env.enemyDB:More(nil, "Life") * env.enemyDB:More(nil, "AilmentThreshold")
+    eff = math.floor(math.min(50 * (((mh.LightningHitAverage or 0) / thr) ^ 0.4) * (mh.ShockEffectMod or 1), mh.MaximumShock or 50))
+  end
+  local cur = build.configTab.input.conditionShockEffect or 0
+  if eff ~= cur then
+    build.configTab.input.conditionEnemyShocked = eff > 0
+    build.configTab.input.conditionShockEffect = eff > 0 and eff or nil
+    build.configTab:BuildModList(); build.buildFlag = true; runCallback("OnFrame")
+  end
+  return eff
+end
 local function runOne(i, c)
   loadBuildFromXML(baseXml, "opt")
   local ok = true
   for _, o in ipairs(c.ops or {}) do ok = ops[o.op](o) and ok end
   build.configTab:BuildModList(); build.buildFlag = true; runCallback("OnFrame")
-  local m = metrics()
+  local shock = autoShock()
+  local m = metrics(); m.Shock = shock
   -- 최악 시나리오: 권능 충전 최소치
   local o = build.calcsTab.mainOutput
   if (o.PowerChargesMin or 0) < (o.PowerCharges or 0) then

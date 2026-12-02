@@ -56,3 +56,10 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - 최적화 도구의 젬 추가 기본값이 레벨 20 → 각성 젬/특수 젬이 최대치 초과로 계산됨: Awakened Enhance 20(실제 최대 4), Invert the Rules 15(3), Awakened Elemental Focus 20(5), Awakened EDwA 20(5).
 - pso13i 정정: DPS 1,863,447 → 969,149 (EHP 140,568 동일). 이전 DPS 보고 전부 과대.
 - 수정: gem op 에 naturalMaxLevel 상한, fixgems op 추가. 보조젬 탐색 재실행.
+
+## 감전 / Elemental Focus (2026-12-02)
+- [확인] PoB "Is the enemy Shocked?" 체크만으로는 피해 증가 없음. "Effect of Shock" 수치를 넣어야 적용 (`Modules/ConfigOptions.lua:1973-1979`).
+- [확인] 감전 효과 공식: 50 × (번개 타격 / 적 상태이상 기준치)^0.4 × 효과배율, 최대 50% (`Modules/CalcOffence.lua:5384-5404`). Pinnacle(적 레벨 84) 기준치 ≈ 6,349,995.
+- 우리 빌드(번개 평균타격 ≈ 6.7만): 감전 ≈ 8%, 타격당 감전 확률 52%.
+- Elemental Focus "Supported Skills cannot inflict Elemental Ailments" → 감전 0. 실측: EF 969,149 vs Damage on Full Life + 감전 8% 986,621.
+- 수정: opt.lua 모든 평가에서 감전 효과 자동 계산(autoShock).
