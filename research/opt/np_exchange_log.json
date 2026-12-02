@@ -1,7 +1,4 @@
 [
- "R0: +Thaumaturgical Protection(1) -> DPS 1,447,721 EHP 153,704",
- "R1: +Arcane Sanctuary(3) -> DPS 1,463,282 EHP 154,889",
- "R2: +Mystic Bulwark(2) -> DPS 1,423,957 EHP 161,885",
- "R3: +Shield Spell Damage and Spell Block(1) -> DPS 1,414,323 EHP 163,516",
- "R4: 개선 없음 (상위 후보: ['+Shield Spell Damage and Spell Block(1)', '+Safeguard(5)', '+Life(2)', '+Life(2)', '+Life(1)'])"
+ "R0: +Ritual of Memory(2) -> DPS 1,440,183 EHP 152,724",
+ "R1: 개선 없음 (상위 후보: ['+Shield Spell Damage and Spell Block(1)', '+Shield Spell Damage and Spell Block(1)', '+Safeguard(5)', '+Life(2)', '+Life(2)'])"
 ]
