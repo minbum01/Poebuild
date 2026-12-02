@@ -1,0 +1,91 @@
+{
+ "ops": [
+  {
+   "op": "gem",
+   "group": "Main",
+   "index": 5,
+   "name": "Awakened Elemental Damage with Attacks"
+  },
+  {
+   "op": "implicit",
+   "slot": "Amulet",
+   "line": "+1 to Minimum Frenzy Charges"
+  },
+  {
+   "op": "implicit",
+   "slot": "Belt",
+   "line": "+16% to all Elemental Resistances"
+  },
+  {
+   "op": "implicit",
+   "slot": "Body Armour",
+   "line": "50% increased Damage"
+  },
+  {
+   "op": "implicit",
+   "slot": "Boots",
+   "line": "6% increased Action Speed"
+  },
+  {
+   "op": "implicit",
+   "slot": "Gloves",
+   "line": "10% increased Attack Speed"
+  },
+  {
+   "op": "implicit",
+   "slot": "Helmet",
+   "line": "+1 to Maximum Power Charges"
+  },
+  {
+   "op": "implicit",
+   "slot": "Ring 1",
+   "line": "10% increased Attack Speed"
+  },
+  {
+   "op": "implicit",
+   "slot": "Weapon 1",
+   "line": "Damage Penetrates 10% Elemental Resistances"
+  },
+  {
+   "op": "implicit",
+   "slot": "Weapon 2",
+   "line": "+1 to Minimum Frenzy Charges"
+  },
+  {
+   "op": "anoint",
+   "line": "Allocates Aspect of Stone"
+  }
+ ],
+ "log": [
+  "pass0 slot5 -> Awakened Elemental Damage with Attacks: DPS 430,455",
+  "corrupt Amulet: +1 to Minimum Frenzy Charges: DPS 458,323 EHP 63,126",
+  "corrupt Belt: +16% to all Elemental Resistances: DPS 458,323 EHP 65,976",
+  "corrupt Body Armour: 50% increased Damage: DPS 483,388 EHP 65,976",
+  "corrupt Boots: 6% increased Action Speed: DPS 512,392 EHP 65,976",
+  "corrupt Gloves: 10% increased Attack Speed: DPS 543,745 EHP 65,976",
+  "corrupt Helmet: +1 to Maximum Power Charges: DPS 560,841 EHP 65,976",
+  "corrupt Ring 1: 10% increased Attack Speed: DPS 593,181 EHP 65,976",
+  "corrupt Weapon 1: Damage Penetrates 10% Elemental Resistances: DPS 641,946 EHP 65,976",
+  "corrupt Weapon 2: +1 to Minimum Frenzy Charges: DPS 680,374 EHP 65,976",
+  "anoint 도유 Aspect of Stone: DPS 680,374 EHP 77,551"
+ ],
+ "final": {
+  "i": 1,
+  "m": {
+   "Charges": 12,
+   "Crit": 17.6587,
+   "DPS": 680373.57261412,
+   "EHP": 77551.333751609,
+   "EHPmin": 77551.333751609,
+   "Mana": 10087,
+   "ManaUnreserved": 9622,
+   "MoMraw": 72,
+   "Phys": 12615,
+   "leak": 0,
+   "leakMin": 0,
+   "minHit": 12615
+  },
+  "name": "FINAL",
+  "ok": true
+ }
+}

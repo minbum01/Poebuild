@@ -1,3 +1,16 @@
 supports done 148
 corrupted done 171
 anoints done 170
+pass0 slot5 -> Awakened Elemental Damage with Attacks: DPS 430,455
+supports: {5: 'Awakened Elemental Damage with Attacks'}
+corrupt Amulet: +1 to Minimum Frenzy Charges: DPS 458,323 EHP 63,126
+corrupt Belt: +16% to all Elemental Resistances: DPS 458,323 EHP 65,976
+corrupt Body Armour: 50% increased Damage: DPS 483,388 EHP 65,976
+corrupt Boots: 6% increased Action Speed: DPS 512,392 EHP 65,976
+corrupt Gloves: 10% increased Attack Speed: DPS 543,745 EHP 65,976
+corrupt Helmet: +1 to Maximum Power Charges: DPS 560,841 EHP 65,976
+corrupt Ring 1: 10% increased Attack Speed: DPS 593,181 EHP 65,976
+corrupt Weapon 1: Damage Penetrates 10% Elemental Resistances: DPS 641,946 EHP 65,976
+corrupt Weapon 2: +1 to Minimum Frenzy Charges: DPS 680,374 EHP 65,976
+anoint 도유 Aspect of Stone: DPS 680,374 EHP 77,551
+FINAL {'Charges': 12, 'Crit': 17.6587, 'DPS': 680373.57261412, 'EHP': 77551.333751609, 'EHPmin': 77551.333751609, 'Mana': 10087, 'ManaUnreserved': 9622, 'MoMraw': 72, 'Phys': 12615, 'leak': 0, 'leakMin': 0, 'minHit': 12615}
