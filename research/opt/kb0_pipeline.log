@@ -1,0 +1,25 @@
+supports done 148
+anoints done 170
+corrupted done 171
+pass0 slot4 -> Invert the Rules: DPS 336,164
+pass0 slot5 -> Physical to Lightning: DPS 359,953
+supports: {4: 'Invert the Rules', 5: 'Physical to Lightning'}
+pass0 slot4 -> Invert the Rules: DPS 336,164
+pass0 slot5 -> Physical to Lightning: DPS 359,953
+FINAL {'Charges': 10, 'Crit': 20.8785, 'DPS': 359952.85138609, 'EHP': 198743.54496565, 'EHPmin': 198743.54496565, 'Leech': 0, 'Mana': 7200, 'ManaUnreserved': 6735, 'Manual': 520.0254, 'MoMraw': 70, 'Net': 536.5746, 'Phys': 9712, 'Regen': 1056.6, 'Shock': 5, 'Speed': 4.81505, 'leak': 0, 'leakMin': 0, 'minHit': 9712}
+@@AUDIT@@OK
+Amulet: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Belt: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Body Armour: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Boots: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Gloves: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Helmet: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Ring 1: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Ring 2: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Weapon 1: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+Weapon 2: (현재 유지) -> DPS 359,953 EHP 198,744 Net +537
+@@AUDIT@@OK
+R0: +Safeguard(5) -> DPS 337,811 EHP 260,305
+R1: +Insightfulness(2) -> DPS 347,735 EHP 273,047
+R2: +Mana(1) -> DPS 354,649 EHP 279,221
+R3: +Battle Rouse(1) -> DPS 359,958 EHP 281,002

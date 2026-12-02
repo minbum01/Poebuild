@@ -1,25 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PathOfBuilding>
 	<Build ascendClassName="Hierophant" bandit="None" characterLevelAutoMode="false" className="Templar" level="95" mainSocketGroup="1" pantheonMajorGod="None" pantheonMinorGod="None" targetVersion="3_0" viewMode="CALCS">
-		<PlayerStat stat="AverageDamage" value="33485.334015"/>
-		<PlayerStat stat="AverageBurstDamage" value="33485.334015"/>
-		<PlayerStat stat="Speed" value="6.1857"/>
+		<PlayerStat stat="AverageDamage" value="40501.627665489"/>
+		<PlayerStat stat="AverageBurstDamage" value="40501.627665489"/>
+		<PlayerStat stat="Speed" value="4.74237"/>
 		<PlayerStat stat="PreEffectiveCritChance" value="22.45"/>
 		<PlayerStat stat="CritChance" value="20.8785"/>
 		<PlayerStat stat="CritMultiplier" value="1"/>
 		<PlayerStat stat="HitChance" value="93"/>
-		<PlayerStat stat="TotalDPS" value="207130.23061659"/>
+		<PlayerStat stat="TotalDPS" value="192073.70399199"/>
 		<PlayerStat stat="TotalDot" value="0"/>
-		<PlayerStat stat="WithBleedDPS" value="207130.23061659"/>
-		<PlayerStat stat="IgniteDPS" value="235.57626815509"/>
-		<PlayerStat stat="WithIgniteDPS" value="207365.80688474"/>
-		<PlayerStat stat="WithPoisonDPS" value="207130.23061659"/>
-		<PlayerStat stat="TotalDotDPS" value="235.57626815509"/>
-		<PlayerStat stat="MirageDPS" value="151833.93260921"/>
-		<PlayerStat stat="CullingDPS" value="39911.082165994"/>
+		<PlayerStat stat="WithBleedDPS" value="192073.70399199"/>
+		<PlayerStat stat="IgniteDPS" value="1527.8690662851"/>
+		<PlayerStat stat="WithIgniteDPS" value="193601.57305827"/>
+		<PlayerStat stat="WithPoisonDPS" value="192073.70399199"/>
+		<PlayerStat stat="TotalDotDPS" value="1527.8690662851"/>
+		<PlayerStat stat="MirageDPS" value="144209.67890731"/>
+		<PlayerStat stat="CullingDPS" value="0"/>
 		<PlayerStat stat="ReservationDPS" value="0"/>
-		<PlayerStat stat="CombinedDPS" value="399110.82165994"/>
-		<PlayerStat stat="ManaCost" value="47"/>
+		<PlayerStat stat="CombinedDPS" value="337811.25196558"/>
+		<PlayerStat stat="AreaOfEffectRadiusMetres" value="2.6"/>
+		<PlayerStat stat="ManaCost" value="42"/>
 		<PlayerStat stat="ManaPercentCost" value="0"/>
 		<PlayerStat stat="ManaPerSecondCost" value="0"/>
 		<PlayerStat stat="ManaPercentPerSecondCost" value="0"/>
@@ -28,12 +29,12 @@
 		<PlayerStat stat="LifePerSecondCost" value="0"/>
 		<PlayerStat stat="LifePercentPerSecondCost" value="0"/>
 		<PlayerStat stat="ESCost" value="0"/>
-		<PlayerStat stat="ESPerSecondCost" value="290.7279"/>
+		<PlayerStat stat="ESPerSecondCost" value="199.17954"/>
 		<PlayerStat stat="ESPercentPerSecondCost" value="0"/>
 		<PlayerStat stat="RageCost" value="0"/>
 		<PlayerStat stat="SoulCost" value="0"/>
 		<PlayerStat stat="Str" value="98"/>
-		<PlayerStat stat="ReqStr" value="79"/>
+		<PlayerStat stat="ReqStr" value="48"/>
 		<PlayerStat stat="Dex" value="78"/>
 		<PlayerStat stat="ReqDex" value="120"/>
 		<PlayerStat stat="Int" value="549"/>
@@ -156,7 +157,7 @@
 		<ConfigSet id="1" title="Default">
 			<Input boolean="true" name="conditionEnemyChilled"/>
 			<Input boolean="true" name="conditionEnemyShocked"/>
-			<Input name="conditionShockEffect" number="6"/>
+			<Input name="conditionShockEffect" number="5"/>
 			<Input boolean="false" name="conditionStationary"/>
 			<Input name="skillForkCount" number="2"/>
 			<Input boolean="true" name="usePowerCharges"/>
@@ -2936,11 +2937,11 @@ Allocates Bastion of Hope if you have the matching modifier on Forbidden Flame
 	<Skills activeSkillSet="1" defaultGemLevel="normalMaximum" defaultGemQuality="0" showLegacyGems="false" showSupportGemTypes="ALL" sortGemsByDPS="true" sortGemsByDPSField="CombinedDPS">
 		<SkillSet id="1">
 			<Skill enabled="true" includeInFullDPS="false" label="Main" mainActiveSkill="1" mainActiveSkillCalcs="1" slot="Body Armour">
-				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemPowerSiphon" level="20" nameSpec="Power Siphon of the Archmage" quality="20" skillId="PowerSiphonAltX" variantId="PowerSiphonAltX"/>
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SkillGemKineticBlast" level="20" nameSpec="Kinetic Blast of Clustering" quality="20" skillId="KineticBlastAltX" skillPart="1" skillPartCalcs="1" variantId="KineticBlastAltX"/>
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemGreaterFork" level="3" nameSpec="Greater Fork" quality="20" skillId="SupportGreaterFork" variantId="SupportGreaterFork"/>
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemReturningProjectiles" level="20" nameSpec="Returning Projectiles" quality="20" skillId="SupportReturningProjectiles" variantId="SupportReturningProjectiles"/>
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemInvertTheRules" level="3" nameSpec="Invert the Rules" quality="20" skillId="SupportInvertTheRules" variantId="SupportInvertTheRules"/>
-				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemWeaponElementalDamagePlus" level="5" nameSpec="Awakened Elemental Damage with Attacks" quality="20" skillId="SupportAwakenedElementalDamageWithAttacks" variantId="SupportAwakenedElementalDamageWithAttacks"/>
+				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemPhysicalToLightning" level="20" nameSpec="Physical to Lightning" quality="20" skillId="SupportPhysicalToLightning" variantId="SupportPhysicalToLightning"/>
 				<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemSacredWisps" level="20" nameSpec="Sacred Wisps" quality="20" skillId="SupportSacredWisps" variantId="SupportSacredWisps"/>
 			</Skill>
 			<Skill enabled="true" includeInFullDPS="false" label="Clarity" mainActiveSkill="1" mainActiveSkillCalcs="1" slot="Helmet">
