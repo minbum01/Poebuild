@@ -75,3 +75,5 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - 상위: seed 483 (Ritual of Memory 마나 +19/22/21%), 4428, 7376, 3954 등. "Ritual of Memory: (17-23)% increased maximum Mana / (15-22)% increased Mana Regeneration Rate"
 - Impossible Escape(Eternal Youth) 반경 Small(960): 후보 마나 notable 대부분 1000~2100 거리 → 반경 밖. IE 효과 작음. → Thread of Hope 검토 필요.
 - 현재 트리는 seed 1000 에 맞춰짐(예: Thaumaturgical Protection 은 seed 1000 의 정복 노드) → 시드 교체 시 트리 재최적화 필요. gv_seed_full.sh 로 비교 중.
+- 트리 전체 GV 검색(gv_global_search.lua): 어느 홈이든 좋은 시드면 Ritual of Memory(~22% 최대마나) 5개 안팎. 하지만 홈 이동/경로 비용으로 손해(gv_move).
+- Thread of Hope 기하 검색(toh_search.lua): 고리(띠)가 좁아 목표 7개 중 최대 3개만 덮음. 시드 4428+ToH(26725, Massive) → 점수 11.153 < 기준 11.364. 시드 변경 시 현재 정복 노드(Thaumaturgical Protection 등) 손실이 큼.
