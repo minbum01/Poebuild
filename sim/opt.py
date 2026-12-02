@@ -25,8 +25,10 @@ def score(m):
     """누수 있으면 탈락. 목표 대비 로그 점수(둘 다 목표 넘으면 넘친 만큼 작게 가산)."""
     if m["leak"] > 1e-6 or m.get("leakMin", 0) > 1e-6: return -1e9
     if m.get("Net", 0) < 0: return -1e8 + m.get("Net", 0)   # 마나 유지 불가 = 탈락 (적자 작을수록 덜 나쁨)
-    # 최대치 추구: DPS 와 EHP 를 같은 비중의 로그합으로 (목표치 넘어도 계속 올림)
-    return math.log10(max(m["DPS"], 1)) + math.log10(max(m["EHP"], 1))
+    # 사용자 목표(2026-12-02): EHP >= 10만 은 필수 조건, 그 위에서 DPS 최대화 (EHP 는 소폭 가중)
+    EHP_MIN = 100000
+    if m["EHP"] < EHP_MIN: return -1e7 + math.log10(max(m["EHP"], 1))
+    return math.log10(max(m["DPS"], 1)) + 0.1 * math.log10(max(m["EHP"], 1))
 
 def table(rows, base=None, top=20):
     base = base or rows[0]["m"]

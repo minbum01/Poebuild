@@ -43,3 +43,8 @@ E1. **점검(`sim/audit.lua`)을 통과한 결과만 보고하고 링크한다.*
 E2. **진행 중이라고 말하기 전에 실제 실행 상태를 확인한다.** 백그라운드 작업은 셸 `&`가 아니라 백그라운드 실행 기능으로 돌리고, 프로세스가 살아 있는지 확인한다.
 E3. **오류를 발견하면 영향을 받은 이전 결과를 명시적으로 무효 처리하고 정정 수치를 다시 보고한다.**
 E4. **화면 표기와 실제 효과가 다른 것은 실제 효과를 함께 적는다.** (예: 주얼로 변환되는 노드)
+
+# 현재 목표 (사용자 지정, 2026-12-02)
+- EHP >= 100,000 필수(그 이상은 소폭 가산), DPS 최대화 (최소 2천만 목표). 생명력 누수 0(충전 최소 포함), 마나 순수지 >= 0 필수.
+- 주력 스킬 KBoC 만. 주 링크에 Greater Fork + Returning Projectiles 고정. 레벨 95. 기준 보스 Pinnacle.
+- 고정 장비: 투구 Foulborn Mind of the Council, 목걸이 Foulborn The Aylardex, 방패 Font of Thunder, 주얼 Glorious Vanity(Xibaqua)/Watcher's Eye(Clarity MoM)/Bound by Destiny. CI.
