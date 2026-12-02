@@ -98,3 +98,8 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - 결과(홈 자동=최저비용 배치): Kinetic Wand EHP +11%(점수 10.948 최고), Unnatural Instinct/Split Personality 소폭+, Light of Meaning 손해.
 - 주얼은 배치 조건(거리/반경 내 노드)에 크게 좌우 → 주얼별 최적 홈 검색 필요(D2).
 - 사용자 결정(2026-12-02): 주력 스킬은 KBoC 만. Power Siphon of the Archmage 제외.
+
+## 목표 변경 후 치명타 경로 시험 (2026-12-02, 기준 _kb0_k: PoB DPS 359,953 / EHP 198,744 / 치명 20.9%)
+- 묶음(EO 제거, ICD, Diamond, WE Precision 치명 2줄, 금단 Inevitable Judgement): DPS 397,122 / EHP 90,389 / 치명 38.7%.
+- 마나 notable → 치명 notable 교체 시 치명 ≤ ~49%, 마나 감소로 DPS 하락 (일부 node- 실패로 무효, 경향만 참고).
+- 결론: Aylardex("40% reduced Critical Strike Chance per Power Charge", MoM 위해 충전 10~11 필수) 로 치명 차단. 고정 장비(MotC/Aylardex/Font) 유지 시 PoB DPS 상한 ~0.4M (×3 겹침 ~1.2M) — 목표 2천만(×3 기준 PoB ~6.7M) 경로 없음. 사용자 결정 대기.

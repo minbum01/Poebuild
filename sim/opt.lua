@@ -99,6 +99,12 @@ ops.fill = function(o)  -- {op="fill", pattern="maximum mana"} 남는 포인트�
   local ps = build.spec
   local budget = (build.characterLevel or 95) - 1 + 23 - (o.reserve or 0)
   local function val(t) local v = 0
+    if o.kind == "crit" then
+      for n in t:gmatch("(%d+)%% increased Critical Strike Chance") do v = v + tonumber(n) end
+      for n in t:gmatch("(%d+)%% increased Global Critical Strike Chance") do v = v + tonumber(n) end
+      for n in t:gmatch("%+(%d+)%% to Global Critical Strike Multiplier") do v = v + tonumber(n) * 1.5 end
+      for n in t:gmatch("%+(%d+)%% to Critical Strike Multiplier") do v = v + tonumber(n) * 1.5 end
+      return v end
     for n in t:gmatch("(%d+)%% increased maximum Mana") do v = v + tonumber(n) end
     for n in t:gmatch("%+(%d+) to maximum Mana") do v = v + tonumber(n) / 20 end
     return v end
