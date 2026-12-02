@@ -84,6 +84,12 @@ ops.fill = function(o)  -- {op="fill", pattern="maximum mana"} 남는 포인트�
   end
   return true
 end
+ops.regroup = function(o)  -- 주스킬 묶음을 다른 슬롯으로, 앞 keep 개 젬만 유지
+  local g = group(o.group); if not g then return false end
+  g.slot = o.slot
+  if o.keep then for i = #g.gemList, o.keep + 1, -1 do table.remove(g.gemList, i) end end
+  build.skillsTab:ProcessSocketGroup(g); return true
+end
 ops.config = function(o) build.configTab.input[o.key] = o.value; return true end
 
 local types = { "Physical", "Lightning", "Cold", "Fire", "Chaos" }
@@ -116,6 +122,14 @@ for i, c in ipairs(cands) do
   for _, o in ipairs(c.ops or {}) do ok = ops[o.op](o) and ok end
   build.configTab:BuildModList(); build.buildFlag = true; runCallback("OnFrame")
   local m = metrics()
+  -- 최악 시나리오: 권능 충전 최소치
+  local o = build.calcsTab.mainOutput
+  if (o.PowerChargesMin or 0) < (o.PowerCharges or 0) then
+    build.configTab.input.overridePowerCharges = o.PowerChargesMin
+    build.configTab:BuildModList(); build.buildFlag = true; runCallback("OnFrame")
+    local w = metrics(); m.leakMin = w.leak; m.EHPmin = w.EHP
+    build.configTab.input.overridePowerCharges = nil
+  else m.leakMin = m.leak; m.EHPmin = m.EHP end
   for k, v in pairs(m) do m[k] = clean(v) end
   io.write("@@OPT@@" .. dk.encode({ i = i, name = c.name, ok = ok, m = m }) .. "\n")
   if c.save then local sf = io.open(c.save, "wb"); sf:write(build:SaveDB("code")); sf:close() end

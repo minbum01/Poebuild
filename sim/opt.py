@@ -23,16 +23,16 @@ def evaluate(base_xml, cands, chunk=40):
 
 def score(m):
     """누수 있으면 탈락. 목표 대비 로그 점수(둘 다 목표 넘으면 넘친 만큼 작게 가산)."""
-    if m["leak"] > 1e-6: return -1e9
+    if m["leak"] > 1e-6 or m.get("leakMin", 0) > 1e-6: return -1e9
     d = math.log10(max(m["DPS"], 1) / GOAL_DPS); e = math.log10(max(m["EHP"], 1) / GOAL_EHP)
     return min(d, 0) + min(e, 0) + 0.1 * (max(d, 0) + max(e, 0))
 
 def table(rows, base=None, top=20):
     base = base or rows[0]["m"]
     rows = sorted(rows, key=lambda r: score(r["m"]), reverse=True)[:top]
-    lines = ["| 후보 | DPS | EHP | 누수 | 비예약마나 | 최소 최대피격 |", "|---|---|---|---|---|---|"]
+    lines = ["| 후보 | DPS | EHP | 누수(충전최소 시) | 비예약마나 | 최소 최대피격 |", "|---|---|---|---|---|---|"]
     for r in rows:
         m = r["m"]
         pct = lambda k: f" ({(m[k] / base[k] - 1) * 100:+.0f}%)" if base[k] else ""
-        lines.append(f"| {r['name']} | {m['DPS']:,.0f}{pct('DPS')} | {m['EHP']:,.0f}{pct('EHP')} | {m['leak']:.1f} | {m['ManaUnreserved']:,.0f} | {min(m['minHit'],1e9):,.0f} |")
+        lines.append(f"| {r['name']} | {m['DPS']:,.0f}{pct('DPS')} | {m['EHP']:,.0f}{pct('EHP')} | {m['leak']:.1f} ({m.get('leakMin',0):.1f}) | {m['ManaUnreserved']:,.0f} | {min(m['minHit'],1e9):,.0f} |")
     return "\n".join(lines)

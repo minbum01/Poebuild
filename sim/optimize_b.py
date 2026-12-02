@@ -19,7 +19,7 @@ stages = {
   "anoints": [{"name": f"도유 {a['name']}", "ops": [{"op": "anoint", "line": f"Allocates {a['name']}"}]} for a in anoints],
   "corrupted": [{"name": f"{slot}: {t.replace(chr(10), ' / ')}", "ops": [{"op": "implicit", "slot": slot, "line": l} for l in t.split("\n")]}
                 for slot, ts in cand["corrupted"].items() if slot != "Ring 2" for t in ts],
-  "toggles": [{"name": "Precision 끔", "ops": [{"op": "toggle", "group": "Precision", "enabled": False}]}],
+  "toggles": [{"name": f"{g} 끔", "ops": [{"op": "toggle", "group": g, "enabled": False}]} for g in ("Precision",)] + [{"name": "Spellslinger+Tornado 켬", "ops": [{"op": "addgroup", "label": "Spellslinger", "gems": ["Spellslinger", "Tornado"]}]}],
 }
 def run(name):
     cs = [{"name": "BASE", "ops": []}] + stages[name]

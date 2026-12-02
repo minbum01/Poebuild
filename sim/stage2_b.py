@@ -26,12 +26,23 @@ for l in we_lines:
     else:
         continue
     cs.append({"name": f"WE+[{l}]", "ops": ops + [{"op": "jewel", "match": "Watcher's Eye", "raw": WE_BASE + "\n" + l}]})
-GOG = [l for l in open(ROOT / "builds/specs/common.lua").read().split("[[") if l.startswith("Rarity: UNIQUE\nGrace of the Goddess")][0].split("]]")[0]
+# 고정 장비(투구/목걸이/방패/고정 주얼)는 교체 후보에서 제외. 몸통/신발/장갑 등 비고정 슬롯 후보:
+COIL = "Rarity: UNIQUE\nLightning Coil\nDesert Brigandine\nVariant: Current\nSelected Variant: 1\nImplicits: 0\nAdds 1 to 30 Lightning Damage to Attacks\n120% increased Armour and Evasion\n+80 to maximum Life\n-60% to Lightning Resistance\n50% of Physical Damage from Hits taken as Lightning Damage\nSockets: R-G-B-B-B-B"
+KAOM = "Rarity: UNIQUE\nReplica Kaom's Heart\nGlorious Plate\nImplicits: 0\nHas no Sockets\n40% increased Lightning Damage\n+500 to maximum Mana"
+CLOAK = "Rarity: UNIQUE\nCloak of Defiance\nLacquered Garb\nVariant: Current\nSelected Variant: 1\nImplicits: 0\n400% increased Evasion and Energy Shield\n+150 to maximum Mana\nRegenerate 1% of Mana per second\nMind Over Matter\nSockets: B-B-B-B-B-B"
+FCLOAK = CLOAK.replace("400% increased Evasion and Energy Shield", "Gain 20% of Maximum Mana as Extra Maximum Energy Shield").replace("Cloak of Defiance", "Foulborn Cloak of Defiance", 1)
+LINKGLOVES = "Rarity: RARE\nLink Gloves\nSorcerer Gloves\nElder Item\nHunter Item\nSockets: B-B-B-B\nSocketed Gems are Supported by Level 20 Faster Attacks Support\nSocketed Gems are Supported by Level 20 Faster Projectiles Support\n+30% to Lightning Resistance"
+RALA = "Rarity: UNIQUE\nRalakesh's Impatience\nRiveted Boots\n+20% to Cold Resistance\n+20% to Chaos Resistance\n20% increased Movement Speed\n-1 to Maximum Power Charges\nCount as having maximum number of Power Charges\nCorrupted Blood cannot be inflicted on you"
+body = lambda raw: {"op": "item", "slot": "Body Armour", "raw": raw}
 cs += [
-  {"name": "보조무기 Font -> GoG 2번째", "ops": [{"op": "item", "slot": "Weapon 2", "raw": GOG}]},
-  {"name": "Bound by Destiny 제거", "ops": [{"op": "jewel", "match": "Bound by Destiny", "raw": ""}]},
-  {"name": "Glorious Vanity 제거", "ops": [{"op": "jewel", "match": "Glorious Vanity", "raw": ""}]},
+  {"name": "몸통 Lightning Coil", "ops": [body(COIL)]},
+  {"name": "몸통 Cloak of Defiance", "ops": [body(CLOAK)]},
+  {"name": "몸통 Cloak of Defiance + MoM 키스톤 반납 + 마나 재배분", "ops": [body(CLOAK), {"op": "node-", "name": "Mind Over Matter"}, {"op": "fill"}]},
+  {"name": "몸통 Foulborn Cloak(마나→ES) + MoM 반납 + 재배분", "ops": [body(FCLOAK), {"op": "node-", "name": "Mind Over Matter"}, {"op": "fill"}]},
+  {"name": "몸통 Replica Kaom + 링크장갑(주스킬 장갑으로)", "ops": [body(KAOM), {"op": "item", "slot": "Gloves", "raw": LINKGLOVES}, {"op": "regroup", "group": "Main", "slot": "Gloves", "keep": 4}]},
+  {"name": "신발 Ralakesh", "ops": [{"op": "item", "slot": "Boots", "raw": RALA}]},
   {"name": "Healthy Mind 제거", "ops": [{"op": "jewel", "match": "Healthy Mind", "raw": ""}]},
+  {"name": "Spellslinger+Tornado 켬", "ops": [{"op": "addgroup", "label": "Spellslinger", "gems": ["Spellslinger", "Tornado"]}]},
 ]
 res = par(cs)
 base = next(r for r in res if r["name"] == "BASE")["m"]
