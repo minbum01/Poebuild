@@ -43,3 +43,8 @@ Animal Charm "of the Hierophant" 1-3 [추론: 착용 위치 미확인], 트리 8
 - optimize_b/combine_b 가 타락을 '추가'로 처리 → pso3~pso9 에 고정옵션 3~4줄·중복(예: 투구 "+1 to Maximum Power Charges" x3) 누적. 게임상 불가(이중 타락 최대 2, 타락은 고정옵션 교체).
 - 정리 후 권능 충전 12→8, MoM 72→68%(물리 98%, 누수 2%) → 트리 Overcharge/Instability/Infused 로 충전 10 → 물리 100% 회복 (pso11).
 - Aylardex 제거 시: 공통 MoM 60%(40+10+10), 물리/번개 90% → 10% 부족. 대체 공급원 없음(3.30 가중치 0) → Aylardex 필수.
+
+## Grand Spectrum + Ralakesh 흔적 (사용자 아이디어, 2026-12-02)
+- [확인] Grand Spectrum (Cobalt) 현재 변형 "+1 to Minimum Power Charges per Grand Spectrum", "Limited to: 3" (`Data/Uniques/jewel.lua`). PoB 계산: 3개 → 최소 +9 (개수만큼 곱해짐).
+- [확인] Ralakesh 흔적 "+3 to Minimum Power Charges" (`ModItemExclusive.lua:8608`, DivergentMinimumPowerChargesUnique__1). 흔적은 일반 드롭 고유에만.
+- 결과: Rainbowstride(Hunter)+흔적 + GS×2(희귀 마나주얼 자리 + 새 홈) → 최소 15 ≥ 최대 11, Ralakesh(-1) 불필요 → 충전 11, 물리 MoM 101%. DPS 1.85M→1.73M, EHP 123k→136k, 점수 11.360→11.372.
