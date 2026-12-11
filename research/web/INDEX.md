@@ -90,3 +90,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | poe2db_infiltrator_kr (PoE2, KR) | https://poe2db.tw/kr/Infiltrator | poe2db_infiltrator_kr.md, poe2db_infiltrator_kr_hover.json (tooltips), poe2db_infiltrator_kr.html (Korean rebuilt page) |
 | poe2db_assassin (PoE2, EN+KR) | https://poe2db.tw/Assassin , https://poe2db.tw/kr/Assassin | poe2db_assassin.md, poe2db_assassin_kr.md, poe2db_assassin_kr_hover.json |
 | poe2db_shadow_ascendancies_kr (PoE2) | (derived) | poe2db_shadow_ascendancies_kr.html — Infiltrator + Assassin in one Korean page (supersedes poe2db_infiltrator_kr.html) |
+| poe2db_runes (PoE2 rune/Runic Ward/Runeforging/Augment refs, EN+KR) | https://poe2db.tw/us/{Runic_Ward,Rune,Runeforging,Verisium,Augment} , /kr/{Runic_Ward,Rune,Runeforging} | poe2db_runes/*.md |
