@@ -86,3 +86,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | bigducks_spark_archmage_hiero_329 | https://pobb.in/oLWVUO1gqaMo | poebuilds_bigducks_spark_archmage_hiero_329.md |
 | (existing) piousqd_*, askuller7_*, zorker_* | — | `.mana_sources.txt` added for piousqd ×3, askuller7, zorker_endgame100 |
 | piousqd_kboc_hiero_ci_1221 / 1213 .variant_nofix(.choir25).xml | (derived) | piousqd_variants_README.txt — author's '#POB fix' removed; Foulborn Choir 3.28 nerf emulated |
+| poe2db_infiltrator (PoE2) | https://poe2db.tw/Infiltrator | poe2db_infiltrator.md |
