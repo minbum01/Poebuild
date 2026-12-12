@@ -5,3 +5,8 @@
   partial read via fetch agent: Ethereal Knives applies Impale (stealth -> cone); Shrapnel/Cluster Trap; Whispers of the Damned + Echoing Cry; Herald of Plague;
   caveats: "excels more at clearing groups of enemies than it does in single-target boss encounters"; stealth timing "requires precise timing". No Maligaro content.
 - Web search summary: Maligaro's Extraction "likely the burst button for bosses and rares"; apply Impales with Ethereal Knives/Cluster Trap, extract with Blade Vortex or Maligaro's Extraction (pre-launch guides).
+
+## Poison stack limit (2026-12-12)
+- poe2wiki.net/wiki/Poison: HTTP 403 (not saved). Web search summary: "Poison can stack and has a default stack limit of 1; this can be increased through various stats or modifiers"; Mobalytics poison guide lists Escalating Poison, Stacking Toxins, Building Toxins. poe2wiki Poisonous: "only the highest damage instance(s) of poisons up to your stack limit will deal damage".
+  URLs: https://www.poe2wiki.net/wiki/Poisons , https://www.poe2wiki.net/wiki/Poisonous , https://mobalytics.gg/poe-2/guides/poison
+- poe2db cross-check (saved): us_Poison.md:292 Stacking Toxins "Targets can be affected by +1 of your Poisons at the same time"; :327 Overwhelming Toxicity "Double the number of your Poisons ..."; us_Escalating_Poison.md:13.
