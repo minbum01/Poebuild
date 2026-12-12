@@ -14,3 +14,8 @@
 ## Ascendancy point timing (2026-12-12, web search summary; mostly Early Access-era sources, 1.0 not confirmed)
 - First Trial (Trial of the Sekhemas, Act 2; or Trial of Chaos, Act 3) -> 2 points. Second trial -> 2 more (sources conflict). Up to 8 via higher-level trials (keys).
   https://maxroll.gg/poe2/getting-started/trials-of-ascendancy , https://mobalytics.gg/poe-2/guides/how-to-ascend , https://www.pcgamer.com/games/rpg/path-of-exile-2-ascendancy-trial-of-the-sekhemas
+
+## Maligaro's Extraction poison report (2026-12-12)
+- User in-game report: "말리가로 추출 하면 독이 안쌓여" (poison does not stack after Maligaro's Extraction).
+- Data (poe2db, saved): "Blades Extracted from Poisoned targets Poison on Hit, with 500% more Magnitude" (infiltrator_skills/us_Maligaros_Extraction.md:42-43). No other poison stat on the skill.
+- Web search: no bug reports found; poe2k gem page repeats the same text. https://poe2k.com/db/gems/skills/maligaros-extraction
