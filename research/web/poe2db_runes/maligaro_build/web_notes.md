@@ -10,3 +10,7 @@
 - poe2wiki.net/wiki/Poison: HTTP 403 (not saved). Web search summary: "Poison can stack and has a default stack limit of 1; this can be increased through various stats or modifiers"; Mobalytics poison guide lists Escalating Poison, Stacking Toxins, Building Toxins. poe2wiki Poisonous: "only the highest damage instance(s) of poisons up to your stack limit will deal damage".
   URLs: https://www.poe2wiki.net/wiki/Poisons , https://www.poe2wiki.net/wiki/Poisonous , https://mobalytics.gg/poe-2/guides/poison
 - poe2db cross-check (saved): us_Poison.md:292 Stacking Toxins "Targets can be affected by +1 of your Poisons at the same time"; :327 Overwhelming Toxicity "Double the number of your Poisons ..."; us_Escalating_Poison.md:13.
+
+## Ascendancy point timing (2026-12-12, web search summary; mostly Early Access-era sources, 1.0 not confirmed)
+- First Trial (Trial of the Sekhemas, Act 2; or Trial of Chaos, Act 3) -> 2 points. Second trial -> 2 more (sources conflict). Up to 8 via higher-level trials (keys).
+  https://maxroll.gg/poe2/getting-started/trials-of-ascendancy , https://mobalytics.gg/poe-2/guides/how-to-ascend , https://www.pcgamer.com/games/rpg/path-of-exile-2-ascendancy-trial-of-the-sekhemas
