@@ -1,0 +1,11 @@
+HDR 레벨 | Requires 레벨 | 마나 | Base Damage | FragmentsOfThePastPlayer | FragmentsOfThePastFragmentPlayer
+   1 | 0 | 11 | 50% | 50% | 45%
+   5 | 14 | 17 | 73% | 73% | 64%
+   10 | 36 | 28 | 103% | 103% | 89%
+   15 | 64 | 42 | 142% | 142% | 119%
+   20 | 90 | 59 | 204% | 204% | 163%
+   21 |  | 63 | 220% | 220% | 174%
+   30 |  | 108 | 430% | 430% | 311%
+   40 |  | 184 | 905% | 905% | 592%
+
+HDR 레벨 | Requires 레벨 | 마나 | Base Damage | AscendancyFragmentsOfThePastPlayer | AscendancyFragmentsOfThePastFragmentPlayer
