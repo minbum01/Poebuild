@@ -97,3 +97,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | poe2db_runes/maligaro_build/ | 말리가로 빌드용: Ethereal Knives, Whirling Blades, Blade Vortex, Stealth, Shroud, Duplicity, Bloodstalker, Spectral Impale(poe2db) + poexile 인필트레이터, 변형 팔다리 가이드, 유사빌드 메모 | 2026-12-12 |
 | poe2db_runes/maligaro_build/ (독) | Poison, Necrotic Poison, Viper's Bite, Cobra Lash, Pestilent Volley, Herald of Plague, Neurotoxin, Poison I-III, Escalating/Deadly Poison | 2026-12-12 |
 | poe2db_runes/maligaro_build/items/ | 말리가로 빌드 아이템 탐색: Daggers, Unique_item(전체 고유), Spirit_Gems, 오라·버프 젬 16종, Wither, Despair, Serpent Bearer | 2026-12-12 |
+| poe2db_runes/maligaro_build/ (추가) | Charged Dirk(EN/KR), 칼날 소용돌이(KR) | 2026-12-12 |
