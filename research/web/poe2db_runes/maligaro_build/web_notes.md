@@ -19,3 +19,7 @@
 - User in-game report: "말리가로 추출 하면 독이 안쌓여" (poison does not stack after Maligaro's Extraction).
 - Data (poe2db, saved): "Blades Extracted from Poisoned targets Poison on Hit, with 500% more Magnitude" (infiltrator_skills/us_Maligaros_Extraction.md:42-43). No other poison stat on the skill.
 - Web search: no bug reports found; poe2k gem page repeats the same text. https://poe2k.com/db/gems/skills/maligaros-extraction
+
+## Spectral blades (2026-12-12)
+- Web search: no source explicitly defines "Spectral blades" for Maligaro's Extraction. poecaddy Blade Vortex page mentions spectral blades gain chaos. https://poecaddy.com/gems/blade-vortex ; Ethereal Knives stealth applies Spectral Impales (egamersworld Shadow overview) https://egamersworld.com/blog/path-of-exile-2-shadow-class-overview-everything-r-IXHaY7NFq4
+- Local data: Blade Vortex (us_Blade_Vortex.md:59-63,79-87) has the same "Enhanced Blades" block as Maligaro blades, hidden stats: "blade vortex spectral blades gain damage % as chaos [50]", "blade vortex poisoned blades have poison effect +% final [500]", "blade vortex damage +% final per additional impale extracted [100]".
