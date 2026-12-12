@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoE2 말리가로 꿰뚫기 중독 빌드 (인필트레이터)</title><style>
+:root{--bg:#0f0e0c;--panel:#1a1814;--panel2:#221f1a;--line:#3a342a;--text:#e8e2d4;--muted:#a89f8c;--gold:#c8a463;--surface-1:#191919;--series-1:#338ced;}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+header,section,nav{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding-top:36px}.kicker{color:var(--gold);font-size:13px;letter-spacing:.06em}
+h1{font-size:30px;margin:6px 0 10px;color:#f3e6c4}h2{color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:44px}h3{color:#f0e3c0;font-size:17px;margin:22px 0 8px}
+.lede{font-size:16px}.warn,.box{background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--gold);padding:10px 14px;border-radius:6px;margin:12px 0}.box.small{font-size:13px;color:var(--muted)}
+nav{position:sticky;top:0;z-index:5;background:rgba(15,14,12,.95);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px;padding:8px 20px;margin-top:16px}
+nav a{color:var(--muted);text-decoration:none;font-size:13px;padding:3px 8px;border-radius:4px}nav a:hover{color:var(--text);background:var(--panel2)}
+.t{font-size:11px;padding:1px 6px;border-radius:3px;border:1px solid;white-space:nowrap;font-weight:600}
+.t.ok{color:#8fd19e;border-color:#3e6b48}.t.inf{color:#e8c37a;border-color:#7a6335}.t.unk{color:#e89a9a;border-color:#7a3e3e}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;position:relative}.card .n{position:absolute;top:10px;right:12px;color:var(--gold);font-weight:700;font-size:20px}.card h3{margin:0 0 4px}.card p{margin:0;font-size:14px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}.rule{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px 14px 10px}
+blockquote{margin:6px 0;padding:6px 10px;border-left:2px solid #5d7fa8;background:#151a20;color:#c9d6e6;font-size:13px;font-family:Georgia,serif}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--panel2);color:var(--gold);font-weight:600}
+table.mini{width:auto}tr.sum td{font-weight:700;background:var(--panel2)}
+.note{color:var(--muted);font-size:13.5px}code{font-size:12px;color:var(--muted)}a{color:#8fb7e6}
+.flow li{margin:4px 0}
+.tl{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px 26px;margin:8px 0}
+.tl-row{display:flex;align-items:center;gap:10px;margin:6px 0}.tl-h{width:36px;color:var(--muted);font-size:12px}
+.tl-lane{position:relative;flex:1;height:30px;background:#141210;border-radius:4px}
+.seg{position:absolute;top:0;height:30px;border-radius:4px;font-size:12px;line-height:30px;padding:0 6px;overflow:hidden;white-space:nowrap;color:#111;border-right:2px solid #141210}
+.seg.k{background:#c8a463}.seg.v{background:#6fae7d}.seg.m{background:#8c7bd8;color:#fff}.seg.p1{background:#5b8f4f;color:#fff}.seg.p2{background:#2f6b3a;color:#fff}
+.mark{position:absolute;top:-4px;height:38px;border-left:2px dashed #f0e3c0;font-size:11px;padding-left:4px;color:#f0e3c0}
+.tl-axis{position:relative;height:14px;margin-left:46px}.tl-axis span{position:absolute;font-size:11px;color:var(--muted);transform:translateX(-50%)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:20px}
+.viz{background:var(--surface-1);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:8px;align-items:center;padding:4px 0;outline:none}
+.bar-row:hover,.bar-row:focus{background:#222}.bar-label{font-size:12.5px;line-height:1.25}.bar-label small{display:block;color:var(--muted);font-size:11px}
+.bar-track{height:14px}.bar{height:14px;background:var(--series-1);border-radius:0 4px 4px 0;min-width:2px}
+.bar-val{font-size:12.5px;text-align:right;font-variant-numeric:tabular-nums}.bar-val span{color:var(--muted)}
+details.tbl summary{cursor:pointer;color:var(--muted);font-size:13px;margin-top:6px}
+#tip{position:fixed;pointer-events:none;background:#000d;border:1px solid var(--line);color:var(--text);font-size:12.5px;padding:5px 8px;border-radius:4px;display:none;z-index:9;max-width:320px}
+ul.check li{list-style:"☐ "}ul.src li{margin:3px 0}
+footer{max-width:1080px;margin:40px auto;padding:0 20px 40px;color:var(--muted);font-size:12px}
+@media (max-width:640px){.bar-row{grid-template-columns:120px 1fr 80px}.two{grid-template-columns:1fr}}
+</style></head>
+<body class="viz-root">
+<header>
+  <div class="kicker">Path of Exile 2 · 1.0 · 쉐도우 / 인필트레이터</div>
+  <h1>말리가로 꿰뚫기 중독 빌드</h1>
+  <p class="lede">쌍단검으로 꿰뚫기를 <b>장전</b>하고, <b>말리가로의 추출</b>로 한꺼번에 뽑아 칼날로 던져 <b>큰 독</b>을 걸고, <b>독사의 이빨</b>로 그 독을 <b>괴사성 중독</b>으로 옮기는 반복. 덫 없음.</p>
+  <div class="warn">⚠️ PoE2는 이 저장소의 시뮬레이터(PoB 3.30, PoE1 전용)로 계산할 수 없습니다. 모든 피해 수치는 poe2db 원문 수치 + 가정으로 만든 <b>추정</b>입니다. 표기: <span class="t ok">확인</span> 원문으로 확인 · <span class="t inf">추론</span> 원문 해석·계산 · <span class="t unk">미확인</span> 게임에서 확인 필요.</div>
+</header>
+
+<nav>
+  <a href="#idea">한눈에</a><a href="#rules">핵심 규칙</a><a href="#asc">전직</a><a href="#skills">스킬</a><a href="#cycle">딜 사이클</a><a href="#dmg">피해 계산</a><a href="#level">레벨업</a><a href="#items">아이템·오라</a><a href="#prio">우선순위</a><a href="#todo">확인할 것</a><a href="#fix">정정 기록</a><a href="#src">출처</a>
+</nav>
+
+<section id="idea">
+<h2>한눈에 보기</h2>
+<div class="cards">
+  <div class="card"><div class="n">1</div><h3>장전</h3><p><b>천상의 단도</b>로 보스 몸에 꿰뚫기(동전) 20개를 꽂는다. 작은 독도 같이 건다.</p></div>
+  <div class="card"><div class="n">2</div><h3>옮기기</h3><p><b>독사의 이빨</b>로 <i>이전 바퀴</i>의 큰 독을 괴사성 중독으로 바꾼다. 4초가 새로 시작.</p></div>
+  <div class="card"><div class="n">3</div><h3>뽑기</h3><p><b>말리가로의 추출</b>을 누르고 있으면 동전을 뽑으며 카오스 폭발·독 분출 폭발.</p></div>
+  <div class="card"><div class="n">4</div><h3>발사</h3><p>손을 떼면 칼날 발사 → 명중 시 <b>큰 독</b>(500% 증폭). 다시 1번으로.</p></div>
+</div>
+<p class="note">주 피해원은 칼날 자체가 아니라 <b>칼날이 거는 큰 독</b>입니다 (한 바퀴 피해의 약 58~60%, <span class="t inf">추론</span>).</p>
+</section>
+
+<section id="rules">
+<h2>핵심 규칙 (원문)</h2>
+<div class="rules">
+<div class="rule"><h3>꿰뚫기 = 보스 몸에 꽂힌 동전 <span class="t ok">확인</span></h3>
+<blockquote>Impale is a Debuff inflicted by Hits, which stores 30% of the Pre-mitigation Physical Hit damage … Attack Hits against Impaled targets will Extract … a maximum of 20 Impale Debuffs … Each Extracting Hit Extracts a single Impale, prioritising stronger ones. Hits that can inflict Impale cannot Extract Impale.</blockquote>
+<ul><li>물리 피해로만 저금, 최대 20개.</li><li><b>공격</b> 명중이면 아무거나 1개씩 뽑는다. 단, 꿰뚫기를 <b>걸 수 있는</b> 명중은 뽑지 못한다.</li></ul></div>
+
+<div class="rule"><h3>영체 꿰뚫기 → 카오스 폭발 <span class="t ok">확인</span></h3>
+<blockquote>when Extracted they add unscalable Chaos damage instead of Physical damage, and cause an explosion … equal to 60% of the stored damage … within 1.5 metres.</blockquote>
+<p>표적: 말리가로의 작업장 노드로 모든 꿰뚫기가 영체가 된다.</p></div>
+
+<div class="rule"><h3>중독된 적에게서 뽑으면 → 독 분출 폭발 <span class="t ok">확인</span></h3>
+<blockquote>Extracting Impale from a Poisoned target also causes the Poison coursing through them to erupt, dealing unscalable Physical damage equal to 20% of the stored damage …</blockquote></div>
+
+<div class="rule"><h3>동전 1개 뽑을 때 <span class="t inf">추론</span></h3>
+<table class="mini"><tr><th>피해</th><th>저장량 대비</th></tr><tr><td>① 추출 카오스 피해</td><td>100%</td></tr><tr><td>② 카오스 폭발 (영체)</td><td>60%</td></tr><tr><td>③ 독 분출 폭발 (중독 상태)</td><td>20%</td></tr><tr class="sum"><td>합계</td><td>180%</td></tr></table>
+<p>"unscalable" → 피해 증가 옵션으로 못 키움. 저장량(무기 물리 피해, 꿰뚫기 강도)으로만 커진다.</p></div>
+
+<div class="rule"><h3>독 <span class="t ok">확인</span></h3>
+<blockquote>The base Magnitude of Poison is Chaos damage per second equal to 20% of the Pre-mitigation Physical and Chaos damage of the Hit … lasts 4 seconds by default … cannot be inflicted without an explicit source of Poison chance.</blockquote>
+<ul><li>일반 독은 대상당 <b>기본 1개</b>만 피해(가장 센 것). PoE1(무제한)과 다름. <span class="t inf">출처: PoE2 위키 검색 요약 + "+1 of your Poisons" 옵션의 존재</span></li></ul></div>
+
+<div class="rule"><h3>괴사성 중독 = 자리 제한 없는 독 <span class="t ok">확인</span></h3>
+<blockquote>Necrotic Poison does not count towards the maximum number of Poisons … any number of Necrotic Poisons can affect a target at the same time … also cannot be Spread.</blockquote>
+<ul><li>합쳐지지 않고 각각 따로 4초 동안 피해.</li><li>예외: 가스 구름에서 오는 괴사 독은 한 번에 1개.</li></ul></div>
+
+<div class="rule"><h3>독사의 이빨 = 독을 괴사로 옮기는 스킬 <span class="t ok">확인</span></h3>
+<blockquote>If the target is Poisoned, all regular Poison on the target is transformed into Necrotic Poison and its duration is refreshed.</blockquote>
+<p>큰 독 하나당 <b>1번</b>. 자주 쓸 필요 없음, <b>타이밍</b>이 중요.</p></div>
+
+<div class="rule"><h3>신경독소 <span class="t ok">확인</span></h3>
+<blockquote>accumulates until it reaches 100%, then Immobilises the target for 5 seconds … takes 20% increased Chaos damage … lost if they do not gain any for 8 seconds … immune to Neurotoxin for 12 seconds after its effects end.</blockquote>
+<p>17초에 한 번 오는 5초짜리 보너스. 핵심이 아니라 덤.</p></div>
+</div>
+</section>
+
+<section id="asc">
+<h2>전직 노드 (8점)</h2>
+<table>
+<tr><th>순서</th><th>노드</th><th>점수</th><th>효과</th></tr>
+<tr><td>첫 시련</td><td>꿰뚫기 효과 → <b>표적: 말리가로의 작업장</b></td><td>2</td><td>꿰뚫기 강도 15% 증가 / 영체 꿰뚫기 + 신경독소</td></tr>
+<tr><td>두 번째 시련</td><td>꿰뚫기 효과 → <b>대강탈 (1번: 말리가로의 완벽)</b></td><td>2</td><td>말리가로의 추출 획득 + "Extract an additional Impale on Hit"</td></tr>
+<tr><td>엔드게임</td><td>실명 효과 → <b>훔친 시야</b> → 망령 생명력 → <b>완전 범죄</b></td><td>4</td><td>명중·회피 20% more, 치명타 30% increased / 피해의 20%를 그림자가 대신 받음</td></tr>
+</table>
+<div class="box"><b>대강탈은 3개 중 1개 선택</b> <span class="t ok">확인</span> — 공식 뉴스 트리 이미지: "Select one option to allocate · 1 Grants Item: Maligaro's Perfection · 2 Grants Skill: Izaro's Prototype · 3 Grants Skill: Cadigan's Masterwork". 시련 시점(2막·3막에 4점)은 얼리 액세스 기준 출처라 1.0에서 <span class="t unk">미확인</span>.</div>
+</section>
+
+<section id="skills">
+<h2>스킬 구성 (쌍단검)</h2>
+<table>
+<tr><th>역할</th><th>스킬</th><th>보조젬</th><th>핵심 원문</th></tr>
+<tr><td>장전 + 작은 독</td><td><b>천상의 단도</b></td><td>중독 II</td><td>"Fires (10 — 12) Projectiles", "Impales 1 times on Hit", "100% more Impale Magnitude"</td></tr>
+<tr><td>뽑기 + 큰 독</td><td><b>말리가로의 추출</b></td><td>적출, 급성장 I 또는 과집중, 격화되는 중독</td><td>"Can Extract up to 50 Impales per use", "Blades deal 100% more damage for each additional Impale Extracted", "Blades Extracted from Poisoned targets Poison on Hit, with 500% more Magnitude"</td></tr>
+<tr><td>독 → 괴사</td><td><b>독사의 이빨</b></td><td>(치명적인 중독 I 선택)</td><td>"all regular Poison … transformed into Necrotic Poison and its duration is refreshed"</td></tr>
+<tr><td>이동·실명</td><td><b>연막</b></td><td>—</td><td>은신 + 주변 실명 → 훔친 시야 발동</td></tr>
+<tr><td>사냥</td><td>칼날 소용돌이 / 역병의 전령</td><td>—</td><td>지속 추출 / 죽은 적의 독 전파</td></tr>
+</table>
+<h3>말리가로의 추출 스펙 <span class="t ok">확인</span></h3>
+<table class="mini">
+<tr><th>레벨</th><th>마나/초</th><th>추출 피해</th><th>칼날 피해</th></tr>
+<tr><td><b>1 (말리가로의 완벽 기본)</b></td><td>5</td><td>10%</td><td><b>33%</b></td></tr>
+<tr><td>10</td><td>13</td><td>18%</td><td>63%</td></tr>
+<tr><td>20</td><td>32</td><td>26%</td><td><b>103%</b></td></tr>
+</table>
+<p class="note">공격 / 투사체, 효과 범위, 물리, 집중 유지 · 공격 속도 130% · 모든 무도 무기 · 1회 공격당 4회 명중 · 추출 반경 6m · 칼날은 영체일 때 피해의 50%를 카오스로 추가.</p>
+</section>
+
+<section id="cycle">
+<h2>딜 사이클</h2>
+<ol class="flow">
+<li><b>칼날 명중</b> → 큰 독(일반 독) 생김. 동전 0개.</li>
+<li>큰 독이 피해를 주는 동안 <b>천상의 단도</b>로 장전 → 동전 20개.</li>
+<li><b>독사의 이빨</b> → 1번의 큰 독을 괴사성 중독으로 (4초 새로 시작).</li>
+<li><b>말리가로의 추출</b> 누르기(뽑기·폭발) → 떼기(칼날 → 새 큰 독). 다시 2번으로.</li>
+</ol>
+<div class="box">왜 칼날 직후가 아니라 <b>장전 뒤에</b> 이빨을 쓰나? 이빨은 바꾸는 순간 지속시간을 4초로 다시 채운다. 큰 독이 원래 시간을 쓰고 나서 바꾸면 독이 다음 칼날까지 <b>끊기지 않는다</b> (칼날 직후 사용 시 공백 약 1.8초, 피해 약 −15~20%).</div>
+
+<h3>B. 일반 단검 2자루 — 한 바퀴 6.22초</h3>
+<div class="tl">
+  <div class="tl-row"><span class="tl-h">행동</span><div class="tl-lane">
+    <div class="seg k" style="left:0.00%;width:25.40%" title="단도 ×2 (0.00–1.78s)">단도 ×2</div><div class="seg v" style="left:25.40%;width:13.61%" title="이빨 (1.78–2.73s)">이빨</div><div class="seg m" style="left:39.00%;width:49.81%" title="말리가로 누르기 (2.73–6.22s)">말리가로 누르기</div>
+    <div class="mark" style="left:88.82%" title="칼날 발사 6.22s">칼날</div></div></div>
+  <div class="tl-row"><span class="tl-h">독</span><div class="tl-lane">
+    <div class="seg p1" style="left:0.00%;width:39.00%" title="큰 독(일반) (0.00–2.73s)">큰 독(일반)</div><div class="seg p2" style="left:39.00%;width:57.14%" title="괴사성 중독 (2.73–6.73s)">괴사성 중독</div></div></div>
+  <div class="tl-axis"><span style="left:0.00%">0s</span><span style="left:14.29%">1s</span><span style="left:28.57%">2s</span><span style="left:42.86%">3s</span><span style="left:57.14%">4s</span><span style="left:71.43%">5s</span><span style="left:85.71%">6s</span><span style="left:100.00%">7s</span></div>
+</div>
+<p class="note">이빨이 장전된 동전 2개를 뽑아 감(20 → 18). 그래도 독 공백 제거가 이득.</p>
+
+<h3>C. 벨문드의 파멸 + 일반 단검 — 한 바퀴 5.84초</h3>
+<div class="tl">
+  <div class="tl-row"><span class="tl-h">행동</span><div class="tl-lane">
+    <div class="seg k" style="left:0.00%;width:12.70%" title="단도 ×1 (0.00–0.89s)">단도 ×1</div><div class="seg v" style="left:12.70%;width:13.61%" title="이빨 (0.89–1.84s)">이빨</div><div class="seg m" style="left:26.30%;width:57.14%" title="말리가로 누르기 (1.84–5.84s)">말리가로 누르기</div>
+    <div class="mark" style="left:83.44%" title="칼날 발사 5.84s">칼날</div></div></div>
+  <div class="tl-row"><span class="tl-h">독</span><div class="tl-lane">
+    <div class="seg p1" style="left:0.00%;width:26.30%" title="큰 독(일반) (0.00–1.84s)">큰 독(일반)</div><div class="seg p2" style="left:26.30%;width:57.14%" title="괴사성 중독 (1.84–5.84s)">괴사성 중독</div></div></div>
+  <div class="tl-axis"><span style="left:0.00%">0s</span><span style="left:14.29%">1s</span><span style="left:28.57%">2s</span><span style="left:42.86%">3s</span><span style="left:57.14%">4s</span><span style="left:71.43%">5s</span><span style="left:85.71%">6s</span><span style="left:100.00%">7s</span></div>
+</div>
+<p class="note">벨문드의 파멸: "Hits with this Weapon Impale 5 times" → 단도 1번으로 20개, 이빨을 써도 그 손이 동전 5개를 꽂아 20개 유지 (<span class="t inf">추론</span>, 20개 초과 시 처리는 <span class="t unk">미확인</span>).</p>
+</section>
+
+<section id="dmg">
+<h2>한 바퀴 피해 계산 <span class="t inf">추론</span></h2>
+<div class="box small"><b>가정</b>: W = 단검 한 방 피해 · 단검 공격 속도 1.5/초 · 보스 1마리, 단도 1회 10발 명중 · 천상의 단도·독사의 이빨 레벨 20 · 말리가로 레벨 1 · 1번 때릴 때 3개 뽑음(기본+말리가로의 완벽+적출) · "100% more"는 합산 · 꿰뚫기가 칼날 하나에 모임 · 저항/방어/신경독소 제외 · 두 경우 같은 W.</div>
+<div class="two">
+<div><h3>B. 일반 단검 2자루 — 초당 <b>20.0W</b></h3><div class="viz" id="vb"><div class="bar-row" tabindex="0" data-tip="큰 독 → 괴사성 중독 — 말리가로 칼날 + 독사의 이빨: 72.0W (57.7%)">
+  <div class="bar-label">큰 독 → 괴사성 중독<small>말리가로 칼날 + 독사의 이빨</small></div>
+  <div class="bar-track"><div class="bar" style="width:100.0%"></div></div>
+  <div class="bar-val">72.0W <span>58%</span></div></div><div class="bar-row" tabindex="0" data-tip="꿰뚫기 뽑기 (카오스·영체 폭발·독 분출) — 말리가로 누르기 / 이빨: 17.1W (13.7%)">
+  <div class="bar-label">꿰뚫기 뽑기 (카오스·영체 폭발·독 분출)<small>말리가로 누르기 / 이빨</small></div>
+  <div class="bar-track"><div class="bar" style="width:23.7%"></div></div>
+  <div class="bar-val">17.1W <span>14%</span></div></div><div class="bar-row" tabindex="0" data-tip="단도 명중 — 천상의 단도: 15.8W (12.7%)">
+  <div class="bar-label">단도 명중<small>천상의 단도</small></div>
+  <div class="bar-track"><div class="bar" style="width:22.0%"></div></div>
+  <div class="bar-val">15.8W <span>13%</span></div></div><div class="bar-row" tabindex="0" data-tip="칼날 명중 — 말리가로 떼기: 8.9W (7.1%)">
+  <div class="bar-label">칼날 명중<small>말리가로 떼기</small></div>
+  <div class="bar-track"><div class="bar" style="width:12.4%"></div></div>
+  <div class="bar-val">8.9W <span>7%</span></div></div><div class="bar-row" tabindex="0" data-tip="뱀 (명중 + 괴사 독) — 독사의 이빨: 6.2W (5.0%)">
+  <div class="bar-label">뱀 (명중 + 괴사 독)<small>독사의 이빨</small></div>
+  <div class="bar-track"><div class="bar" style="width:8.7%"></div></div>
+  <div class="bar-val">6.2W <span>5%</span></div></div><div class="bar-row" tabindex="0" data-tip="이빨 명중 — 독사의 이빨: 4.1W (3.3%)">
+  <div class="bar-label">이빨 명중<small>독사의 이빨</small></div>
+  <div class="bar-track"><div class="bar" style="width:5.6%"></div></div>
+  <div class="bar-val">4.1W <span>3%</span></div></div><div class="bar-row" tabindex="0" data-tip="말리가로 때리기 — 말리가로 누르기: 0.6W (0.5%)">
+  <div class="bar-label">말리가로 때리기<small>말리가로 누르기</small></div>
+  <div class="bar-track"><div class="bar" style="width:0.8%"></div></div>
+  <div class="bar-val">0.6W <span>0%</span></div></div></div>
+<details class="tbl"><summary>표로 보기</summary><table><tr><th>피해원</th><th>스킬</th><th>피해</th><th>비중</th></tr><tr><td>큰 독 → 괴사성 중독</td><td>말리가로 칼날 + 독사의 이빨</td><td>71.96W</td><td>57.7%</td></tr><tr><td>꿰뚫기 뽑기 (카오스·영체 폭발·독 분출)</td><td>말리가로 누르기 / 이빨</td><td>17.06W</td><td>13.7%</td></tr><tr><td>단도 명중</td><td>천상의 단도</td><td>15.80W</td><td>12.7%</td></tr><tr><td>칼날 명중</td><td>말리가로 떼기</td><td>8.91W</td><td>7.1%</td></tr><tr><td>뱀 (명중 + 괴사 독)</td><td>독사의 이빨</td><td>6.23W</td><td>5.0%</td></tr><tr><td>이빨 명중</td><td>독사의 이빨</td><td>4.06W</td><td>3.3%</td></tr><tr><td>말리가로 때리기</td><td>말리가로 누르기</td><td>0.60W</td><td>0.5%</td></tr>
+<tr class="sum"><td>합계</td><td></td><td>124.6W / 6.22초</td><td>초당 20.0W</td></tr></table></details></div>
+<div><h3>C. 벨문드의 파멸 — 초당 <b>19.9W</b></h3><div class="viz" id="vc"><div class="bar-row" tabindex="0" data-tip="큰 독 → 괴사성 중독 — 말리가로 칼날 + 독사의 이빨: 69.4W (59.8%)">
+  <div class="bar-label">큰 독 → 괴사성 중독<small>말리가로 칼날 + 독사의 이빨</small></div>
+  <div class="bar-track"><div class="bar" style="width:100.0%"></div></div>
+  <div class="bar-val">69.4W <span>60%</span></div></div><div class="bar-row" tabindex="0" data-tip="꿰뚫기 뽑기 (카오스·영체 폭발·독 분출) — 말리가로 누르기 / 이빨: 17.9W (15.4%)">
+  <div class="bar-label">꿰뚫기 뽑기 (카오스·영체 폭발·독 분출)<small>말리가로 누르기 / 이빨</small></div>
+  <div class="bar-track"><div class="bar" style="width:25.8%"></div></div>
+  <div class="bar-val">17.9W <span>15%</span></div></div><div class="bar-row" tabindex="0" data-tip="단도 명중 — 천상의 단도: 7.9W (6.8%)">
+  <div class="bar-label">단도 명중<small>천상의 단도</small></div>
+  <div class="bar-track"><div class="bar" style="width:11.4%"></div></div>
+  <div class="bar-val">7.9W <span>7%</span></div></div><div class="bar-row" tabindex="0" data-tip="칼날 명중 — 말리가로 떼기: 9.9W (8.5%)">
+  <div class="bar-label">칼날 명중<small>말리가로 떼기</small></div>
+  <div class="bar-track"><div class="bar" style="width:14.3%"></div></div>
+  <div class="bar-val">9.9W <span>9%</span></div></div><div class="bar-row" tabindex="0" data-tip="뱀 (명중 + 괴사 독) — 독사의 이빨: 6.2W (5.4%)">
+  <div class="bar-label">뱀 (명중 + 괴사 독)<small>독사의 이빨</small></div>
+  <div class="bar-track"><div class="bar" style="width:9.0%"></div></div>
+  <div class="bar-val">6.2W <span>5%</span></div></div><div class="bar-row" tabindex="0" data-tip="이빨 명중 — 독사의 이빨: 4.1W (3.5%)">
+  <div class="bar-label">이빨 명중<small>독사의 이빨</small></div>
+  <div class="bar-track"><div class="bar" style="width:5.8%"></div></div>
+  <div class="bar-val">4.1W <span>3%</span></div></div><div class="bar-row" tabindex="0" data-tip="말리가로 때리기 — 말리가로 누르기: 0.7W (0.6%)">
+  <div class="bar-label">말리가로 때리기<small>말리가로 누르기</small></div>
+  <div class="bar-track"><div class="bar" style="width:1.0%"></div></div>
+  <div class="bar-val">0.7W <span>1%</span></div></div></div>
+<details class="tbl"><summary>표로 보기</summary><table><tr><th>피해원</th><th>스킬</th><th>피해</th><th>비중</th></tr><tr><td>큰 독 → 괴사성 중독</td><td>말리가로 칼날 + 독사의 이빨</td><td>69.39W</td><td>59.8%</td></tr><tr><td>꿰뚫기 뽑기 (카오스·영체 폭발·독 분출)</td><td>말리가로 누르기 / 이빨</td><td>17.92W</td><td>15.4%</td></tr><tr><td>단도 명중</td><td>천상의 단도</td><td>7.90W</td><td>6.8%</td></tr><tr><td>칼날 명중</td><td>말리가로 떼기</td><td>9.90W</td><td>8.5%</td></tr><tr><td>뱀 (명중 + 괴사 독)</td><td>독사의 이빨</td><td>6.23W</td><td>5.4%</td></tr><tr><td>이빨 명중</td><td>독사의 이빨</td><td>4.06W</td><td>3.5%</td></tr><tr><td>말리가로 때리기</td><td>말리가로 누르기</td><td>0.70W</td><td>0.6%</td></tr>
+<tr class="sum"><td>합계</td><td></td><td>116.1W / 5.84초</td><td>초당 19.9W</td></tr></table></details></div>
+</div>
+<p class="note">단검 한 방이 100이면 초당 약 2,005 (B) / 1,988 (C). 같은 W라면 둘은 거의 같다 — 벨문드의 파멸의 실제 가치는 "(200 — 300)% increased Physical Damage"로 W 자체를 키우는 것.</p>
+<h3>큰 독 계산 예시 (단검 100)</h3>
+<table class="mini">
+<tr><td>칼날 한 방</td><td>100 × 33% × 20개 × 1.5(영체 카오스) ≈ <b>1,000</b></td></tr>
+<tr><td>큰 독 (초당)</td><td>1,000 × 20% × 6(500% 증폭) = <b>1,200</b></td></tr>
+<tr><td>4초 동안</td><td><b>4,800</b> — 칼날 피해의 4.8배</td></tr>
+</table>
+</section>
+
+<section id="level">
+<h2>말리가로 받기 전 레벨업</h2>
+<table>
+<tr><th>레벨</th><th>스킬</th><th>역할</th></tr>
+<tr><td>1~</td><td>천상의 단도 + 중독 I, 연막</td><td>주력 사냥 + 꿰뚫기 / 이동·실명</td></tr>
+<tr><td>6~</td><td>전염성 사격 공세</td><td>꿰뚫기를 <b>뽑는</b> 공격 (기폭 스킬 불필요 — "explode after a short delay")</td></tr>
+<tr><td>14~</td><td>코브라 채찍</td><td>사냥 보조 (전염성 사격 공세 대안)</td></tr>
+<tr><td>22~</td><td>칼날 선회</td><td>이동 + 대량 꿰뚫기 ("Fires 20 Projectiles", "200% more Impale Magnitude")</td></tr>
+<tr><td>26~</td><td>역병의 전령</td><td>독 전파</td></tr>
+<tr><td>31~</td><td>독사의 이빨</td><td>보스용 괴사 변환</td></tr>
+<tr><td>41~</td><td>칼날 소용돌이</td><td><b>주력 추출</b> (지속 추출)</td></tr>
+<tr><td>두 번째 시련 후</td><td>말리가로의 추출</td><td>보스용 한방 추출 → 최종 사이클</td></tr>
+</table>
+<p class="note">요구 레벨은 각 스킬 젬 원문 "Requires: Level (N — 90)" 기준 <span class="t ok">확인</span>.</p>
+</section>
+
+<section id="items">
+<h2>아이템 · 오라</h2>
+<h3>고유 아이템</h3>
+<table>
+<tr><th>부위</th><th>아이템</th><th>핵심 원문</th><th>역할</th></tr>
+<tr><td>무기</td><td><b>벨문드의 파멸</b> (Lv61)</td><td>"Hits with this Weapon Impale 5 times", "(200 — 300)% increased Physical Damage"</td><td>장전 가속 + W 증가</td></tr>
+<tr><td>장갑</td><td><b>뱀 이빨</b> (Lv33)</td><td>"(20 — 30)% chance to Poison on Hit", "Targets can be affected by +1 of your Poisons"</td><td>일반 독 칸 2개</td></tr>
+<tr><td>장갑</td><td>역병손가락 (Lv4)</td><td>"(20 — 30)% chance to Poison on Hit", "(4 — 6)% increased Attack Speed"</td><td>레벨업</td></tr>
+<tr><td>반지</td><td><b>얼음송곳니의 위력</b> (Lv36)</td><td>"(25 — 35)% increased Magnitude of Poison"</td><td>큰 독 강화</td></tr>
+<tr><td>갑옷</td><td><b>코스프리의 의지</b> (Lv73)</td><td>"Grants Skill: Level 17 Withering Presence", "Withered you inflict has infinite Duration"</td><td>위축 영구 → 독 피해 증가</td></tr>
+<tr><td>갑옷</td><td>순흑체 (Lv11)</td><td>"Enemies in your Presence are Blinded"</td><td>훔친 시야 상시</td></tr>
+<tr><td>투구 / 주얼</td><td>승리자의 왕관 / 믿음의 분광기</td><td>"+1 to Level of all Skills" / "+(1 — 3) to Level of all Skills"</td><td>말리가로 레벨 상승 여부 <span class="t unk">미확인</span></td></tr>
+<tr><td>신발</td><td>밤의 방랑자 (Lv5)</td><td>"+(1 — 2) to Shade Limit"</td><td>레벨업</td></tr>
+</table>
+<h3>정신력 (오라·버프)</h3>
+<table>
+<tr><th>젬</th><th>정신력</th><th>역할</th></tr>
+<tr><td><b>고사시키는 존재</b></td><td>30</td><td>위축: 1.0 패치노트 "5% increased Damage over time Taken, up to 10 times" → 독 최대 +50% (젬 툴팁은 아직 "6% increased Chaos Damage taken" — 불일치 <span class="t unk">미확인</span>)</td></tr>
+<tr><td><b>독성 운반자</b></td><td>30</td><td>독 피해의 6%를 저장 → 사용 시 폭발 + 괴사성 중독</td></tr>
+<tr><td>역병의 전령</td><td>30</td><td>사냥용 독 전파</td></tr>
+<tr><td>혼의 춤</td><td>30</td><td>생존 (회피 기반 에너지 보호막 회복)</td></tr>
+</table>
+<p class="note">쌍단검이라 홀·초점이 주는 오라는 사용 불가.</p>
+</section>
+
+<section id="prio">
+<h2>투자 우선순위</h2>
+<ol>
+<li><b>단검 물리 피해</b> — 단도·칼날·큰 독·폭발 모두 비례.</li>
+<li><b>중독 강도</b> — 가장 큰 항목(큰 독)을 직접 키움.</li>
+<li><b>공격 속도 · 중독 지속시간</b> — 한 바퀴를 짧게, 독이 겹치게.</li>
+<li><b>말리가로 스킬 레벨</b> — 올릴 수 있다면 칼날·큰 독 최대 3배.</li>
+<li>꿰뚫기 강도 — 폭발 쪽만 커짐 (전체 약 +7%). 꿰뚫기 효과 노드는 길목이라 찍는 것.</li>
+</ol>
+</section>
+
+<section id="todo">
+<h2>게임에서 먼저 확인할 것</h2>
+<ul class="check">
+<li>말리가로의 추출 레벨(1)을 +스킬 레벨로 올릴 수 있는가</li>
+<li>칼날 "100% more"가 합산인가, 칼날이 몇 개로 나뉘는가</li>
+<li>벨문드의 파멸을 들고도 말리가로가 꿰뚫기를 뽑는가</li>
+<li>꿰뚫기 20개 상태에서 더 걸면(21번째) 어떻게 되는가</li>
+<li>뱀이 매 바퀴 나오는가 (괴사 독 예상 피해 ≥ 대상 상태이상 임계값 10%)</li>
+<li>위축의 실제 효과 (지속 피해 증가인지)</li>
+<li>1.0 시련 2개로 전직 4점이 되는가</li>
+</ul>
+</section>
+
+<section id="fix">
+<h2>정정 기록</h2>
+<ul>
+<li>"전기 꿰뚫기는 얻을 방법이 없다" → 틀림. 감전 덫으로 만들 수 있음(덫이라 미사용).</li>
+<li>"괴사 독이 계속 쌓여 보스가 녹는다" → 과장. 괴사 독도 4초 후 사라짐.</li>
+<li>"천상의 단도 피해는 중요도 낮음" → 틀림. 단도 명중이 한 바퀴의 약 7~13%.</li>
+<li>"벨문드의 파멸 장전 가속으로 +15%" → 과대평가. 단도 명중 감소로 상쇄, 같은 W면 거의 동일.</li>
+<li>독사의 이빨 + 벨문드의 파멸: "안 뺏어감"이 아니라 그 손은 동전 <b>5개를 추가</b>.</li>
+<li>뱀 피해 9W → 공식대로 재계산 6.2W.</li>
+<li>스킬 이름 공식 한국어로 정정: 칼날 선회, 독사의 이빨, 연막, 전염성 사격 공세, 신경독소, 말리가로의 완벽.</li>
+</ul>
+</section>
+
+<section id="src">
+<h2>출처 (원문은 저장소에 저장)</h2>
+<ul class="src"><li><a href="https://poe2db.tw/kr/Maligaros_Extraction">말리가로의 추출 (poe2db)</a> <code>research/web/poe2db_runes/infiltrator_skills/kr_Maligaros_Extraction.md</code></li><li><a href="https://poe2db.tw/us/Impale">꿰뚫기</a> <code>research/web/poe2db_runes/Impale.md</code></li><li><a href="https://poe2db.tw/us/Spectral_Impale">영체 꿰뚫기</a> <code>research/web/poe2db_runes/maligaro_build/us_Spectral_Impale.md</code></li><li><a href="https://poe2db.tw/us/Poison">중독</a> <code>research/web/poe2db_runes/maligaro_build/us_Poison.md</code></li><li><a href="https://poe2db.tw/us/Necrotic_Poison">괴사성 중독</a> <code>research/web/poe2db_runes/maligaro_build/us_Necrotic_Poison.md</code></li><li><a href="https://poe2db.tw/us/Neurotoxin">신경독소</a> <code>research/web/poe2db_runes/maligaro_build/us_Neurotoxin.md</code></li><li><a href="https://poe2db.tw/us/Ethereal_Knives">천상의 단도</a> <code>research/web/poe2db_runes/maligaro_build/us_Ethereal_Knives.md</code></li><li><a href="https://poe2db.tw/us/Vipers_Bite">독사의 이빨</a> <code>research/web/poe2db_runes/maligaro_build/us_Vipers_Bite.md</code></li><li><a href="https://poe2db.tw/us/Unique_item">고유 아이템 전체</a> <code>research/web/poe2db_runes/maligaro_build/items/us_Unique_item.md</code></li><li><a href="https://web.poecdn.com/public/news/2026-12-08/Infiltrator_Part2.png">공식 뉴스 트리 이미지 (대강탈)</a> <code>research/web/poe2db_runes/news/grand_heist_reward.md</code></li><li><a href="https://poe2db.tw/kr/Infiltrator">인필트레이터 전직 (poe2db)</a> <code>research/web/poe2db_infiltrator_kr.md</code></li></ul>
+</section>
+<div id="tip" role="tooltip"></div>
+
+<footer>작성 2026-12-12 · PoE2 1.0 · poe2db 데이터 기준 · 수치는 추정치이며 게임 내 확인 필요</footer>
+<script>
+const tip=document.getElementById('tip');
+document.querySelectorAll('[data-tip]').forEach(el=>{
+ const show=(x,y)=>{tip.textContent=el.dataset.tip;tip.style.display='block';tip.style.left=(x+12)+'px';tip.style.top=(y+12)+'px'};
+ el.addEventListener('mousemove',ev=>show(ev.clientX,ev.clientY));
+ el.addEventListener('mouseleave',()=>tip.style.display='none');
+ el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();show(r.left+170,r.top)});
+ el.addEventListener('blur',()=>tip.style.display='none');
+});
+</script></body></html>
