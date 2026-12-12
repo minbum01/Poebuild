@@ -95,3 +95,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | poe2db impale/extraction (PoE2: Impale support, Spectral/Electrified Impale, Neurotoxin, Maligaro Extraction/Perfection, Grand Heist, Dart Traps) | https://poe2db.tw/us/... | poe2db_runes/{Impale,kr_Impale,Spectral_Impale,Electrified_Impale,Neurotoxin}.md, poe2db_runes/infiltrator_skills/*Maligaro*,*Grand_Heist*,*Dart_Traps* |
 | poe2db_runes/news/ | 공식 뉴스 인필트레이터 트리 이미지 2장 + 대강탈 보상 전사(grand_heist_reward.md) | 2026-12-12 |
 | poe2db_runes/maligaro_build/ | 말리가로 빌드용: Ethereal Knives, Whirling Blades, Blade Vortex, Stealth, Shroud, Duplicity, Bloodstalker, Spectral Impale(poe2db) + poexile 인필트레이터, 변형 팔다리 가이드, 유사빌드 메모 | 2026-12-12 |
+| poe2db_runes/maligaro_build/ (독) | Poison, Necrotic Poison, Viper's Bite, Cobra Lash, Pestilent Volley, Herald of Plague, Neurotoxin, Poison I-III, Escalating/Deadly Poison | 2026-12-12 |
