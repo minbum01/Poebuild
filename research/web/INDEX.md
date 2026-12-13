@@ -103,3 +103,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | research/web/poe2db_runes/maligaro_build/items/{kr_Daggers,us_Spike_Trap,us_Winters_Bite,us_Dreadfist}.md | poe2db.tw/{kr/Daggers,us/Spike_Trap,us/Winters_Bite,us/Dreadfist} | PoE2 꿰뚫기 유발 장비 원문(단검 KR 목록, 가시 덫(덫 무기), 겨울의 추위, Dreadfist) (2026-12-13) |
 | research/web/poe2db_runes/maligaro_build/{us,kr}_Weapon_Sets.md | poe2db.tw/{us,kr}/Weapon_Sets | PoE2 무기 세트 규칙(스킬별 자동 전환, 세트별 패시브 포인트) (2026-12-13) |
 | research/web/poe2db_runes/maligaro_build/supports/us_{Rapid_Attacks_I,Rapid_Attacks_II,Retreat_I,Onslaught}.md | poe2db.tw/us/<name> | PoE2 공격 속도 보조젬·기세(Onslaught) 원문 (2026-12-13) |
+| research/web/poe2db_runes/maligaro_build/{kr_Whirling_Blades,items/us_Gemcutters_Prism,items/kr_Gemcutters_Prism}.md | poe2db.tw/{kr/Whirling_Blades,us|kr/Gemcutters_Prism} | 칼날 선회 KR 원문(퀄리티 효과), 세공사의 프리즘 (2026-12-13) |
