@@ -98,3 +98,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | poe2db_runes/maligaro_build/ (독) | Poison, Necrotic Poison, Viper's Bite, Cobra Lash, Pestilent Volley, Herald of Plague, Neurotoxin, Poison I-III, Escalating/Deadly Poison | 2026-12-12 |
 | poe2db_runes/maligaro_build/items/ | 말리가로 빌드 아이템 탐색: Daggers, Unique_item(전체 고유), Spirit_Gems, 오라·버프 젬 16종, Wither, Despair, Serpent Bearer | 2026-12-12 |
 | poe2db_runes/maligaro_build/ (추가) | Charged Dirk(EN/KR), 칼날 소용돌이(KR) | 2026-12-12 |
+| research/web/poe2db_runes/maligaro_build/supports/{us,kr}_{Impale,Impaling_Blade_I,Impaling_Blade_II,Impaling_Blade_III,Blade_Eruption,Runeforged_Blades,Sharpened_Blades,Wind_Blades}.md | poe2db.tw/{us,kr}/<name> | PoE2 보조젬: 꿰뚫기(Impale), 꿰뚫는 칼날 I~III, 칼날 분출, 룬벼림 칼날, 연마된 칼날, 바람 칼날 원문 (2026-12-13) |
