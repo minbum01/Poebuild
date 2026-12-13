@@ -107,3 +107,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | research/web/poe2db_runes/maligaro_build/supports/us_{Chain_I,Chain_II,Pierce_I,Fork,Ricochet_I}.md | poe2db.tw/us/<name> | PoE2 투사체 연쇄/관통/분기/도탄 보조젬 원문 (2026-12-13) |
 | research/web/poe2db_runes/maligaro_build/{us,kr}_Viper_Strike.md, {us,kr}_The_Unseen_Path.md, us_First_Sting.md, {kr}_{Ethereal_Knives,Vipers_Bite,Poison,Neurotoxin,Necrotic_Poison}.md, supports/{us,kr}_Excision.md | poe2db.tw | 1.0 중독 확률 수단 조사(중독 I~III 1.0에서 획득 불가 확인), 맹독 타격 원문, KR 원문들 (2026-12-13) |
 | research/web/poe2db_runes/maligaro_build/{us,kr}_Vivisection.md | poe2db.tw/{us,kr}/Vivisection | 해부(Vivisection): 꿰뚫기 최대 +5, 패시브 특화(shadow_impale2)·도유 (2026-12-13) |
+| research/web/poe2db_runes/maligaro_build/poe2wiki_Impale_userpaste.md | poe2wiki.net/wiki/Impale (사용자 붙여넣기) | 위키 꿰뚫기 페이지(일부 구버전 문구 섞임) (2026-12-13) |
