@@ -102,7 +102,7 @@ ul.tight li{margin:3px 0}
   </div>
   <div class="btns">
     <button id="bRec">추천 구성 (기본값)</button>
-    <button id="bOld">이전에 보여드린 B안 조건</button>
+    <button id="bOld">이전 B안 조건 (이빨 도둑 4개로 정정됨)</button>
   </div>
   <p class="muted" style="margin:8px 0 0;font-size:13px">고정 가정 <span class="tag t-inf">추론</span>: 천상의 단도·독사의 이빨은 레벨 20, 보스 1마리, 저항·방어 무시, 단도의 작은 독은 큰 독보다 약해서 무시(일반 중독은 가장 센 1개만 피해), "100% more"는 개수만큼 합산(20개 → 20배), 꿰뚫기는 칼날 1개에 모두 모임.</p>
 </div>
@@ -319,13 +319,13 @@ function calc(){
   // 4 이빨
   const biteHand=3.12*0.65*W2, biteTot=biteHand*2;
   let steal=0, addB=0, Sb=0.30*biteHand*im;
-  if(bsup){ addB=Math.min(2,MX-nK); } else { steal=Math.min(2,nK); }
+  if(bsup){ addB=Math.min(2,MX-nK); } else { steal=Math.min(4,nK); }
   const Nm=nK-steal+addB;
   $('c4').innerHTML=
 `한 손 = W2 ${W2} × 312% × 0.65 (35% 감소) = ${f1(biteHand)}
 두 손 합계 = <b>${f1(biteTot)}</b>
 ${bsup? `"꿰뚫기" 보조젬 있음 → 뽑지 않음. 넣을 자리 ${MX-nK}칸 → +${addB}개 (1개 저장량 ${f1(Sb)})`
-      : `보조젬 없음 → 두 손이 꿰뚫기 ${steal}개를 먼저 뽑음 (도둑). 그 2개의 폭발은 6단계에 포함`}
+      : `보조젬 없음 → 두 손 × 2개(말리가로의 완벽 "Extract an additional Impale on Hit"이 모든 명중에 적용된다고 가정) = 꿰뚫기 ${steal}개를 먼저 뽑음 (도둑). 뱀의 명중도 뽑을 수 있으나 미반영. 그 폭발은 6단계에 포함`}
 말리가로가 뽑을 꿰뚫기 = ${nK} − ${steal} + ${addB} = <b>${Nm}개</b>`;
 
   // 5 말리가로 때리기
