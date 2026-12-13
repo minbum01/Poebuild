@@ -101,3 +101,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | research/web/poe2db_runes/maligaro_build/supports/{us,kr}_{Impale,Impaling_Blade_I,Impaling_Blade_II,Impaling_Blade_III,Blade_Eruption,Runeforged_Blades,Sharpened_Blades,Wind_Blades}.md | poe2db.tw/{us,kr}/<name> | PoE2 보조젬: 꿰뚫기(Impale), 꿰뚫는 칼날 I~III, 칼날 분출, 룬벼림 칼날, 연마된 칼날, 바람 칼날 원문 (2026-12-13) |
 | research/web/poe2db_runes/maligaro_build/{us,kr}_Eviscerate.md | poe2db.tw/{us,kr}/Eviscerate | PoE2 내장 적출(Eviscerate) 스킬 원문 — 한손/양손 검 전용 (2026-12-13) |
 | research/web/poe2db_runes/maligaro_build/items/{kr_Daggers,us_Spike_Trap,us_Winters_Bite,us_Dreadfist}.md | poe2db.tw/{kr/Daggers,us/Spike_Trap,us/Winters_Bite,us/Dreadfist} | PoE2 꿰뚫기 유발 장비 원문(단검 KR 목록, 가시 덫(덫 무기), 겨울의 추위, Dreadfist) (2026-12-13) |
+| research/web/poe2db_runes/maligaro_build/{us,kr}_Weapon_Sets.md | poe2db.tw/{us,kr}/Weapon_Sets | PoE2 무기 세트 규칙(스킬별 자동 전환, 세트별 패시브 포인트) (2026-12-13) |
