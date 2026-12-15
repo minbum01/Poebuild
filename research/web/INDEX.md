@@ -120,3 +120,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | research/web/poe2db_runes/maligaro_build/forum_totem_weapon_swap.md | pathofexile.com/forum/view-thread/3832045 | PoE2 토템/발리스타 무기 교체 시 사라짐 여부(플레이어 보고, 0.3) (2026-12-15) |
 | poe2db_runes/maligaro_build/weapon_swap_official_quotes.md | PoE2 weapon swap official glossary + patch-note quotes (totem/minion/lingering) | 2026-12-15 |
 | poe2db_runes/maligaro_build/placed/us_{Sandstorm,Sandblast,Whirling_Slash}.md | PoE2 Sandstorm support / Sandblast sand disk / Whirling Slash whirlwind (swap question) | 2026-12-15 |
+| poe2db_runes/maligaro_build/supports/us_Poison_I.md | PoE2 Poison I support (1.0: Poison I/II/III can no longer be obtained) | 2026-12-15 |
