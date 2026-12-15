@@ -112,3 +112,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | research/web/poe2db_runes/maligaro_build/tree/{us,kr}_{passive_tree_nodes,Notable,Keystone,Liquid_Emotions,Passive_skill}.md | poe2db.tw/data/passive-skill-tree/1.0/data_{us,kr}.json , /{us,kr}/{Notable,Keystone,Liquid_Emotions,Passive_skill} | PoE2 1.0 패시브 트리 전체(특화 1066, 핵심 38, 소형 노드 집계)·도유 목록 (2026-12-14) |
 | research/web/poe2db_runes/maligaro_build/set2/us_{Poisonburst_Arrow,Toxic_Growth,Tornado_Shot,Gas_Arrow,Toxic_Domain}.md | poe2db.tw/us/<name> | PoE2 무기 2세트 후보(활) 스킬 원문 (2026-12-14) |
 | research/web/poe2db_runes/maligaro_build/us_Accuracy.md | poe2db.tw/us/Accuracy | PoE2 정확도 규칙(거리 패널티 2m~9m, 최대 90% 감소)·정확도 아이템 (2026-12-14) |
+| research/web/poe2db_runes/maligaro_build/items/{us,kr}_{Grasp_of_Darkness,Engulf_in_Darkness,Spectral_Kris,Darkness}.md | poe2db.tw/{us,kr}/<name> | PoE2 어둠의 장악·어둠에 휩싸기(카오스 스킬 명중 시 발동)·영체 크리스 단검 기본형 (Darkness 페이지는 탐광 디버프로 무관) (2026-12-15) |
