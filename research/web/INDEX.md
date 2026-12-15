@@ -113,3 +113,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | research/web/poe2db_runes/maligaro_build/set2/us_{Poisonburst_Arrow,Toxic_Growth,Tornado_Shot,Gas_Arrow,Toxic_Domain}.md | poe2db.tw/us/<name> | PoE2 무기 2세트 후보(활) 스킬 원문 (2026-12-14) |
 | research/web/poe2db_runes/maligaro_build/us_Accuracy.md | poe2db.tw/us/Accuracy | PoE2 정확도 규칙(거리 패널티 2m~9m, 최대 90% 감소)·정확도 아이템 (2026-12-14) |
 | research/web/poe2db_runes/maligaro_build/items/{us,kr}_{Grasp_of_Darkness,Engulf_in_Darkness,Spectral_Kris,Darkness}.md | poe2db.tw/{us,kr}/<name> | PoE2 어둠의 장악·어둠에 휩싸기(카오스 스킬 명중 시 발동)·영체 크리스 단검 기본형 (Darkness 페이지는 탐광 디버프로 무관) (2026-12-15) |
+| research/web/poe2db_runes/maligaro_build/placed/us_{Trail_of_Caltrops,Batwing_Brume,Spearfield,Artillery_Ballista,Storm_Lance}.md | poe2db.tw/us/<name> | PoE2 설치형·다타수 공격 후보(꿰뚫기 유발용) 원문 (2026-12-15) |
