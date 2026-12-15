@@ -115,3 +115,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | research/web/poe2db_runes/maligaro_build/items/{us,kr}_{Grasp_of_Darkness,Engulf_in_Darkness,Spectral_Kris,Darkness}.md | poe2db.tw/{us,kr}/<name> | PoE2 어둠의 장악·어둠에 휩싸기(카오스 스킬 명중 시 발동)·영체 크리스 단검 기본형 (Darkness 페이지는 탐광 디버프로 무관) (2026-12-15) |
 | research/web/poe2db_runes/maligaro_build/placed/us_{Trail_of_Caltrops,Batwing_Brume,Spearfield,Artillery_Ballista,Storm_Lance}.md | poe2db.tw/us/<name> | PoE2 설치형·다타수 공격 후보(꿰뚫기 유발용) 원문 (2026-12-15) |
 | research/web/poe2db_runes/maligaro_build/placed/us_{Bonespear_Field,Dancing_Mirages,Shadow_Illusion,Mist_Raven,Rend,Black_Powder_Blitz,Curtain_Call,Idle_Hands}.md | poe2db.tw/us/<name> | PoE2 고유 아이템 부여 스킬 후보(뼈창 들판: The Infinite Pursuit 장화, 꿰뚫기 내장) (2026-12-15) |
+| research/web/poe2db_runes/maligaro_build/{us,kr}_Blade_of_Night.md | poe2db.tw/{us,kr}/Blade_of_Night | PoE2 밤의 칼날 원문(어둠의 장악 발동, 쌍수 공속 30% 증폭) (2026-12-15) |
