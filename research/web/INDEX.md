@@ -118,3 +118,4 @@ Each build has `<slug>.txt` (pobb link + raw PoB code), `<slug>.xml` (decoded Po
 | research/web/poe2db_runes/maligaro_build/{us,kr}_Blade_of_Night.md | poe2db.tw/{us,kr}/Blade_of_Night | PoE2 밤의 칼날 원문(어둠의 장악 발동, 쌍수 공속 30% 증폭) (2026-12-15) |
 | research/web/poe2db_runes/maligaro_build/{us,kr}_Shade.md | poe2db.tw/{us,kr}/Shade | PoE2 그림자(Shade) 규칙: 근접 매복 공격을 메아리, 기본 한도 3, 6초 (2026-12-15) |
 | research/web/poe2db_runes/maligaro_build/forum_totem_weapon_swap.md | pathofexile.com/forum/view-thread/3832045 | PoE2 토템/발리스타 무기 교체 시 사라짐 여부(플레이어 보고, 0.3) (2026-12-15) |
+| poe2db_runes/maligaro_build/weapon_swap_official_quotes.md | PoE2 weapon swap official glossary + patch-note quotes (totem/minion/lingering) | 2026-12-15 |
